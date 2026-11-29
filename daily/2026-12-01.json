@@ -1,0 +1,935 @@
+{
+ "date": "2026-12-01",
+ "model": "gpt-6-luna",
+ "prompts": [
+  {
+   "text": "A thing found in an office",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "computer"
+     ],
+     "share": 19.0
+    },
+    {
+     "names": [
+      "desk"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "chair"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "printer"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "phone",
+      "telephone"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "monitor"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "keyboard"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "mouse"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "stapler"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "paper clip",
+      "paperclip"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "file cabinet",
+      "filing cabinet"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "notebook"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "desk lamp"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "calendar"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "copier",
+      "photocopier"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "wastebasket",
+      "waste bin"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "tape dispenser"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "hole punch",
+      "hole puncher"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "letter opener"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "in tray",
+      "in-tray"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "nameplate",
+      "name plate"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "laminator"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A thing people do for fun",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "watch tv",
+      "watch television"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "read"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "play video games",
+      "game"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "listen to music"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "dance"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "sing"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "cook"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "bake"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "draw"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "paint"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "hike",
+      "go hiking"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "swim",
+      "go swimming"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "play board games"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "do puzzles",
+      "solve puzzles"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "garden",
+      "gardening"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "knit",
+      "knitting"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "fish",
+      "fishing"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "birdwatch",
+      "birdwatching"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "geocache",
+      "geocaching"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "stargaze",
+      "stargazing"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "build models",
+      "model building"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "juggle",
+      "juggling"
+     ],
+     "share": 0.7
+    }
+   ]
+  },
+  {
+   "text": "A kind of building",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "house"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "school"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "hospital"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "library"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "office building"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "hotel"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "factory"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "barn"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "warehouse"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "museum"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "stadium"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "airport terminal"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "fire station"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "courthouse"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "train station"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "greenhouse"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "aquarium"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "observatory"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "silo"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "boathouse",
+      "boat house"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "water tower"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "hangar"
+     ],
+     "share": 0.7
+    }
+   ]
+  },
+  {
+   "text": "A piece of camping gear",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "tent"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "sleeping bag"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "flashlight",
+      "torch"
+     ],
+     "share": 11.0
+    },
+    {
+     "names": [
+      "compass"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "camp stove"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "cooler",
+      "cool box"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "water bottle"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "backpack",
+      "rucksack"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "lantern"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "tarp",
+      "tarpaulin"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "mess kit"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "sleeping pad"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "headlamp",
+      "head torch"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "trekking poles",
+      "hiking poles"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "fire starter"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "water filter"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "camp pillow"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "bear canister"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "bivy sack",
+      "bivvy sack"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "guyline",
+      "guy rope"
+     ],
+     "share": 0.6
+    }
+   ]
+  },
+  {
+   "text": "A thing seen in a courtroom",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "gavel"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "judge's bench"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "witness stand",
+      "witness box"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "jury box"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "flag"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "microphone"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "lectern",
+      "podium"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "legal pad"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "evidence bag"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "law books"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "metal detector"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "counsel table"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "stenotype machine",
+      "stenograph machine"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "courtroom sketch"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "exhibit label"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "court seal"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "docket board"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "evidence cart"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "oath card"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "bailiff's badge"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A part of medieval armor",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "helmet"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "breastplate",
+      "cuirass"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "gauntlet",
+      "armored glove"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "greave",
+      "shin guard"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "pauldron",
+      "shoulder armor"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "backplate"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "gorget",
+      "neck guard"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "vambrace",
+      "forearm guard"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "bevor",
+      "chin guard"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "cuisse",
+      "thigh guard"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "sabatons",
+      "sabaton",
+      "armored shoes"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "tasset",
+      "tassets"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "rerebrace",
+      "upper arm defense"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "couter",
+      "elbow cop"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "fauld",
+      "waist defense"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "poleyn",
+      "knee cop"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A part of a camera",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "lens"
+     ],
+     "share": 25.0
+    },
+    {
+     "names": [
+      "shutter"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "image sensor",
+      "sensor"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "viewfinder"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "flash"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "aperture"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "mirror"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "battery compartment",
+      "battery door"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "eyepiece",
+      "eye piece"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "lens mount"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "hot shoe"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "film advance lever"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "tripod socket"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "focusing screen",
+      "focusing glass"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "diopter adjustment",
+      "diopter"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "shutter curtain"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "pentaprism"
+     ],
+     "share": 0.5
+    }
+   ]
+  }
+ ]
+}
