@@ -1,0 +1,904 @@
+{
+ "date": "2026-12-02",
+ "model": "gpt-6-luna",
+ "prompts": [
+  {
+   "text": "A color",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "blue"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "red"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "green"
+     ],
+     "share": 11.0
+    },
+    {
+     "names": [
+      "yellow"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "orange"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "purple"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "pink"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "black"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "white"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "brown"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "gray",
+      "grey"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "turquoise"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "teal"
+     ],
+     "share": 1.7
+    },
+    {
+     "names": [
+      "navy"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "lavender"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "maroon"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "beige"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "magenta",
+      "fuchsia"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "indigo"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "cyan"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "burgundy"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "chartreuse"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "mauve"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "ochre"
+     ],
+     "share": 0.3
+    }
+   ]
+  },
+  {
+   "text": "A vegetable",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "potato"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "carrot"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "broccoli"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "tomato"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "lettuce"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "onion"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "cucumber"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "corn",
+      "maize"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "spinach"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "bell pepper",
+      "sweet pepper",
+      "capsicum"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "cauliflower"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "peas"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "cabbage"
+     ],
+     "share": 1.7
+    },
+    {
+     "names": [
+      "celery"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "zucchini",
+      "courgette"
+     ],
+     "share": 1.4
+    },
+    {
+     "names": [
+      "eggplant",
+      "aubergine"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "radish"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "asparagus"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "artichoke"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "turnip"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "parsnip"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "kohlrabi"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "celeriac",
+      "celery root"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "salsify"
+     ],
+     "share": 0.3
+    }
+   ]
+  },
+  {
+   "text": "A household pet",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "dog"
+     ],
+     "share": 28.0
+    },
+    {
+     "names": [
+      "cat"
+     ],
+     "share": 26.0
+    },
+    {
+     "names": [
+      "rabbit",
+      "bunny"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "hamster"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "guinea pig",
+      "cavy"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "parakeet",
+      "budgerigar",
+      "budgie"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "canary"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "gerbil"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "rat"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "mouse"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "ferret"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "cockatiel"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "lizard"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "snake"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "gecko"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "chinchilla"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "hedgehog"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "tortoise"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "tarantula"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "pigeon"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "sugar glider"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "degu"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "skunk"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "prairie dog"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A keyboard instrument",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "piano"
+     ],
+     "share": 25.0
+    },
+    {
+     "names": [
+      "organ",
+      "pipe organ"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "electronic keyboard",
+      "keyboard"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "synthesizer",
+      "synth"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "accordion"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "harpsichord"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "electric piano"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "celesta"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "clavichord"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "harmonium"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "melodica"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "spinet"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "toy piano"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "calliope"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "virginal"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "clavinet"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "keytar"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "An item used in a laboratory",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "microscope"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "beaker"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "test tube"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "petri dish"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "pipette",
+      "pipet"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "flask",
+      "laboratory flask"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "centrifuge"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "bunsen burner"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "balance"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "graduated cylinder",
+      "measuring cylinder"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "burette"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "crucible"
+     ],
+     "share": 1.6
+    },
+    {
+     "names": [
+      "forceps"
+     ],
+     "share": 1.4
+    },
+    {
+     "names": [
+      "retort stand",
+      "ring stand"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "fume hood"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "mortar and pestle"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "wash bottle"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "desiccator"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "spectroscope"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "safety goggles"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A medieval siege engine",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "catapult"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "trebuchet"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "battering ram"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "ballista"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "siege tower"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "onager"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "mangonel"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "springald"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "scorpion"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "lithobolos"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "petrary"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "helepolis"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "bricole"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "couillard"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A cave formation",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "stalactite"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "stalagmite"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "column"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "flowstone"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "helictite"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "soda straw",
+      "straw stalactite"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "cave popcorn",
+      "coralloid"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "cave bacon",
+      "drapery"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "cave pearl"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "rimstone dam"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "rimstone pool"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "gypsum flower"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "anthodite"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "cave shield"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "moonmilk"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "dogtooth spar"
+     ],
+     "share": 0.3
+    }
+   ]
+  }
+ ]
+}
