@@ -1,0 +1,883 @@
+{
+ "date": "2026-12-03",
+ "model": "gpt-6-luna",
+ "prompts": [
+  {
+   "text": "A type of shoe",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "sneaker",
+      "trainer"
+     ],
+     "share": 24.0
+    },
+    {
+     "names": [
+      "boot"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "sandal"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "flip flop",
+      "thong sandal"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "loafer"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "high heel",
+      "heel"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "slipper"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "ballet flat"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "running shoe"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "hiking shoe"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "clog"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "wedge"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "cleat"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "mary jane"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "moccasin"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "oxford"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "platform shoe"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "mule"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "brogue"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "espadrille"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "tap shoe"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "geta"
+     ],
+     "share": 0.3
+    }
+   ]
+  },
+  {
+   "text": "Something in a refrigerator",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "milk"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "eggs"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "butter"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "cheese"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "yogurt"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "leftovers"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "lettuce"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "apples"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "carrots"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "juice"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "ketchup"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "mayonnaise",
+      "mayo"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "tofu"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "hummus"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "mustard"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "pickles"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "salsa"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "sour cream"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "cream cheese"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "jam"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "kimchi"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "anchovies"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "miso"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "capers"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A kitchen utensil",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "spatula"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "wooden spoon"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "whisk"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "tongs"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "ladle"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "peeler"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "grater"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "rolling pin"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "can opener"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "colander"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "garlic press"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "potato masher"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "slotted spoon"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "kitchen shears"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "citrus reamer"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "mandoline"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "pastry brush"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "zester"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "nutcracker"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "bench scraper"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "melon baller"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "fish turner"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "spider strainer",
+      "spider"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A bird known for diving",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "loon"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "penguin"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "cormorant"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "puffin"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "grebe"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "pelican"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "gannet"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "osprey"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "booby"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "shearwater"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "kingfisher"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "auk"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "guillemot"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "murre"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "darter",
+      "snakebird"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "razorbill"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "merganser"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "anhinga"
+     ],
+     "share": 0.7
+    }
+   ]
+  },
+  {
+   "text": "A type of cheese",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "cheddar"
+     ],
+     "share": 22.0
+    },
+    {
+     "names": [
+      "mozzarella"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "parmesan"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "brie"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "gouda"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "swiss cheese"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "feta"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "blue cheese"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "cream cheese"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "ricotta"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "provolone"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "havarti"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "manchego"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "halloumi"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "cotija"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "taleggio"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "mimolette"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "epoisses"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A type of ancient Greek pot",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "amphora"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "kylix"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "krater",
+      "crater"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "hydria"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "lekythos",
+      "lecythus"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "oinochoe"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "kantharos"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "skyphos"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "aryballos"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "stamnos"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "phiale"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "pelike"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "alabastron"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "psykter"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "loutrophoros"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "dinos"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A part of a microscope",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "eyepiece",
+      "ocular"
+     ],
+     "share": 28.0
+    },
+    {
+     "names": [
+      "objective lens"
+     ],
+     "share": 22.0
+    },
+    {
+     "names": [
+      "stage"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "arm"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "base"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "mirror"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "illuminator",
+      "light source"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "coarse adjustment knob",
+      "coarse focus knob"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "fine adjustment knob",
+      "fine focus knob"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "revolving nosepiece",
+      "nosepiece"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "stage clips"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "body tube"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "condenser"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "mechanical stage"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "iris diaphragm"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "rack stop"
+     ],
+     "share": 0.4
+    }
+   ]
+  }
+ ]
+}
