@@ -1,0 +1,895 @@
+{
+ "date": "2026-12-04",
+ "model": "gpt-6-luna",
+ "prompts": [
+  {
+   "text": "A kind of food",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "pizza"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "pasta"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "rice"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "chicken"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "bread"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "tacos"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "salad"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "hamburger",
+      "burger"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "soup"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "sushi"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "eggs"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "curry"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "french fries",
+      "fries"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "oatmeal",
+      "porridge"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "dumplings"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "chili"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "falafel"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "paella"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "bibimbap"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "ceviche"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "pierogi"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "shakshuka"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "injera"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "tempeh"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A type of book",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "novel"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "mystery novel"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "fantasy novel"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "biography"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "memoir"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "poetry book",
+      "book of poems"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "comic book",
+      "comic"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "cookbook",
+      "recipe book"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "textbook"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "history book"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "science fiction novel",
+      "sci fi novel"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "encyclopedia"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "atlas"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "travel guide"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "diary",
+      "journal"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "short story collection"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "horror novel"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "reference book"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "almanac"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "field guide"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "picture book"
+     ],
+     "share": 0.7
+    }
+   ]
+  },
+  {
+   "text": "A kind of movie",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "comedy"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "action film",
+      "action movie"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "drama"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "horror film",
+      "horror movie"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "romance"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "thriller"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "science fiction film",
+      "sci fi movie"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "fantasy film"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "documentary"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "animated film",
+      "animation"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "musical film"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "western"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "mystery film"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "adventure film"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "crime film"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "war film"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "sports film"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "silent film"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "biopic",
+      "biographical film"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "film noir",
+      "noir"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "mockumentary"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "coming of age film"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A breed of chicken",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "rhode island red"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "leghorn"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "plymouth rock"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "silkie"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "orpington"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "sussex"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "brahma"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "wyandotte"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "australorp"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "cochin"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "marans"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "araucana"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "ameraucana"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "dominique"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "minorca"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "ancona"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "hamburg"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "polish chicken"
+     ],
+     "share": 0.6
+    }
+   ]
+  },
+  {
+   "text": "A type of mushroom",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "button mushroom"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "shiitake"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "portobello"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "oyster mushroom"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "chanterelle"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "morel"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "porcini",
+      "cep"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "enoki"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "cremini",
+      "crimini"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "maitake",
+      "hen of the woods"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "lion's mane"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "puffball"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "fly agaric",
+      "amanita muscaria"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "turkey tail"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "reishi"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "shaggy mane"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "wood ear"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "straw mushroom"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "black trumpet"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "death cap"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A type of pasta sauce",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "marinara"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "pesto"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "alfredo"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "bolognese"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "carbonara"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "arrabbiata"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "puttanesca"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "amatriciana",
+      "sugo all'amatriciana"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "cacio e pepe"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "alla norma"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "alla gricia"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "alle vongole",
+      "clam sauce"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "aglio e olio"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "vodka sauce"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "genovese sauce"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "salsa rosa",
+      "pink sauce"
+     ],
+     "share": 0.6
+    }
+   ]
+  },
+  {
+   "text": "A kind of edible seaweed",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "nori",
+      "laver"
+     ],
+     "share": 22.0
+    },
+    {
+     "names": [
+      "kelp"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "kombu"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "wakame"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "dulse"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "hijiki"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "arame"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "sea lettuce",
+      "ulva"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "irish moss",
+      "carrageen moss"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "sea grapes",
+      "umibudo"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "ogonori"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "sea spaghetti"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "winged kelp"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "sugar kelp"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "sea palm"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "bladderwrack"
+     ],
+     "share": 0.5
+    }
+   ]
+  }
+ ]
+}
