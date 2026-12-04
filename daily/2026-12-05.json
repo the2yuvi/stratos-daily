@@ -1,0 +1,896 @@
+{
+ "date": "2026-12-05",
+ "model": "gpt-6-luna",
+ "prompts": [
+  {
+   "text": "A household chore",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "laundry"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "washing dishes"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "vacuuming"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "sweeping"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "mopping"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "dusting"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "making the bed"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "taking out the trash"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "ironing"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "cleaning the bathroom"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "wiping counters"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "washing windows"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "raking leaves"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "mowing the lawn"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "watering plants"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "changing sheets"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "cleaning gutters"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "unclogging a drain"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "sorting recycling"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "polishing shoes"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "weeding"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "descaling a kettle"
+     ],
+     "share": 0.7
+    }
+   ]
+  },
+  {
+   "text": "A common sound",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "dog barking"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "doorbell ringing"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "phone ringing"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "applause"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "laughter"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "thunder"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "alarm beeping"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "footsteps"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "car horn"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "baby crying"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "clock ticking"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "birds singing",
+      "birdsong"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "water dripping"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "snoring"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "coughing"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "static"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "floorboards creaking"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "kettle whistling"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "owl hooting"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "geese honking"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "coins clinking"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "zipper zipping"
+     ],
+     "share": 0.7
+    }
+   ]
+  },
+  {
+   "text": "A reason to see a doctor",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "common cold"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "headache"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "fever"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "cough"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "back pain"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "sore throat"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "stomachache",
+      "stomach ache"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "rash"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "sprained ankle"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "earache",
+      "ear ache"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "toothache",
+      "tooth ache"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "migraine"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "dizziness"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "fatigue"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "pink eye"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "tinnitus"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "numbness"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "insomnia"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "shingles"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "urinary infection"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "palpitations"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "vertigo"
+     ],
+     "share": 0.8
+    }
+   ]
+  },
+  {
+   "text": "A tool used by a painter",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "paintbrush",
+      "paint brush"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "paint roller"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "palette"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "palette knife"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "easel"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "paint tray"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "spray gun"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "putty knife"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "paint scraper"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "sanding block"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "ladder"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "paint edger"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "mahlstick",
+      "maulstick"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "airbrush",
+      "air brush"
+     ],
+     "share": 1.4
+    },
+    {
+     "names": [
+      "extension pole",
+      "roller extension pole"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "paint comb"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "color shaper"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "caulking gun"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "wire brush"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "paint mixer"
+     ],
+     "share": 0.7
+    }
+   ]
+  },
+  {
+   "text": "A thing used in a theater",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "stage"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "curtain"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "script"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "prop"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "costume"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "spotlight"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "ticket"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "microphone"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "program"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "makeup"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "backdrop"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "headset"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "set piece"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "soundboard"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "scrim"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "orchestra pit"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "followspot",
+      "follow spot"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "cue light"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "fly system"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "stage door"
+     ],
+     "share": 0.7
+    }
+   ]
+  },
+  {
+   "text": "A type of polyhedron",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "cube"
+     ],
+     "share": 30.0
+    },
+    {
+     "names": [
+      "tetrahedron",
+      "triangular pyramid"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "dodecahedron"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "octahedron"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "icosahedron"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "square pyramid"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "triangular prism"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "pentagonal prism"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "hexagonal prism"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "truncated icosahedron",
+      "buckyball"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "rhombic dodecahedron"
+     ],
+     "share": 1.4
+    },
+    {
+     "names": [
+      "cuboctahedron"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "stellated dodecahedron"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "snub cube"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "icosidodecahedron"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "great stellated dodecahedron"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A type of number sequence",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "fibonacci sequence",
+      "fibonacci numbers"
+     ],
+     "share": 30.0
+    },
+    {
+     "names": [
+      "arithmetic sequence"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "geometric sequence"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "prime number sequence",
+      "prime numbers"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "square number sequence",
+      "square numbers"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "triangular number sequence",
+      "triangular numbers"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "powers of two"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "factorial sequence",
+      "factorials"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "lucas sequence",
+      "lucas numbers"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "catalan numbers"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "pell sequence",
+      "pell numbers"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "harmonic sequence"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "tribonacci sequence",
+      "tribonacci numbers"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "look-and-say sequence"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "aliquot sequence"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "mersenne sequence",
+      "mersenne numbers"
+     ],
+     "share": 0.7
+    }
+   ]
+  }
+ ]
+}

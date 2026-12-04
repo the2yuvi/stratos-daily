@@ -1,0 +1,842 @@
+{
+ "date": "2026-12-06",
+ "model": "gpt-6-luna",
+ "prompts": [
+  {
+   "text": "A reason to celebrate",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "birthday"
+     ],
+     "share": 28.0
+    },
+    {
+     "names": [
+      "wedding"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "holiday"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "graduation"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "anniversary"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "new baby"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "promotion"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "retirement"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "engagement"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "new job"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "housewarming"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "winning a competition",
+      "winning a game"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "passing an exam"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "reunion"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "recovery"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "adoption"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "citizenship"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "finishing a project"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "first day of school"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "coming of age"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A thing people do before bed",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "brush teeth",
+      "brush your teeth"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "read"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "set an alarm"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "wash face",
+      "wash your face"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "change into pajamas",
+      "put on pajamas",
+      "change into pyjamas"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "use the bathroom"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "check phone",
+      "check your phone"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "turn off the lights"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "take medication"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "take a shower"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "lock the doors"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "stretch"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "drink water"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "write in a journal"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "set out clothes"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "floss"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "listen to music"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "check tomorrow's schedule"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "charge phone",
+      "put phone on charger"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "close curtains"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "tidy room"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "meditate"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A place people visit on vacation",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "beach"
+     ],
+     "share": 22.0
+    },
+    {
+     "names": [
+      "city"
+     ],
+     "share": 11.0
+    },
+    {
+     "names": [
+      "mountains"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "island"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "national park"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "resort"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "countryside"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "lake"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "theme park"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "campground"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "cruise ship"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "ski resort"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "desert"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "historic town"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "cabin"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "spa"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "safari lodge"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "farm stay"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "hot springs"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "rainforest"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "vineyard"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "cultural heritage site"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "An object used to measure distance",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "ruler"
+     ],
+     "share": 25.0
+    },
+    {
+     "names": [
+      "tape measure",
+      "measuring tape"
+     ],
+     "share": 17.0
+    },
+    {
+     "names": [
+      "odometer"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "yardstick"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "meter stick",
+      "metre stick"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "measuring wheel",
+      "surveyor's wheel",
+      "trundle wheel"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "laser rangefinder",
+      "laser distance meter",
+      "laser distance measurer"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "caliper",
+      "calliper"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "micrometer",
+      "micrometer screw gauge"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "ultrasonic distance sensor",
+      "ultrasonic rangefinder"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "surveyor's chain",
+      "gunter's chain"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "total station"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "stadia rod"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "lidar distance meter",
+      "lidar rangefinder"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "opisometer",
+      "map measurer",
+      "curvimeter"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "dividers"
+     ],
+     "share": 0.8
+    }
+   ]
+  },
+  {
+   "text": "A way to send a short message",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "text message",
+      "sms"
+     ],
+     "share": 30.0
+    },
+    {
+     "names": [
+      "email"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "note"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "instant message",
+      "direct message"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "postcard",
+      "post card"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "voicemail",
+      "voice mail"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "letter"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "telegram"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "memo",
+      "memorandum"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "fax",
+      "facsimile"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "pager message"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "radio call"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "smoke signal"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "signal flags",
+      "flag signal"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "carrier pigeon"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "message in a bottle"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A device used to measure humidity",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "hygrometer",
+      "humidity meter"
+     ],
+     "share": 38.0
+    },
+    {
+     "names": [
+      "psychrometer",
+      "wet and dry bulb hygrometer"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "hair hygrometer"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "chilled mirror hygrometer"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "capacitive hygrometer"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "resistive hygrometer"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "gravimetric hygrometer"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "electrolytic hygrometer"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "lithium chloride hygrometer"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "infrared hygrometer"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "microwave hygrometer"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "spectroscopic hygrometer"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "coulometric hygrometer"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "quartz crystal hygrometer"
+     ],
+     "share": 0.7
+    }
+   ]
+  },
+  {
+   "text": "A device used to measure angles",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "protractor"
+     ],
+     "share": 30.0
+    },
+    {
+     "names": [
+      "clinometer",
+      "inclinometer"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "goniometer"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "theodolite",
+      "transit"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "sextant"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "quadrant"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "bevel protractor"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "total station"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "angle finder"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "angle gauge"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "optical square"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "sine bar"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "autocollimator"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "octant"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "cross-staff"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "graphometer"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "angle encoder",
+      "rotary encoder"
+     ],
+     "share": 0.7
+    }
+   ]
+  }
+ ]
+}
