@@ -1,0 +1,922 @@
+{
+ "date": "2026-12-07",
+ "model": "gpt-6-luna",
+ "prompts": [
+  {
+   "text": "A kind of container",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "box"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "bottle"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "jar"
+     ],
+     "share": 11.0
+    },
+    {
+     "names": [
+      "can",
+      "tin"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "basket"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "bucket",
+      "pail"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "bowl"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "cup"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "carton"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "bag"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "crate"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "jug",
+      "pitcher"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "envelope"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "tub"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "barrel"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "flask"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "urn"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "vial"
+     ],
+     "share": 1.4
+    },
+    {
+     "names": [
+      "cask"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "ewer"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "amphora"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "tiffin",
+      "tiffin carrier"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "cruet"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "canister"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A paper product",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "newspaper"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "tissue"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "toilet paper"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "paper towel"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "notebook"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "envelope"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "cardboard"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "wrapping paper"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "paper bag"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "paper plate"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "paper cup"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "receipt"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "magazine"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "poster"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "greeting card"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "sticky note",
+      "post-it note"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "parchment paper"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "tracing paper"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "carbon paper"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "butcher paper"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "blotting paper"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "origami paper"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A source of light",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "sun"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "light bulb",
+      "bulb"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "candle"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "flashlight",
+      "torch"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "fire"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "lamp"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "lantern"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "star"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "lightning"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "television screen",
+      "tv screen"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "phone screen"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "streetlight",
+      "street lamp"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "led",
+      "light emitting diode"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "neon sign"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "fluorescent tube"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "oil lamp"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "headlamp"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "glow stick"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "computer monitor",
+      "computer screen"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "firefly"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "gas lamp"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "aurora"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "glowworm"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "bioluminescent plankton"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A type of roof",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "gable roof",
+      "gable"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "hip roof",
+      "hipped roof"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "flat roof"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "shed roof",
+      "skillion roof"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "mansard roof"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "gambrel roof"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "saltbox roof"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "butterfly roof"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "bonnet roof"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "a-frame roof"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "sawtooth roof"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "monitor roof"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "barrel roof"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "dome roof"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "jerkinhead roof"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "pyramidal roof"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "dutch gable roof"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "catslide roof"
+     ],
+     "share": 0.6
+    }
+   ]
+  },
+  {
+   "text": "A type of embroidery stitch",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "running stitch"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "backstitch"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "satin stitch"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "chain stitch"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "blanket stitch"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "cross stitch"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "stem stitch"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "split stitch"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "lazy daisy stitch",
+      "detached chain stitch"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "feather stitch"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "herringbone stitch"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "couching stitch",
+      "couching"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "whip stitch"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "seed stitch"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "fly stitch"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "french knot"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "bullion knot",
+      "bullion stitch"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "long and short stitch"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "cretan stitch"
+     ],
+     "share": 0.6
+    }
+   ]
+  },
+  {
+   "text": "A feature of a medieval castle",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "keep"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "moat"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "drawbridge"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "battlement",
+      "crenellation"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "bailey"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "curtain wall"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "gatehouse"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "portcullis"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "arrow slit",
+      "loophole"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "barbican"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "postern",
+      "postern gate"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "murder hole"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "machicolation"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "oubliette"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "sally port"
+     ],
+     "share": 0.9
+    }
+   ]
+  },
+  {
+   "text": "A named nebula",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "orion nebula",
+      "messier 42",
+      "m42"
+     ],
+     "share": 25.0
+    },
+    {
+     "names": [
+      "crab nebula",
+      "messier 1",
+      "m1"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "ring nebula",
+      "messier 57",
+      "lyra nebula"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "eagle nebula",
+      "messier 16",
+      "m16"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "horsehead nebula"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "helix nebula"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "lagoon nebula",
+      "messier 8",
+      "m8"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "trifid nebula",
+      "messier 20",
+      "m20"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "dumbbell nebula",
+      "messier 27",
+      "m27"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "carina nebula",
+      "eta carinae nebula"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "tarantula nebula",
+      "30 doradus"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "veil nebula",
+      "cygnus loop"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "cat's eye nebula",
+      "ngc 6543"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "rosette nebula"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "crescent nebula"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "boomerang nebula"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "butterfly nebula",
+      "bug nebula",
+      "ngc 6302"
+     ],
+     "share": 0.7
+    }
+   ]
+  }
+ ]
+}
