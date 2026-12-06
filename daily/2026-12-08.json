@@ -1,0 +1,896 @@
+{
+ "date": "2026-12-08",
+ "model": "gpt-6-luna",
+ "prompts": [
+  {
+   "text": "A thing with a screen",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "smartphone",
+      "mobile phone"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "tablet"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "laptop",
+      "notebook computer"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "television",
+      "tv"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "desktop monitor",
+      "computer monitor"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "smartwatch"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "e-reader",
+      "electronic reader"
+     ],
+     "share": 3.5
+    },
+    {
+     "names": [
+      "digital camera"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "handheld game console"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "calculator"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "digital alarm clock"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "gps navigator",
+      "sat nav"
+     ],
+     "share": 1.6
+    },
+    {
+     "names": [
+      "atm",
+      "cash machine"
+     ],
+     "share": 1.4
+    },
+    {
+     "names": [
+      "ticket kiosk"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "digital picture frame"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "camcorder"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "baby monitor"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "fitness tracker"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "thermostat"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "microwave oven"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "car dashboard display"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "video doorbell"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A thing kept in a wallet",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "cash"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "coins"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "debit card"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "credit card"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "drivers license",
+      "driving licence"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "identity card",
+      "id card"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "transit pass",
+      "bus pass"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "insurance card"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "library card"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "business card"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "gift card"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "loyalty card",
+      "rewards card"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "photograph",
+      "photo"
+     ],
+     "share": 1.6
+    },
+    {
+     "names": [
+      "receipt"
+     ],
+     "share": 1.4
+    },
+    {
+     "names": [
+      "check",
+      "cheque"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "foreign banknote"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "hotel key card"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "membership card"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "emergency contact card"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "postage stamp"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "spare key"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "folded shopping list"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A thing seen along a road",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "traffic light",
+      "stoplight"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "road sign"
+     ],
+     "share": 11.0
+    },
+    {
+     "names": [
+      "crosswalk",
+      "pedestrian crossing"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "pothole"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "curb",
+      "kerb"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "guardrail",
+      "crash barrier"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "speed bump",
+      "sleeping policeman"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "traffic cone",
+      "road cone"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "lane marking",
+      "road marking"
+     ],
+     "share": 3.5
+    },
+    {
+     "names": [
+      "sidewalk",
+      "pavement"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "manhole cover"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "storm drain",
+      "street drain"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "bollard"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "median",
+      "central reservation"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "roundabout",
+      "traffic circle"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "toll booth"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "speed camera",
+      "traffic camera"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "rumble strip"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "cats eye",
+      "cat's eye"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "cattle grid",
+      "cattle guard"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "bus stop"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "mile marker",
+      "milepost"
+     ],
+     "share": 0.3
+    }
+   ]
+  },
+  {
+   "text": "A type of musical scale",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "major scale"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "natural minor scale",
+      "aeolian mode"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "pentatonic scale"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "blues scale"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "harmonic minor scale"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "melodic minor scale"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "whole tone scale"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "chromatic scale"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "dorian mode",
+      "dorian scale"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "mixolydian mode",
+      "mixolydian scale"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "lydian mode",
+      "lydian scale"
+     ],
+     "share": 1.7
+    },
+    {
+     "names": [
+      "phrygian mode",
+      "phrygian scale"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "diminished scale",
+      "octatonic scale"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "bebop scale"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "locrian mode",
+      "locrian scale"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "augmented scale"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "double harmonic scale"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "hungarian minor scale"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "hirajoshi scale",
+      "hirajoshi"
+     ],
+     "share": 0.6
+    }
+   ]
+  },
+  {
+   "text": "A type of coral",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "brain coral"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "staghorn coral"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "elkhorn coral"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "table coral"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "pillar coral"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "fire coral"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "black coral"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "blue coral"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "organ pipe coral"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "mushroom coral"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "lettuce coral"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "fan coral"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "bubble coral"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "finger coral"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "cabbage coral"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "boulder coral"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "lace coral"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "cup coral"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A type of metamorphic rock",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "marble"
+     ],
+     "share": 24.0
+    },
+    {
+     "names": [
+      "slate"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "gneiss"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "schist"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "quartzite"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "phyllite"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "amphibolite"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "serpentinite"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "hornfels"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "migmatite"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "eclogite"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "granulite"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "blueschist"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "greenstone"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "soapstone",
+      "steatite"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "metaconglomerate"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "An extinct hominin species",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "homo neanderthalensis",
+      "neanderthal"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "homo erectus"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "homo habilis"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "homo floresiensis"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "homo heidelbergensis"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "australopithecus afarensis"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "homo naledi"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "australopithecus africanus"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "homo antecessor"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "paranthropus boisei"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "homo rudolfensis"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "paranthropus robustus"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "homo luzonensis"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "australopithecus sediba"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "australopithecus anamensis"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "paranthropus aethiopicus"
+     ],
+     "share": 0.6
+    }
+   ]
+  }
+ ]
+}
