@@ -1,0 +1,995 @@
+{
+ "date": "2026-12-09",
+ "model": "gpt-6-luna",
+ "prompts": [
+  {
+   "text": "A kind of personal electronic device",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "smartphone",
+      "mobile phone",
+      "cell phone",
+      "cellular phone"
+     ],
+     "share": 25.0
+    },
+    {
+     "names": [
+      "tablet",
+      "tablet computer"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "laptop",
+      "notebook computer"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "desktop computer"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "television",
+      "tv"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "digital camera"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "smartwatch",
+      "smart watch"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "calculator"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "printer"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "radio receiver"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "wireless router",
+      "wi-fi router"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "fitness tracker",
+      "activity tracker"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "e-reader",
+      "ereader",
+      "electronic reader"
+     ],
+     "share": 1.6
+    },
+    {
+     "names": [
+      "home game console",
+      "video game console"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "modem"
+     ],
+     "share": 1.4
+    },
+    {
+     "names": [
+      "scanner"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "camcorder"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "handheld game console",
+      "handheld gaming device"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "smart speaker"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "digital voice recorder",
+      "voice recorder"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "projector"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "gps device",
+      "gps receiver"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "portable media player",
+      "mp3 player"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "hearing aid"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "portable dvd player"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A place to stay overnight",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "hotel"
+     ],
+     "share": 25.0
+    },
+    {
+     "names": [
+      "motel"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "hostel"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "resort"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "inn"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "cabin"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "bed and breakfast",
+      "b and b"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "campground"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "lodge"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "vacation rental",
+      "holiday rental"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "guesthouse",
+      "guest house"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "rental apartment",
+      "holiday apartment"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "dormitory",
+      "dorm"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "homestay",
+      "home stay"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "houseboat"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "caravan park",
+      "rv park"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "treehouse",
+      "tree house"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "capsule hotel"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "alpine hut",
+      "mountain hut"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "ryokan"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "pension"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "yurt"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "agriturismo"
+     ],
+     "share": 0.4
+    }
+   ]
+  },
+  {
+   "text": "A relative in a family",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "mother",
+      "mom",
+      "mum"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "father",
+      "dad",
+      "daddy"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "sister"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "brother"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "grandmother",
+      "grandma",
+      "granny"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "aunt",
+      "auntie"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "uncle"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "cousin"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "son"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "daughter"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "grandfather",
+      "grandpa",
+      "gramps"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "niece"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "nephew"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "grandson"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "granddaughter"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "stepmother",
+      "stepmom",
+      "stepmum"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "stepfather",
+      "stepdad"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "stepsister"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "stepbrother"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "half-sister"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "mother-in-law"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "father-in-law"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "brother-in-law"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "godparent"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A type of medical specialist",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "pediatrician",
+      "paediatrician"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "cardiologist"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "surgeon"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "dermatologist"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "psychiatrist"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "neurologist"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "ophthalmologist",
+      "eye doctor"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "gynecologist",
+      "gynaecologist"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "orthopedist",
+      "orthopaedist"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "oncologist"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "urologist"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "dentist"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "endocrinologist"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "gastroenterologist"
+     ],
+     "share": 1.6
+    },
+    {
+     "names": [
+      "allergist"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "radiologist"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "pulmonologist"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "rheumatologist"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "nephrologist"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "hematologist",
+      "haematologist"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "geriatrician"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "otolaryngologist",
+      "ent doctor"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A type of academic degree",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "bachelor's degree",
+      "bachelors degree"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "master's degree",
+      "masters degree"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "associate degree"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "doctoral degree"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "doctor of philosophy",
+      "phd",
+      "dphil"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "bachelor of arts",
+      "ba"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "bachelor of science",
+      "bs",
+      "bsc"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "mba"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "doctor of medicine",
+      "md"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "juris doctor",
+      "jd"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "master of fine arts",
+      "mfa"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "associate of arts",
+      "aa"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "doctor of education",
+      "edd"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "dvm"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "bachelor of fine arts",
+      "bfa"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "master of laws",
+      "llm"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "doctor of dental surgery",
+      "dds"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "master of engineering",
+      "meng"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "honorary degree"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "A type of glacial landform",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "moraine"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "fjord"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "cirque",
+      "corrie",
+      "cwm"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "drumlin"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "arete"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "horn"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "tarn"
+     ],
+     "share": 1.3
+    },
+    {
+     "names": [
+      "esker"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "hanging valley"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "u-shaped valley",
+      "glacial trough"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "kettle lake",
+      "kettle"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "outwash plain"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "glacial erratic"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "nunatak"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "kame"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "roche moutonnee"
+     ],
+     "share": 0.3
+    }
+   ]
+  },
+  {
+   "text": "A named dinosaur",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "tyrannosaurus rex",
+      "t rex"
+     ],
+     "share": 25.0
+    },
+    {
+     "names": [
+      "triceratops"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "stegosaurus"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "velociraptor"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "brontosaurus",
+      "brontosaurus excelsus"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "brachiosaurus"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "ankylosaurus"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "diplodocus"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "spinosaurus"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "allosaurus"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "iguanodon"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "parasaurolophus"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "compsognathus"
+     ],
+     "share": 0.9
+    },
+    {
+     "names": [
+      "oviraptor"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "carnotaurus"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "microraptor"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "therizinosaurus"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "dilophosaurus"
+     ],
+     "share": 0.4
+    }
+   ]
+  }
+ ]
+}
