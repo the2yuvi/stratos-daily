@@ -1,0 +1,690 @@
+[
+  [
+    {
+      "text": "Name something used to measure time",
+      "difficulty": "easy",
+      "answers": [
+        {
+          "names": ["clock"],
+          "share": 28
+        },
+        {
+          "names": ["watch"],
+          "share": 22
+        },
+        {
+          "names": ["timer"],
+          "share": 16
+        },
+        {
+          "names": ["hourglass", "sand timer"],
+          "share": 9
+        },
+        {
+          "names": ["sundial"],
+          "share": 4
+        },
+        {
+          "names": ["metronome"],
+          "share": 2
+        },
+        {
+          "names": ["stopwatch"],
+          "share": 1.0
+        },
+        {
+          "names": ["chronometer"],
+          "share": 1.0
+        },
+        {
+          "names": ["alarm clock"],
+          "share": 1.0
+        },
+        {
+          "names": ["wall clock"],
+          "share": 1.0
+        },
+        {
+          "names": ["water clock", "clepsydra"],
+          "share": 1.0
+        },
+        {
+          "names": ["kitchen timer"],
+          "share": 0.5
+        },
+        {
+          "names": ["chess clock"],
+          "share": 0.5
+        },
+        {
+          "names": ["pocket watch"],
+          "share": 0.5
+        },
+        {
+          "names": ["pendulum clock"],
+          "share": 0.5
+        },
+        {
+          "names": ["grandfather clock"],
+          "share": 0.5
+        },
+        {
+          "names": ["digital clock"],
+          "share": 0.5
+        },
+        {
+          "names": ["atomic clock"],
+          "share": 0.5
+        },
+        {
+          "names": ["wristwatch"],
+          "share": 0.5
+        },
+        {
+          "names": ["candle clock"],
+          "share": 0.5
+        },
+        {
+          "names": ["incense clock"],
+          "share": 0.5
+        },
+        {
+          "names": ["chronograph"],
+          "share": 0.5
+        },
+        {
+          "names": ["egg timer"],
+          "share": 0.5
+        }
+      ]
+    },
+    {
+      "text": "Name a bowed string instrument",
+      "difficulty": "medium",
+      "answers": [
+        {
+          "names": ["violin"],
+          "share": 32
+        },
+        {
+          "names": ["cello"],
+          "share": 24
+        },
+        {
+          "names": ["double bass"],
+          "share": 16
+        },
+        {
+          "names": ["viola"],
+          "share": 12
+        },
+        {
+          "names": ["rebab"],
+          "share": 3
+        },
+        {
+          "names": ["nyckelharpa"],
+          "share": 1
+        },
+        {
+          "names": ["erhu"],
+          "share": 0.5
+        },
+        {
+          "names": ["kamancheh"],
+          "share": 0.5
+        },
+        {
+          "names": ["sarangi"],
+          "share": 0.5
+        },
+        {
+          "names": ["morin khuur", "horsehead fiddle"],
+          "share": 0.5
+        },
+        {
+          "names": ["gadulka"],
+          "share": 0.5
+        },
+        {
+          "names": ["hardanger fiddle"],
+          "share": 0.5
+        },
+        {
+          "names": ["rebec"],
+          "share": 0.2
+        },
+        {
+          "names": ["viola da gamba", "viol"],
+          "share": 0.2
+        },
+        {
+          "names": ["kokyu"],
+          "share": 0.2
+        },
+        {
+          "names": ["jinghu"],
+          "share": 0.2
+        },
+        {
+          "names": ["zhonghu"],
+          "share": 0.2
+        },
+        {
+          "names": ["gaohu"],
+          "share": 0.2
+        },
+        {
+          "names": ["banhu"],
+          "share": 0.2
+        },
+        {
+          "names": ["sihu"],
+          "share": 0.2
+        },
+        {
+          "names": ["esraj"],
+          "share": 0.2
+        },
+        {
+          "names": ["dilruba"],
+          "share": 0.2
+        },
+        {
+          "names": ["masenqo"],
+          "share": 0.2
+        },
+        {
+          "names": ["endingidi"],
+          "share": 0.2
+        },
+        {
+          "names": ["crwth"],
+          "share": 0.2
+        },
+        {
+          "names": ["tagelharpa"],
+          "share": 0.2
+        },
+        {
+          "names": ["gudok"],
+          "share": 0.2
+        }
+      ]
+    },
+    {
+      "text": "Name an item used in a hand sewing kit",
+      "difficulty": "easy",
+      "answers": [
+        {
+          "names": ["needle"],
+          "share": 29
+        },
+        {
+          "names": ["thread"],
+          "share": 25
+        },
+        {
+          "names": ["scissors"],
+          "share": 19
+        },
+        {
+          "names": ["thimble"],
+          "share": 9
+        },
+        {
+          "names": ["seam ripper"],
+          "share": 4
+        },
+        {
+          "names": ["needle threader"],
+          "share": 2
+        },
+        {
+          "names": ["sewing pins", "straight pins"],
+          "share": 0.6
+        },
+        {
+          "names": ["pincushion", "pin cushion"],
+          "share": 0.6
+        },
+        {
+          "names": ["measuring tape", "tape measure"],
+          "share": 0.6
+        },
+        {
+          "names": ["tailor's chalk", "tailors chalk"],
+          "share": 0.6
+        },
+        {
+          "names": ["fabric marker"],
+          "share": 0.6
+        },
+        {
+          "names": ["embroidery hoop"],
+          "share": 0.6
+        },
+        {
+          "names": ["safety pins"],
+          "share": 0.3
+        },
+        {
+          "names": ["tracing wheel"],
+          "share": 0.3
+        },
+        {
+          "names": ["darning needle"],
+          "share": 0.3
+        },
+        {
+          "names": ["darning egg"],
+          "share": 0.3
+        },
+        {
+          "names": ["embroidery floss"],
+          "share": 0.3
+        },
+        {
+          "names": ["thread spool"],
+          "share": 0.3
+        },
+        {
+          "names": ["wax"],
+          "share": 0.3
+        },
+        {
+          "names": ["stitch gauge"],
+          "share": 0.3
+        },
+        {
+          "names": ["pinking shears"],
+          "share": 0.3
+        },
+        {
+          "names": ["fabric shears"],
+          "share": 0.3
+        },
+        {
+          "names": ["snaps"],
+          "share": 0.3
+        },
+        {
+          "names": ["hooks and eyes"],
+          "share": 0.3
+        },
+        {
+          "names": ["spare buttons"],
+          "share": 0.3
+        },
+        {
+          "names": ["sewing clips"],
+          "share": 0.3
+        }
+      ]
+    },
+    {
+      "text": "Name an animal with a striped coat",
+      "difficulty": "easy",
+      "answers": [
+        {
+          "names": ["zebra"],
+          "share": 34
+        },
+        {
+          "names": ["tiger"],
+          "share": 30
+        },
+        {
+          "names": ["chipmunk"],
+          "share": 8
+        },
+        {
+          "names": ["okapi"],
+          "share": 4
+        },
+        {
+          "names": ["banded mongoose"],
+          "share": 2
+        },
+        {
+          "names": ["striped hyena"],
+          "share": 1
+        },
+        {
+          "names": ["striped skunk"],
+          "share": 1.1
+        },
+        {
+          "names": ["raccoon"],
+          "share": 1.1
+        },
+        {
+          "names": ["ring-tailed lemur"],
+          "share": 1.1
+        },
+        {
+          "names": ["striped polecat"],
+          "share": 1.1
+        },
+        {
+          "names": ["zebra duiker"],
+          "share": 1.1
+        },
+        {
+          "names": ["bongo"],
+          "share": 1.1
+        },
+        {
+          "names": ["greater kudu"],
+          "share": 0.6
+        },
+        {
+          "names": ["lesser kudu"],
+          "share": 0.6
+        },
+        {
+          "names": ["nyala"],
+          "share": 0.6
+        },
+        {
+          "names": ["sitatunga"],
+          "share": 0.6
+        },
+        {
+          "names": ["numbat"],
+          "share": 0.6
+        },
+        {
+          "names": ["tasmanian tiger", "thylacine"],
+          "share": 0.6
+        },
+        {
+          "names": ["striped possum"],
+          "share": 0.6
+        },
+        {
+          "names": ["tiger quoll"],
+          "share": 0.6
+        },
+        {
+          "names": ["banded palm civet"],
+          "share": 0.6
+        },
+        {
+          "names": ["three-striped palm squirrel"],
+          "share": 0.6
+        },
+        {
+          "names": ["ground squirrel"],
+          "share": 0.6
+        },
+        {
+          "names": ["zebra mouse", "striped grass mouse"],
+          "share": 0.6
+        }
+      ]
+    },
+    {
+      "text": "Name a tool for drawing a straight line",
+      "difficulty": "medium",
+      "answers": [
+        {
+          "names": ["ruler"],
+          "share": 32
+        },
+        {
+          "names": ["straightedge"],
+          "share": 24
+        },
+        {
+          "names": ["chalk line", "snap line"],
+          "share": 12
+        },
+        {
+          "names": ["T-square"],
+          "share": 8
+        },
+        {
+          "names": ["set square"],
+          "share": 5
+        },
+        {
+          "names": ["marking gauge"],
+          "share": 2
+        },
+        {
+          "names": ["drafting triangle"],
+          "share": 1.0
+        },
+        {
+          "names": ["yardstick"],
+          "share": 1.0
+        },
+        {
+          "names": ["metre stick", "meter stick"],
+          "share": 1.0
+        },
+        {
+          "names": ["laser level"],
+          "share": 1.0
+        },
+        {
+          "names": ["spirit level"],
+          "share": 1.0
+        },
+        {
+          "names": ["drawing board guide"],
+          "share": 1.0
+        },
+        {
+          "names": ["parallel rule"],
+          "share": 0.5
+        },
+        {
+          "names": ["steel rule"],
+          "share": 0.5
+        },
+        {
+          "names": ["carpenter square"],
+          "share": 0.5
+        },
+        {
+          "names": ["framing square"],
+          "share": 0.5
+        },
+        {
+          "names": ["combination square"],
+          "share": 0.5
+        },
+        {
+          "names": ["speed square"],
+          "share": 0.5
+        },
+        {
+          "names": ["try square"],
+          "share": 0.5
+        },
+        {
+          "names": ["drywall square"],
+          "share": 0.5
+        },
+        {
+          "names": ["painter's tape", "painter tape"],
+          "share": 0.5
+        },
+        {
+          "names": ["stencil edge"],
+          "share": 0.5
+        }
+      ]
+    },
+    {
+      "text": "Name a cloud genus",
+      "difficulty": "hard",
+      "answers": [
+        {
+          "names": ["cumulus"],
+          "share": 28
+        },
+        {
+          "names": ["stratus"],
+          "share": 23
+        },
+        {
+          "names": ["cirrus"],
+          "share": 19
+        },
+        {
+          "names": ["cumulonimbus"],
+          "share": 10
+        },
+        {
+          "names": ["altostratus"],
+          "share": 5
+        },
+        {
+          "names": ["cirrocumulus"],
+          "share": 2
+        },
+        {
+          "names": ["altocumulus"],
+          "share": 1.9
+        },
+        {
+          "names": ["cirrostratus"],
+          "share": 1.9
+        },
+        {
+          "names": ["nimbostratus"],
+          "share": 1.9
+        },
+        {
+          "names": ["stratocumulus"],
+          "share": 1.9
+        }
+      ]
+    },
+    {
+      "text": "Name a drawing medium",
+      "difficulty": "hard",
+      "answers": [
+        {
+          "names": ["graphite"],
+          "share": 27
+        },
+        {
+          "names": ["charcoal"],
+          "share": 23
+        },
+        {
+          "names": ["ink"],
+          "share": 20
+        },
+        {
+          "names": ["pastel"],
+          "share": 14
+        },
+        {
+          "names": ["silverpoint"],
+          "share": 3
+        },
+        {
+          "names": ["sanguine chalk"],
+          "share": 2
+        },
+        {
+          "names": ["colored pencil", "coloured pencil"],
+          "share": 0.4
+        },
+        {
+          "names": ["wax crayon"],
+          "share": 0.4
+        },
+        {
+          "names": ["oil pastel"],
+          "share": 0.4
+        },
+        {
+          "names": ["soft pastel"],
+          "share": 0.4
+        },
+        {
+          "names": ["chalk"],
+          "share": 0.4
+        },
+        {
+          "names": ["white charcoal"],
+          "share": 0.4
+        },
+        {
+          "names": ["carbon pencil"],
+          "share": 0.2
+        },
+        {
+          "names": ["conté crayon", "conte crayon"],
+          "share": 0.2
+        },
+        {
+          "names": ["watercolor", "watercolour"],
+          "share": 0.2
+        },
+        {
+          "names": ["gouache"],
+          "share": 0.2
+        },
+        {
+          "names": ["marker"],
+          "share": 0.2
+        },
+        {
+          "names": ["felt-tip pen", "felt tip pen"],
+          "share": 0.2
+        },
+        {
+          "names": ["ballpoint pen"],
+          "share": 0.2
+        },
+        {
+          "names": ["india ink"],
+          "share": 0.2
+        },
+        {
+          "names": ["sepia ink"],
+          "share": 0.2
+        },
+        {
+          "names": ["sumi ink"],
+          "share": 0.2
+        },
+        {
+          "names": ["metalpoint"],
+          "share": 0.2
+        },
+        {
+          "names": ["copperpoint"],
+          "share": 0.2
+        },
+        {
+          "names": ["paint pen"],
+          "share": 0.2
+        },
+        {
+          "names": ["graphite powder"],
+          "share": 0.2
+        },
+        {
+          "names": ["charcoal powder"],
+          "share": 0.2
+        },
+        {
+          "names": ["water-soluble graphite"],
+          "share": 0.2
+        },
+        {
+          "names": ["watercolor pencil", "watercolour pencil"],
+          "share": 0.2
+        }
+      ]
+    }
+  ]
+]
