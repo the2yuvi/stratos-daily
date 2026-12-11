@@ -16,6 +16,7 @@ Environment:
 """
 
 import datetime
+import hashlib
 import json
 import os
 import pathlib
@@ -23,6 +24,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "daily"
@@ -33,6 +35,14 @@ PREFERRED_MODELS = ["gpt-6-luna", "gpt-5.6-luna", "gpt-5.4-mini", "gpt-4.1-mini"
 
 PROMPT_OK = re.compile(r"^[A-Za-z0-9 ',.?!-]{4,60}$")
 NAME_OK = re.compile(r"^[A-Za-z0-9 '-]{1,28}$")
+ANSWER_COUNTS = {"easy": (65, 80), "medium": (55, 70), "hard": (45, 60)}
+
+
+def grade_for_share(share):
+    for floor, grade in ((20, "common"), (10, "familiar"), (5, "unusual"), (2, "rare")):
+        if share >= floor:
+            return grade
+    return "stellar"
 
 INSTRUCTIONS = """You write the daily round for a word game.
 
@@ -52,33 +62,39 @@ Rules for prompts:
 - Cover seven different subjects.
 - Do not reuse or lightly reword any prompt in the AVOID list.
 
-For easy prompts give 20 to 26 distinct valid answers, for medium 16 to 22,
-and for hard 12 to 18. Pick categories wide enough to meet these counts.
-Include at least four genuinely uncommon answers below 2 percent per
-prompt. Do not pad the list with near-duplicates or borderline answers.
-Use aliases for regional spellings and equivalent names, not for distinct answers.
-For each answer give:
+In the same reply, include the complete accepted-answer dictionary for all seven
+prompts. Give 65 to 80 distinct valid answers for each easy prompt, 55 to 70
+for each medium prompt, and 45 to 60 for each hard prompt. Difficulty reflects
+how readily players can think of answers, not how many valid answers exist.
+Choose subjects wide enough to meet the counts without borderline examples.
+Include obvious answers and at least ten genuinely uncommon answers below 2
+percent per prompt. Use aliases for regional spellings and equivalent names
+only. Include familiar regional terms and abbreviations when unambiguous.
+Don't use aliases to group distinct examples or inflate counts with plurals.
+For each dictionary entry give:
 - "names": the main spelling first, then other spellings or synonyms that
   should count as the same answer. Lower case, letters, digits, spaces,
   hyphens and apostrophes only, at most 28 characters each.
-- "share": your estimate of the percentage of people who would give this
-  answer first, between 0.3 and 45. Include the obvious answers as well as
-  several obscure ones. Shares within a prompt must add up to at most 100.
+- "share": estimated percentage of first answers, from 0.1 to 45, with at
+  most one decimal place. All shares for a prompt must total at most 100.
+- "grade": "common" (20 or higher), "familiar" (10 to under 20),
+  "unusual" (5 to under 10), "rare" (2 to under 5), or "stellar" (under 2).
+  Use the grade that matches the exact share in this entry.
 
 Reply with JSON only, in exactly this shape:
-{"prompts":[{"text":"...","difficulty":"easy","answers":[{"names":["..."],"share":12.5}]}]}
+{"prompts":[{"text":"...","difficulty":"easy","answers":[{"names":["..."],"share":12.5,"grade":"familiar"}]}]}
 """
 
 
 def http(method, path, body=None):
     key = os.environ.get("OPENAI_API_KEY", "").strip()
     if not key:
-        sys.exit("OPENAI_API_KEY is not set. Add it under Settings > Secrets and variables > Actions.")
+        sys.exit("OPENAI_API_KEY is not set. The scheduled workflow reads the STRATOS repository secret.")
     data = json.dumps(body).encode() if body is not None else None
     req = urllib.request.Request(API + path, data=data, method=method)
     req.add_header("Authorization", "Bearer " + key)
     req.add_header("Content-Type", "application/json")
-    with urllib.request.urlopen(req, timeout=120) as resp:
+    with urllib.request.urlopen(req, timeout=240 if method == "POST" else 30) as resp:
         return json.loads(resp.read().decode())
 
 
@@ -123,6 +139,77 @@ def extract_json(text):
     return json.loads(text[start:end + 1])
 
 
+def normalized(value):
+    folded = unicodedata.normalize("NFD", value.lower())
+    words = "".join(c if c.isalnum() else " " for c in folded if not unicodedata.combining(c)).split()
+    while len(words) > 1 and words[0] in {"a", "an", "the", "some", "my"}:
+        words.pop(0)
+    return " ".join(words)
+
+
+def validate_edition(obj, date):
+    if obj.get("date") != date or any(obj.get(field, 1) != 1 for field in
+                                     ("schemaVersion", "scoreVersion", "aliasVersion")):
+        raise ValueError("unexpected edition date or version")
+    prompts = obj.get("prompts")
+    if not isinstance(prompts, list) or len(prompts) != 7:
+        raise ValueError("expected seven prompts")
+    titles = set()
+    base = 1_000_000 + (datetime.date.fromisoformat(date) - datetime.date(2026, 1, 1)).days * 10
+    for index, prompt in enumerate(prompts):
+        if prompt.get("id", base + index) != base + index:
+            raise ValueError("invalid prompt ID")
+        title = prompt["text"]
+        key = normalized(title)
+        if not key or key in titles or len(title.encode()) > 160:
+            raise ValueError("invalid or duplicate category")
+        titles.add(key)
+        answers = prompt["answers"]
+        if not 3 <= len(answers) <= 80:
+            raise ValueError("invalid answer count")
+        names = {}
+        for index, answer in enumerate(answers):
+            if not 0 < answer["share"] <= 100 or not 1 <= len(answer["names"]) <= 12:
+                raise ValueError("invalid answer ranks or aliases")
+            if "grade" in answer and answer["grade"] != grade_for_share(answer["share"]):
+                raise ValueError("answer grade does not match its share")
+            for name in answer["names"]:
+                alias = normalized(name)
+                if not alias or len(name) > 28 or names.setdefault(alias, index) != index:
+                    raise ValueError("ambiguous answer alias")
+
+
+def encode_edition(path, obj):
+    base = 1_000_000 + (datetime.date.fromisoformat(path.stem) - datetime.date(2026, 1, 1)).days * 10
+    obj = {**obj, "prompts": [{**p, "id": base + i} for i, p in enumerate(obj["prompts"])]}
+    raw = (json.dumps(obj, ensure_ascii=False, indent=1) + "\n").encode()
+    validate_edition(json.loads(raw), path.stem)
+    pending = path.with_suffix(".pending")
+    pending.write_bytes(raw)
+    pending.replace(path)
+
+
+def update_index():
+    editions = []
+    for path in sorted(OUT.glob("20??-??-??.json")):
+        datetime.date.fromisoformat(path.stem)
+        blob = path.read_bytes()
+        if len(blob) > 256 * 1024:
+            raise ValueError("edition is too large: " + path.stem)
+        edition = json.loads(blob)
+        try:
+            validate_edition(edition, path.stem)
+        except ValueError:
+            if "schemaVersion" in edition:
+                raise
+            print(f"{path.stem}: excluded an invalid legacy edition from the index", file=sys.stderr)
+            continue
+        editions.append({"date": path.stem, "revision": hashlib.sha256(blob).hexdigest()})
+    staged = OUT / "index.pending"
+    staged.write_text(json.dumps({"schemaVersion": 1, "editions": editions}, separators=(",", ":")) + "\n")
+    staged.replace(OUT / "index.json")
+
+
 def validate(obj):
     """Return a cleaned list of seven prompts or raise ValueError."""
     prompts = obj.get("prompts") if isinstance(obj, dict) else None
@@ -139,27 +226,46 @@ def validate(obj):
         difficulty = str(p.get("difficulty", "")).lower()
         if difficulty not in ("easy", "medium", "hard"):
             raise ValueError("bad difficulty for %r" % text)
-        answers, used = [], set()
+        answers, canonicals = [], set()
         for a in p.get("answers", []) or []:
             try:
                 share = float(a.get("share"))
             except (TypeError, ValueError):
                 continue
-            if not 0.3 <= share <= 45:
+            if not 0.1 <= share <= 45:
                 continue
-            names = []
-            for n in a.get("names", []) or []:
-                n = " ".join(str(n).lower().split())
-                if NAME_OK.match(n) and n not in used:
-                    used.add(n)
-                    names.append(n)
-            if names:
-                answers.append({"names": names, "share": round(share, 1)})
-        minimum = {"easy": 20, "medium": 16, "hard": 12}[difficulty]
-        if len(answers) < minimum:
-            raise ValueError("fewer than %d usable answers for %r" % (minimum, text))
-        if sum(a["share"] < 2 for a in answers) < 4:
-            raise ValueError("fewer than four uncommon answers for %r" % text)
+            share = round(share, 1)
+            grade = grade_for_share(share)
+            if a.get("grade") != grade:
+                raise ValueError("missing or inconsistent answer grade for %r" % text)
+            raw_names = a.get("names")
+            if not isinstance(raw_names, list) or not raw_names or not all(isinstance(n, str) for n in raw_names):
+                continue
+            names = [" ".join(n.lower().split()) for n in raw_names]
+            key = normalized(names[0])
+            if not key or not NAME_OK.fullmatch(names[0]):
+                continue
+            if key in canonicals:
+                raise ValueError("duplicate canonical answer for %r" % text)
+            canonicals.add(key)
+            answers.append({"names": names, "share": share, "grade": grade})
+        used = canonicals.copy()
+        for answer in answers:
+            main, *aliases = answer["names"]
+            names = [main]
+            for alias in aliases:
+                key = normalized(alias)
+                if NAME_OK.fullmatch(alias) and key and key not in used:
+                    used.add(key)
+                    names.append(alias)
+                    if len(names) == 12:
+                        break
+            answer["names"] = names
+        minimum, maximum = ANSWER_COUNTS[difficulty]
+        if not minimum <= len(answers) <= maximum:
+            raise ValueError("expected %d–%d usable answers for %r" % (minimum, maximum, text))
+        if sum(a["grade"] == "stellar" for a in answers) < 10:
+            raise ValueError("fewer than ten stellar answers for %r" % text)
         if sum(round(a["share"] * 10) for a in answers) > 1000:
             raise ValueError("answer shares exceed 100 percent for %r" % text)
         answers.sort(key=lambda a: -a["share"])
@@ -189,31 +295,42 @@ def generate(date, model):
     for attempt in range(1, ATTEMPTS + 1):
         try:
             prompts = validate(extract_json(ask(model, request)))
-            lowered = {t.lower() for t in avoid}
-            if any(p["text"].lower() in lowered for p in prompts):
+            lowered = {normalized(t) for t in avoid}
+            if any(normalized(p["text"]) in lowered for p in prompts):
                 raise ValueError("repeated a recent prompt")
-            return {"date": date, "model": model, "prompts": prompts}
+            edition = {"date": date, "model": model, "schemaVersion": 1, "scoreVersion": 1,
+                       "aliasVersion": 1, "prompts": prompts}
+            validate_edition(edition, date)
+            return edition
         except (ValueError, KeyError, IndexError, TypeError) as err:
             last = err
             print("  attempt %d rejected: %s" % (attempt, err))
-    raise SystemExit("Gave up on %s after %d attempts: %s" % (date, ATTEMPTS, last))
+    raise ValueError("Gave up on %s after %d attempts: %s" % (date, ATTEMPTS, last))
 
 
 def selftest():
     sample = {"prompts": [
         {"text": "Prompt number %d" % i, "difficulty": d,
          "answers": [{"names": ["answer %d" % k, "alt %d" % k],
-                      "share": 30 if k == 0 else 1.5}
-                     for k in range(20)]}
+                      "share": 30 if k == 0 else 1,
+                      "grade": "common" if k == 0 else "stellar"}
+                     for k in range(ANSWER_COUNTS[d][0])]}
         for i, d in enumerate(["hard", "easy", "easy", "medium", "easy", "hard", "medium"])
     ]}
     good = validate(extract_json("noise " + json.dumps(sample) + " noise"))
     assert [p["difficulty"] for p in good] == ["easy"] * 3 + ["medium"] * 2 + ["hard"] * 2
     assert good[0]["answers"][0]["share"] == 30.0
+    assert [len(p["answers"]) for p in good] == [65] * 3 + [55] * 2 + [45] * 2
+    assert good[-1]["answers"][-1]["grade"] == "stellar"
+    incorrect = dict(sample["prompts"][0], answers=[
+        dict(sample["prompts"][0]["answers"][0], grade="rare"),
+        *sample["prompts"][0]["answers"][1:],
+    ])
     for broken in (
         {"prompts": sample["prompts"][:6]},
         {"prompts": [dict(sample["prompts"][0], text="Bad <b>text</b>")] + sample["prompts"][1:]},
         {"prompts": [dict(sample["prompts"][0], answers=[])] + sample["prompts"][1:]},
+        {"prompts": [incorrect] + sample["prompts"][1:]},
         {"prompts": [dict(p, difficulty="easy") for p in sample["prompts"]]},
     ):
         try:
@@ -228,6 +345,8 @@ def main():
     if "--selftest" in sys.argv:
         return selftest()
     OUT.mkdir(exist_ok=True)
+    if "--index-only" in sys.argv:
+        return update_index()
     today = datetime.datetime.now(datetime.timezone.utc).date()
     model = None
     for offset in range(DAYS_AHEAD + 1):
@@ -236,10 +355,25 @@ def main():
         if path.exists():
             print(date, "already written")
             continue
-        model = model or pick_model()
-        print(date, "generating with", model)
-        path.write_text(json.dumps(generate(date, model), indent=1) + "\n")
+        try:
+            model = model or pick_model()
+            print(date, "generating with", model)
+            edition = generate(date, model)
+        except (ValueError, OSError, SystemExit) as failure:
+            queue = json.loads((ROOT / "editorial-fallback.json").read_text())
+            previous = {normalized(t) for t in recent_prompts()}
+            prompts = next((flight for flight in queue if all(normalized(p["text"]) not in previous for p in flight)), None)
+            if prompts is None:
+                if offset == 0:
+                    raise SystemExit(f"No usable edition or unused fallback for {date}: {type(failure).__name__}")
+                print(f"{date}: future edition still missing ({type(failure).__name__})", file=sys.stderr)
+                continue
+            edition = {"date": date, "schemaVersion": 1, "scoreVersion": 1, "aliasVersion": 1,
+                       "source": "editorial-fallback", "prompts": prompts}
+        encode_edition(path, edition)
         print(date, "saved")
+        update_index()
+    update_index()
 
 
 if __name__ == "__main__":
