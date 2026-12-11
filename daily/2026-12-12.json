@@ -1,0 +1,2919 @@
+{
+ "date": "2026-12-12",
+ "schemaVersion": 1,
+ "scoreVersion": 1,
+ "aliasVersion": 1,
+ "source": "editorial-expansion",
+ "prompts": [
+  {
+   "text": "A fruit",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "apple"
+     ],
+     "share": 12.4,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "banana"
+     ],
+     "share": 10.5,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "orange"
+     ],
+     "share": 6.7,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "strawberry"
+     ],
+     "share": 4.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "grape",
+      "grapes"
+     ],
+     "share": 2.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "mango"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "pear"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pineapple"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lemon"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lime"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "grapefruit"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cranberry"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mandarin",
+      "tangerine"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "date"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "coconut"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "honeydew"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pomelo"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "blackcurrant"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "redcurrant"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gooseberry"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "watermelon"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kiwi"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cherry"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "peach"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mulberry"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "calamansi"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kumquat"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "yuzu"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "boysenberry"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "loganberry"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "elderberry"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "breadfruit"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "plantain"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ugli fruit"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bergamot"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "acai"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "plum"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "blueberry"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fig"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pomegranate"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "papaya"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "apricot"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "blackberry"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "raspberry"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "passion fruit",
+      "passionfruit"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lychee"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dragon fruit",
+      "pitaya"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "guava"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nectarine"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "persimmon"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "durian"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cantaloupe"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cloudberry"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "huckleberry"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "serviceberry"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chokeberry"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bilberry"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "damson"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mirabelle"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "grumichama"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pepino"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "monstera fruit"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mamey sapote"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "youngberry"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "quince"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "starfruit",
+      "star fruit",
+      "carambola"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jackfruit"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "longan"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tamarind"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cape gooseberry"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rambutan"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mangosteen"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cherimoya"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "loquat"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "soursop"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "salak",
+      "snake fruit"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rose apple"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wax apple"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "feijoa",
+      "pineapple guava"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jabuticaba"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003450
+  },
+  {
+   "text": "A sport",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "football",
+      "soccer"
+     ],
+     "share": 13.8,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "tennis"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "basketball"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "rugby"
+     ],
+     "share": 4.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "cricket"
+     ],
+     "share": 3.7,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "swimming"
+     ],
+     "share": 2.8,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "golf"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "hockey"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "volleyball"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "table tennis",
+      "ping pong"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "darts"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "snooker"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "skiing"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "snowboarding"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "surfing"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "diving"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gymnastics"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wrestling"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fencing"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "judo"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "karate"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "taekwondo"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rowing"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sailing"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "baseball"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "boxing"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "athletics",
+      "running"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cycling"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "water polo"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "handball"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "netball"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lacrosse"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "squash"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "softball"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pickleball"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "padel"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "triathlon"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "canoeing"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kayaking"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bobsleigh"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "luge"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "skeleton"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "weightlifting"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "powerlifting"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ice skating"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "badminton"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "archery"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "biathlon"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cross-country skiing"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ski jumping"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "roller derby"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sumo"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "futsal"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "floorball"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "boules"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hurling"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "camogie"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pelota"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "disc golf"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ultimate frisbee"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "trampoline"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cycle polo"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "curling"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kabaddi"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "orienteering"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "boccia"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sepak takraw"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "korfball"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jai alai"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "underwater hockey"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003451
+  },
+  {
+   "text": "A famous landmark",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "eiffel tower"
+     ],
+     "share": 15.9,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "big ben"
+     ],
+     "share": 9.1,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "statue of liberty"
+     ],
+     "share": 8.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "great wall of china",
+      "great wall"
+     ],
+     "share": 4.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "pyramids",
+      "pyramid"
+     ],
+     "share": 4.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "colosseum"
+     ],
+     "share": 2.8,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "taj mahal"
+     ],
+     "share": 2.8,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "stonehenge"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Mount Everest"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Niagara Falls"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Grand Canyon"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Burj Khalifa"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Tower of London"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Tower Bridge"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Buckingham Palace"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Mount Fuji"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Uluru",
+      "Ayers Rock"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Christ the Redeemer"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "golden gate bridge"
+     ],
+     "share": 1.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sydney opera house",
+      "opera house"
+     ],
+     "share": 1.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Sagrada Família"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Alhambra"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Acropolis"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Leaning Tower of Pisa"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Trevi Fountain"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Brandenburg Gate"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Brooklyn Bridge"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Mount Rushmore"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Space Needle"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Times Square"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Victoria Falls"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "CN Tower"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "machu picchu"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "angkor wat"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "petra"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Chichén Itzá"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Moai"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Hagia Sophia"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Table Mountain"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Matterhorn"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Mont-Saint-Michel"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Louvre Pyramid"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Palace of Versailles"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Potala Palace"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Great Sphinx"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "St Basil's Cathedral"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Temple of Heaven"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Golden Temple"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003452
+  },
+  {
+   "text": "A US state",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "california"
+     ],
+     "share": 16,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "texas"
+     ],
+     "share": 13,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "florida"
+     ],
+     "share": 10,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "new york"
+     ],
+     "share": 9,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "hawaii"
+     ],
+     "share": 5,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "alaska"
+     ],
+     "share": 4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "nevada"
+     ],
+     "share": 3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "arizona"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "colorado"
+     ],
+     "share": 2,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "alabama"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "arkansas"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "connecticut"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "delaware"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "georgia"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "idaho"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "illinois"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "indiana"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "iowa"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kansas"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kentucky"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "louisiana"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "maine"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "maryland"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "massachusetts"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "michigan"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "minnesota"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mississippi"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "missouri"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "montana"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nebraska"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "new hampshire"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "new jersey"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "new mexico"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "north carolina"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "north dakota"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ohio"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oklahoma"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oregon"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pennsylvania"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rhode island"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "south carolina"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "south dakota"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tennessee"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "utah"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "vermont"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "virginia"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "washington"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "west virginia"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wisconsin"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wyoming"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003453
+  },
+  {
+   "text": "A musical instrument",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "guitar"
+     ],
+     "share": 13.4,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "piano"
+     ],
+     "share": 12.4,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "drums",
+      "drum"
+     ],
+     "share": 7.2,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "violin"
+     ],
+     "share": 4.6,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "flute"
+     ],
+     "share": 3.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "trumpet"
+     ],
+     "share": 2.6,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "saxophone"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "tuba"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "trombone"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "accordion"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "double bass"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "viola"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "banjo"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "harmonica"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "mandolin"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "French horn"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "organ"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "bass clarinet"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "recorder"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cello"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "clarinet"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cymbal"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "timpani"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "xylophone"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "marimba"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "glockenspiel"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "vibraphone"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bongo"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "conga"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "djembe"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cajón"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "castanets"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "didgeridoo"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sitar"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tabla"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oud"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "harp"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ukulele"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "triangle"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bagpipes"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bassoon"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shamisen"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "koto"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shakuhachi"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bansuri"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "zither"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "psaltery"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chimes"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "glass harmonica"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "panpipes"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ocarina"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mbira"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cuíca"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "overtone flute"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oboe"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kalimba",
+      "thumb piano"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "theremin"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "euphonium"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hurdy gurdy"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kora"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "celesta"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "santur",
+      "santoor"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nyckelharpa"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "duduk"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003454
+  },
+  {
+   "text": "A freshwater fish",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "trout"
+     ],
+     "share": 13.9,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "salmon"
+     ],
+     "share": 10.1,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "carp"
+     ],
+     "share": 8.8,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "pike"
+     ],
+     "share": 5.7,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "perch"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "catfish"
+     ],
+     "share": 4.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "goldfish"
+     ],
+     "share": 3.8,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "largemouth bass"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "smallmouth bass"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "crappie"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "bluegill"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "walleye"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "muskellunge",
+      "muskie"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "guppy"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "betta",
+      "siamese fighting fish"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "tilapia"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tetra"
+     ],
+     "share": 1.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bream"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "roach"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rudd"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tench"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dace"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chub"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "barbel"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gudgeon"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "minnow"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "zander"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "loach"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oscar"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "arapaima"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "paddlefish"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bichir"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "arowana"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "discus"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gourami"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "molly"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "platy"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "danio"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ropefish"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "freshwater drum"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pacu"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "electric eel"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "piranha"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bowfin"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mudminnow"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003455
+  },
+  {
+   "text": "An island in the Mediterranean",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "sicily"
+     ],
+     "share": 13.1,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "sardinia"
+     ],
+     "share": 9.5,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "cyprus"
+     ],
+     "share": 7.7,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "crete"
+     ],
+     "share": 7.1,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "malta"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "corsica"
+     ],
+     "share": 4.8,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "mallorca",
+      "majorca"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "ibiza"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Menorca",
+      "Minorca"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Santorini",
+      "Thira"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Mykonos"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Capri"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Ischia"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Kos"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Zakynthos",
+      "Zante"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Kefalonia",
+      "Cephalonia"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "rhodes"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "corfu"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Samos"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Lesbos",
+      "Lesvos"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Chios"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Naxos"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Paros"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Milos"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Hydra"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Aegina"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Skiathos"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Skopelos"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Ithaca"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "elba"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gozo"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Lampedusa"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Pantelleria"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Lipari"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Stromboli"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Vulcano"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Favignana"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Ustica"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Hvar"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Brač"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Korčula"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Mljet"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Rab"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Krk"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Comino"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Formentera"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "djerba"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "vis"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003456
+  }
+ ]
+}

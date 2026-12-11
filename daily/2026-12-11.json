@@ -1,0 +1,3034 @@
+{
+ "date": "2026-12-11",
+ "schemaVersion": 1,
+ "scoreVersion": 1,
+ "aliasVersion": 1,
+ "source": "editorial-expansion",
+ "prompts": [
+  {
+   "text": "A capital city",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "london"
+     ],
+     "share": 9.6,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "paris"
+     ],
+     "share": 7.3,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "washington",
+      "washington dc"
+     ],
+     "share": 2.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "tokyo"
+     ],
+     "share": 2.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "rome"
+     ],
+     "share": 2.6,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "berlin"
+     ],
+     "share": 2.2,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "madrid"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Athens"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Beijing"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Bangkok"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Buenos Aires"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Moscow"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Stockholm"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Seoul"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Helsinki"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Vienna"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Warsaw"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Prague"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Mexico City"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Ankara"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Jakarta"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Amsterdam"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Copenhagen"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Budapest"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Brussels"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Kyiv",
+      "Kiev"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Nairobi"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Brasília"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Wellington"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Singapore"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dublin"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "delhi",
+      "new delhi"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "canberra"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ottawa"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cairo"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Sofia"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Bucharest"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Belgrade"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Zagreb"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Sarajevo"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Tirana"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Pristina"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Chisinau"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Bratislava"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Bern"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Luxembourg City"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "San Marino"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Monaco"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Andorra la Vella"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Valletta"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Nicosia"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Tbilisi"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Yerevan"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Baku"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Doha"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Muscat"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Riyadh"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Abu Dhabi"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Amman"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Beirut"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Baghdad"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Tehran"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Islamabad"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Kabul"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Colombo"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Kathmandu"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Dhaka"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Hanoi"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Phnom Penh"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Vientiane"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Manila"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Kuala Lumpur"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Taipei"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Ulaanbaatar"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Tashkent"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Astana"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Bishkek"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Dushanbe"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Ashgabat"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lisbon"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003440
+  },
+  {
+   "text": "A pizza topping",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "pepperoni"
+     ],
+     "share": 14.9,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "cheese",
+      "mozzarella"
+     ],
+     "share": 10.7,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "mushroom"
+     ],
+     "share": 6.4,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "pineapple"
+     ],
+     "share": 4.8,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "ham"
+     ],
+     "share": 3.7,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "olive",
+      "olives"
+     ],
+     "share": 3.2,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "pepper",
+      "peppers"
+     ],
+     "share": 2.7,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "onion"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "bacon"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "sausage"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "salami"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "basil"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "tomato"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "spinach"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "garlic"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "jalapeño"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "parmesan"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "feta"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "ricotta"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "sundried tomato"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "chicken"
+     ],
+     "share": 1.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sweetcorn",
+      "corn"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "broccoli"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rocket",
+      "arugula"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "prosciutto"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nduja"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chorizo"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "blue cheese"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "goat cheese"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "capers"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "truffle"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "potato"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "courgette",
+      "zucchini"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "aubergine",
+      "eggplant"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "buffalo chicken"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pesto"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "anchovy",
+      "anchovies"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "egg"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "artichoke"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "caramelised onion",
+      "caramelized onion"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fig"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "walnut"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "asparagus"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "smoked salmon"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "clam"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "prawn",
+      "shrimp"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "roasted squash"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gorgonzola"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "burrata"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003441
+  },
+  {
+   "text": "A part of the body",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "arm"
+     ],
+     "share": 7.9,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "leg"
+     ],
+     "share": 7.4,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "head"
+     ],
+     "share": 6.4,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "hand"
+     ],
+     "share": 5.5,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "foot"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "eye"
+     ],
+     "share": 3.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "heart"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "nose"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "knee"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "wrist"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "thumb"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "toe"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "mouth"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "tongue"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "lips"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "teeth"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "hair"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "neck"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "chin"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "cheek"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "forehead"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "back"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "chest"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "elbow"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ear"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "finger"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shoulder"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lung"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "liver"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kidney"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "brain"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "stomach"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "spine"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rib"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hip"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "heel"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "eyebrow"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "eyelash"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cheekbone"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "calf"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "thigh"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "knuckle"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "navel"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ankle"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shin"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pancreas"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "appendix"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "trachea"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oesophagus",
+      "esophagus"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "larynx"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sternum"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "clavicle",
+      "collarbone"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "scapula",
+      "shoulder blade"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "femur"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "patella",
+      "kneecap"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "retina"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "diaphragm"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pelvis"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "spleen"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003442
+  },
+  {
+   "text": "A bird",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "eagle"
+     ],
+     "share": 6.9,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "pigeon"
+     ],
+     "share": 6.4,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "robin"
+     ],
+     "share": 5.9,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "parrot"
+     ],
+     "share": 4.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "owl"
+     ],
+     "share": 4.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "penguin"
+     ],
+     "share": 3.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "sparrow"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "crow"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "duck"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "swan"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "seagull",
+      "gull"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "goose"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "chicken"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "turkey"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "peacock"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "quail"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "pheasant"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "hawk"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "falcon"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "hummingbird"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "crane"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "vulture"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "cockatoo"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "flamingo"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ostrich"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sandpiper"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "curlew"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lapwing"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "moorhen"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "coot"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "swift"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "swallow"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "martin"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "blue tit"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chaffinch"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gannet"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "loon",
+      "diver"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "woodpecker"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "toucan"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pelican"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "magpie"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "heron"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kingfisher"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "puffin"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "albatross"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "starling"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wren"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "stork"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kestrel"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "osprey"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ibis"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rail"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lyrebird"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sunbird"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "serin"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "auk"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "godwit"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "guillemot"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shearwater"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "petrel"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "booby"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "skua"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "weaverbird"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bellbird"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cassowary"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nuthatch"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "guineafowl"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hoopoe"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shoebill"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "secretary bird"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "quetzal"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "california condor"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dipper"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kakapo"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nightjar"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "anhinga"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kea"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ptarmigan"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hoatzin"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oilbird"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003443
+  },
+  {
+   "text": "A board game",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "monopoly"
+     ],
+     "share": 19.1,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "chess"
+     ],
+     "share": 10.1,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "scrabble"
+     ],
+     "share": 7.3,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "cluedo",
+      "clue"
+     ],
+     "share": 4.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "snakes and ladders"
+     ],
+     "share": 3.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "draughts",
+      "checkers"
+     ],
+     "share": 2.8,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "risk"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Battleship"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Connect Four"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Ludo"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Sorry"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Candy Land"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Ticket to Ride"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Carcassonne"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Pandemic"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Azul"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Codenames"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "trivial pursuit"
+     ],
+     "share": 1.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "catan"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "guess who"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Wingspan"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Dixit"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Stratego"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "The Game of Life"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Mouse Trap"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Trouble"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Othello",
+      "Reversi"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Mastermind"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Sequence"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Pictionary"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Boggle"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Scythe"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "operation"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "backgammon"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Hive"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Quoridor"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Cascadia"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Tsuro"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Tigris and Euphrates"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Sushi Go Party"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Patchwork"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Kingdomino"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Sagrada"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Gloomhaven"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Terraforming Mars"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Agricola"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Mancala"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "go"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003444
+  },
+  {
+   "text": "A mineral",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "quartz"
+     ],
+     "share": 13.8,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "diamond"
+     ],
+     "share": 10.8,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "calcite"
+     ],
+     "share": 7.2,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "feldspar"
+     ],
+     "share": 5.4,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "mica"
+     ],
+     "share": 4.2,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "pyrite"
+     ],
+     "share": 3.6,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "gypsum"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "garnet"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "graphite"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "hematite"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "magnetite"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "corundum"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "topaz"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "amethyst"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "malachite"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "galena"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "dolomite"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "halite"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fluorite"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "celestine"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "barite"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "azurite"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "aragonite"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rutile"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "zircon"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ilmenite"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sphalerite"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chalcopyrite"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bornite"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "orthoclase"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "microcline"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "olivine"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "apatite"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cinnabar"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wollastonite"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tremolite"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "actinolite"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "epidote"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "prehnite"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "zeolite"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lepidolite"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chromite"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "realgar"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "orpiment"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "covellite"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chalcocite"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "scheelite"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kyanite"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "stibnite"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003445
+  },
+  {
+   "text": "A named moon of Jupiter",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "Europa"
+     ],
+     "share": 14.9,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "Io"
+     ],
+     "share": 12.8,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "Ganymede"
+     ],
+     "share": 11.5,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "Callisto"
+     ],
+     "share": 8.8,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "Amalthea"
+     ],
+     "share": 3.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Themisto"
+     ],
+     "share": 2.7,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Carpo"
+     ],
+     "share": 2.7,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Valetudo"
+     ],
+     "share": 2.7,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Himalia"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "Thebe"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Metis"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Callirrhoe"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Megaclite"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Taygete"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Chaldene"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Harpalyke"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Kalyke"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Iocaste"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Erinome"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Isonoe"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Praxidike"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Autonoe"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Thyone"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Adrastea"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Elara"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Pasiphae"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Sinope"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Lysithea"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Carme"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Hermippe"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Aitne"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Eurydome"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Euanthe"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Euporie"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Orthosie"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Sponde"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Kale"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Pasithee"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Hegemone"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Mneme"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Aoede"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Thelxinoe"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Arche"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Kallichore"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Helike"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Eukelade"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Cyllene"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Kore"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Herse"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Dia"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Pandia"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Ersa"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Eirene"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Philophrosyne"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Eupheme"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Ananke"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "Leda"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003446
+  }
+ ]
+}
