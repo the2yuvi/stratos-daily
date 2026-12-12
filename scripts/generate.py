@@ -13,8 +13,10 @@ Environment:
                    key has access to
 
   python scripts/generate.py --selftest   checks the validator without the API
+  python scripts/generate.py --date YYYY-MM-DD   generates one unpublished date
 """
 
+import argparse
 import datetime
 import hashlib
 import json
@@ -369,11 +371,36 @@ def selftest():
 
 
 def main():
-    if "--selftest" in sys.argv:
+    parser = argparse.ArgumentParser(description="Generate shared Stratos Daily editions.")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--selftest", action="store_true", help="run local generation checks")
+    mode.add_argument("--index-only", action="store_true", help="rebuild the archive index")
+    mode.add_argument("--date", metavar="YYYY-MM-DD",
+                      help="generate one unpublished edition without an editorial fallback")
+    args = parser.parse_args()
+    if args.selftest:
         return selftest()
     OUT.mkdir(exist_ok=True)
-    if "--index-only" in sys.argv:
+    if args.index_only:
         return update_index()
+    if args.date:
+        try:
+            day = datetime.date.fromisoformat(args.date)
+        except ValueError:
+            parser.error("--date must use YYYY-MM-DD")
+        if day.isoformat() != args.date or day.year < 2026:
+            parser.error("--date must use YYYY-MM-DD for 2026 or later")
+        path = OUT / (args.date + ".json")
+        if path.exists():
+            parser.error("an edition already exists for " + args.date)
+        model = pick_model()
+        print(args.date, "generating with", model, flush=True)
+        edition = generate(args.date, model)
+        encode_edition(path, edition)
+        update_index()
+        print(args.date, "saved. Accepted answers per question:",
+              [len(prompt["answers"]) for prompt in edition["prompts"]])
+        return
     today = datetime.datetime.now(datetime.timezone.utc).date()
     model = None
     for offset in range(DAYS_AHEAD + 1):
