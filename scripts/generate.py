@@ -18,12 +18,14 @@ Environment:
 
 import argparse
 import datetime
+import email.utils
 import hashlib
 import json
 import os
 import pathlib
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 import unicodedata
@@ -33,6 +35,16 @@ OUT = ROOT / "daily"
 API = "https://api.openai.com/v1"
 DAYS_AHEAD = 2
 ATTEMPTS = 3
+THROTTLE_DELAYS = (5, 15, 30)
+MAX_RETRY_AFTER = 60
+QUOTA_CODES = {
+    "api_key_spend_limit_exceeded",
+    "credit_balance_exhausted",
+    "insufficient_quota",
+    "organization_spend_limit_exceeded",
+    "organization_usage_limit_exceeded",
+    "project_spend_limit_exceeded",
+}
 PREFERRED_MODELS = ["gpt-6-luna", "gpt-5.6-luna", "gpt-5.4-mini", "gpt-4.1-mini", "gpt-4o-mini"]
 
 PROMPT_OK = re.compile(r"^[A-Za-z0-9 ',.?!-]{4,60}$")
@@ -82,6 +94,37 @@ Return JSON only with this shape:
 {{"prompts":[{{"text":"...","answers":[{{"names":["..."],"share":12.5}}]}}]}}
 """
 
+def rate_limit_error_code(error):
+    """Return only a known service code, keeping provider response bodies out of logs."""
+    try:
+        detail = json.loads(error.read(65536))["error"]
+    except (ValueError, KeyError, TypeError):
+        return None
+    if not isinstance(detail, dict):
+        return None
+    code = detail.get("code")
+    if isinstance(code, str) and code in QUOTA_CODES | {"rate_limit_exceeded", "slow_down"}:
+        return code
+    if detail.get("type") == "insufficient_quota":
+        return "insufficient_quota"
+    return None
+
+
+def retry_after_seconds(headers):
+    value = headers.get("Retry-After", "").strip()
+    if not value:
+        return 0
+    if value.isascii() and value.isdecimal():
+        return int(value) if len(value) <= 10 else MAX_RETRY_AFTER + 1
+    try:
+        until = email.utils.parsedate_to_datetime(value)
+        if until.tzinfo is None:
+            until = until.replace(tzinfo=datetime.timezone.utc)
+        return max(0, (until - datetime.datetime.now(datetime.timezone.utc)).total_seconds())
+    except (ValueError, TypeError, OverflowError):
+        return 0
+
+
 def http(method, path, body=None):
     key = os.environ.get("OPENAI_API_KEY", "").strip()
     if not key:
@@ -90,8 +133,25 @@ def http(method, path, body=None):
     req = urllib.request.Request(API + path, data=data, method=method)
     req.add_header("Authorization", "Bearer " + key)
     req.add_header("Content-Type", "application/json")
-    with urllib.request.urlopen(req, timeout=240 if method == "POST" else 30) as resp:
-        return json.loads(resp.read().decode())
+    timeout = 240 if method == "POST" else 30
+    for backoff in (*THROTTLE_DELAYS, None):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode())
+        except urllib.error.HTTPError as error:
+            if error.code != 429:
+                raise
+            with error:
+                code = rate_limit_error_code(error)
+                wait = retry_after_seconds(error.headers)
+            if code in QUOTA_CODES:
+                raise OSError(f"OpenAI API HTTP 429 ({code}). Check the configured project's API credits or limits.") from None
+            if backoff is None or wait > MAX_RETRY_AFTER:
+                label = code or "unclassified_rate_limit"
+                raise OSError(f"OpenAI API HTTP 429 ({label}). No more requests were sent.") from None
+            delay = max(backoff, wait)
+            print(f"OpenAI API returned HTTP 429. Retrying in {delay:.1f}s.", flush=True)
+            time.sleep(delay)
 
 
 def pick_model():
