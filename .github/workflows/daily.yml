@@ -3,7 +3,12 @@ name: Daily prompts
 on:
   schedule:
     - cron: "5 0 * * *"      # 00:05 UTC every day
-  workflow_dispatch:          # lets you run it by hand from the Actions tab
+  workflow_dispatch:
+    inputs:
+      edition_date:
+        description: Unpublished date to generate (YYYY-MM-DD)
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -26,8 +31,14 @@ jobs:
         run: python scripts/generate.py --selftest
 
       - name: Write missing days
-        run: python scripts/generate.py
+        run: |
+          if [ -n "$STRATOS_EDITION_DATE" ]; then
+            python scripts/generate.py --date "$STRATOS_EDITION_DATE"
+          else
+            python scripts/generate.py
+          fi
         env:
+          STRATOS_EDITION_DATE: ${{ inputs.edition_date }}
           OPENAI_API_KEY: ${{ secrets.STRATOS }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
 
