@@ -2,9 +2,11 @@
 
 The daily prompt feed for the Stratos iOS game.
 
-Once a day a scheduled job asks the OpenAI API for seven prompts (three easy,
-two medium, two hard) and their answer dictionaries in one generation request.
-Each entry includes aliases, an estimated popularity share, and a rarity grade.
+Once a day a scheduled job asks the OpenAI API for seven questions in three
+batches (three easy, two medium, two hard). Every question and its accepted
+answers are generated in the same response. The job retries incomplete batches
+and publishes only complete editions. Each answer includes aliases, an estimated
+popularity share, and a rarity grade calculated from that share.
 The job checks 65–80 answers for each easy prompt, 55–70 for medium, and 45–60
 for hard, then saves the edition as
 `daily/YYYY-MM-DD.json`. The app downloads the file for the player's date, so
