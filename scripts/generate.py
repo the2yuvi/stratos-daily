@@ -36,7 +36,8 @@ API = "https://api.openai.com/v1"
 DAYS_AHEAD = 2
 ATTEMPTS = 3
 THROTTLE_DELAYS = (5, 15, 30)
-MAX_RETRY_AFTER = 60
+MAX_RETRY_AFTER = 300
+MAX_GENERATION_TOKENS = 7000
 QUOTA_CODES = {
     "api_key_spend_limit_exceeded",
     "credit_balance_exhausted",
@@ -148,7 +149,8 @@ def http(method, path, body=None):
                 raise OSError(f"OpenAI API HTTP 429 ({code}). Check the configured project's API credits or limits.") from None
             if backoff is None or wait > MAX_RETRY_AFTER:
                 label = code or "unclassified_rate_limit"
-                raise OSError(f"OpenAI API HTTP 429 ({label}). No more requests were sent.") from None
+                retry = f" Retry-After is {wait:.0f}s." if wait else ""
+                raise OSError(f"OpenAI API HTTP 429 ({label}).{retry} No more requests were sent.") from None
             delay = max(backoff, wait)
             print(f"OpenAI API returned HTTP 429. Retrying in {delay:.1f}s.", flush=True)
             time.sleep(delay)
@@ -172,12 +174,14 @@ def ask(model, text):
     """Try the Chat Completions endpoint, then the Responses endpoint."""
     try:
         out = http("POST", "/chat/completions",
-                   {"model": model, "messages": [{"role": "user", "content": text}]})
+                   {"model": model, "messages": [{"role": "user", "content": text}],
+                    "max_completion_tokens": MAX_GENERATION_TOKENS})
         return out["choices"][0]["message"]["content"]
     except urllib.error.HTTPError as err:
         if err.code not in (400, 404):
             raise
-    out = http("POST", "/responses", {"model": model, "input": text})
+    out = http("POST", "/responses",
+               {"model": model, "input": text, "max_output_tokens": MAX_GENERATION_TOKENS})
     if isinstance(out.get("output_text"), str) and out["output_text"]:
         return out["output_text"]
     parts = []
