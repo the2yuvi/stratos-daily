@@ -2,8 +2,8 @@
 """Write the daily prompt files for the Stratos game.
 
 Run once a day by .github/workflows/daily.yml. For today and the next two
-days (UTC) it asks the OpenAI API for seven prompts with ranked answers and
-saves them as daily/YYYY-MM-DD.json. Days that already have a file are left
+days (UTC) it asks the OpenAI API for batches of prompts and their ranked
+answers, then saves the complete edition as daily/YYYY-MM-DD.json. Days that already have a file are left
 alone, so every player gets the same seven prompts for a given date, and
 players in time zones ahead of UTC always find their date ready.
 
@@ -35,7 +35,17 @@ PREFERRED_MODELS = ["gpt-6-luna", "gpt-5.6-luna", "gpt-5.4-mini", "gpt-4.1-mini"
 
 PROMPT_OK = re.compile(r"^[A-Za-z0-9 ',.?!-]{4,60}$")
 NAME_OK = re.compile(r"^[A-Za-z0-9 '-]{1,28}$")
-ANSWER_COUNTS = {"easy": (65, 80), "medium": (55, 70), "hard": (45, 60)}
+# (difficulty, questions per batch, minimum and maximum answers per question)
+BATCHES = (
+    ("easy", 3, 65, 80),
+    ("medium", 2, 55, 70),
+    ("hard", 2, 45, 60),
+)
+DIFFICULTY_GUIDANCE = {
+    "easy": "Use broad everyday categories most people can answer several ways.",
+    "medium": "Use narrower categories that take a moment to think about.",
+    "hard": "Use specialist categories that still have many verifiable answers.",
+}
 
 
 def grade_for_share(share):
@@ -44,47 +54,31 @@ def grade_for_share(share):
             return grade
     return "stellar"
 
-INSTRUCTIONS = """You write the daily round for a word game.
+INSTRUCTIONS = """Write {count} {difficulty} category questions for the Stratos word game.
+{guidance}
 
-The player sees a short category prompt (for example "A fruit" or "Something
-you take camping") and types one answer. Common answers score little; rare
-but valid answers score a lot.
+For each question, generate its full ranked list of accepted answers in the
+same response. Every question must have {minimum} to {maximum} distinct valid
+answers. Choose categories with enough real answers to reach the minimum.
+Don't pad lists with plurals, synonyms treated as separate answers, or
+borderline examples. Include obvious answers and at least ten genuinely
+uncommon ones with estimated shares below 2 percent.
 
-Write exactly 7 prompts in this order: 3 easy, 2 medium, 2 hard.
-- easy: a broad everyday category that anyone could answer ten ways.
-- medium: narrower, needs a moment of thought.
-- hard: specific enough that most people only know three or four answers.
+Use different subjects. Don't reuse or lightly reword any question in AVOID.
+Keep questions family friendly and avoid brands, living people, politics and
+religion. Limit question text to 45 characters using only letters, digits,
+spaces, apostrophes, commas and hyphens.
 
-Rules for prompts:
-- Family friendly, no brands, no living people, no politics or religion.
-- Each prompt is at most 45 characters and uses only letters, digits,
-  spaces, apostrophes, commas and hyphens.
-- Cover seven different subjects.
-- Do not reuse or lightly reword any prompt in the AVOID list.
-
-In the same reply, include the complete accepted-answer dictionary for all seven
-prompts. Give 65 to 80 distinct valid answers for each easy prompt, 55 to 70
-for each medium prompt, and 45 to 60 for each hard prompt. Difficulty reflects
-how readily players can think of answers, not how many valid answers exist.
-Choose subjects wide enough to meet the counts without borderline examples.
-Include obvious answers and at least ten genuinely uncommon answers below 2
-percent per prompt. Use aliases for regional spellings and equivalent names
-only. Include familiar regional terms and abbreviations when unambiguous.
-Don't use aliases to group distinct examples or inflate counts with plurals.
-For each dictionary entry give:
-- "names": the main spelling first, then other spellings or synonyms that
-  should count as the same answer. Lower case, letters, digits, spaces,
-  hyphens and apostrophes only, at most 28 characters each.
+For each answer, provide:
+- "names": the canonical spelling first, followed by unambiguous alternative
+  spellings, synonyms or abbreviations. Use lower case, letters, digits,
+  spaces, hyphens and apostrophes, up to 28 characters per name.
 - "share": estimated percentage of first answers, from 0.1 to 45, with at
-  most one decimal place. All shares for a prompt must total at most 100.
-- "grade": "common" (20 or higher), "familiar" (10 to under 20),
-  "unusual" (5 to under 10), "rare" (2 to under 5), or "stellar" (under 2).
-  Use the grade that matches the exact share in this entry.
+  most one decimal place. All shares for a question must total at most 100.
 
-Reply with JSON only, in exactly this shape:
-{"prompts":[{"text":"...","difficulty":"easy","answers":[{"names":["..."],"share":12.5,"grade":"familiar"}]}]}
+Return JSON only with this shape:
+{{"prompts":[{{"text":"...","answers":[{{"names":["..."],"share":12.5}}]}}]}}
 """
-
 
 def http(method, path, body=None):
     key = os.environ.get("OPENAI_API_KEY", "").strip()
@@ -210,24 +204,30 @@ def update_index():
     staged.replace(OUT / "index.json")
 
 
-def validate(obj):
-    """Return a cleaned list of seven prompts or raise ValueError."""
+def validate_batch(obj, difficulty, count, minimum, maximum, avoid):
+    """Return complete questions for one difficulty, or reject the batch."""
     prompts = obj.get("prompts") if isinstance(obj, dict) else None
-    if not isinstance(prompts, list) or len(prompts) != 7:
-        raise ValueError("expected exactly 7 prompts")
-    cleaned, seen_text = [], set()
+    if not isinstance(prompts, list) or len(prompts) != count:
+        raise ValueError("expected exactly %d %s questions" % (count, difficulty))
+    cleaned = []
+    seen_text = {normalized(text) for text in avoid}
     for p in prompts:
-        text = " ".join(str(p.get("text", "")).split())
-        if not PROMPT_OK.match(text):
+        if not isinstance(p, dict) or not isinstance(p.get("text"), str):
+            raise ValueError("missing question text")
+        text = " ".join(p["text"].split())
+        if len(text) > 45 or not PROMPT_OK.fullmatch(text):
             raise ValueError("bad prompt text: %r" % text)
-        if text.lower() in seen_text:
-            raise ValueError("duplicate prompt: %r" % text)
-        seen_text.add(text.lower())
-        difficulty = str(p.get("difficulty", "")).lower()
-        if difficulty not in ("easy", "medium", "hard"):
-            raise ValueError("bad difficulty for %r" % text)
+        title = normalized(text)
+        if not title or title in seen_text:
+            raise ValueError("duplicate or recent prompt: %r" % text)
+        seen_text.add(title)
+        raw_answers = p.get("answers")
+        if not isinstance(raw_answers, list):
+            raise ValueError("missing accepted answers for %r" % text)
         answers, canonicals = [], set()
-        for a in p.get("answers", []) or []:
+        for a in raw_answers:
+            if not isinstance(a, dict):
+                continue
             try:
                 share = float(a.get("share"))
             except (TypeError, ValueError):
@@ -236,8 +236,6 @@ def validate(obj):
                 continue
             share = round(share, 1)
             grade = grade_for_share(share)
-            if a.get("grade") != grade:
-                raise ValueError("missing or inconsistent answer grade for %r" % text)
             raw_names = a.get("names")
             if not isinstance(raw_names, list) or not raw_names or not all(isinstance(n, str) for n in raw_names):
                 continue
@@ -261,7 +259,6 @@ def validate(obj):
                     if len(names) == 12:
                         break
             answer["names"] = names
-        minimum, maximum = ANSWER_COUNTS[difficulty]
         if not minimum <= len(answers) <= maximum:
             raise ValueError("expected %d–%d usable answers for %r" % (minimum, maximum, text))
         if sum(a["grade"] == "stellar" for a in answers) < 10:
@@ -270,17 +267,12 @@ def validate(obj):
             raise ValueError("answer shares exceed 100 percent for %r" % text)
         answers.sort(key=lambda a: -a["share"])
         cleaned.append({"text": text, "difficulty": difficulty, "answers": answers})
-    counts = {d: sum(1 for c in cleaned if c["difficulty"] == d) for d in ("easy", "medium", "hard")}
-    if counts != {"easy": 3, "medium": 2, "hard": 2}:
-        raise ValueError("difficulty mix is off: %s" % counts)
-    order = {"easy": 0, "medium": 1, "hard": 2}
-    cleaned.sort(key=lambda c: order[c["difficulty"]])
     return cleaned
 
 
 def recent_prompts(limit=40):
     texts = []
-    for path in sorted(OUT.glob("20*.json"))[-limit:]:
+    for path in sorted(OUT.glob("20??-??-??.json"))[-limit:]:
         try:
             texts += [p["text"] for p in json.loads(path.read_text())["prompts"]]
         except (ValueError, KeyError, OSError):
@@ -288,56 +280,91 @@ def recent_prompts(limit=40):
     return texts
 
 
-def generate(date, model):
+def generate(date, model, request_answers=ask):
     avoid = recent_prompts()
-    request = INSTRUCTIONS + "\nDate: " + date + "\nAVOID:\n" + ("\n".join("- " + t for t in avoid) or "- (none yet)")
-    last = None
-    for attempt in range(1, ATTEMPTS + 1):
-        try:
-            prompts = validate(extract_json(ask(model, request)))
-            lowered = {normalized(t) for t in avoid}
-            if any(normalized(p["text"]) in lowered for p in prompts):
-                raise ValueError("repeated a recent prompt")
-            edition = {"date": date, "model": model, "schemaVersion": 1, "scoreVersion": 1,
-                       "aliasVersion": 1, "prompts": prompts}
-            validate_edition(edition, date)
-            return edition
-        except (ValueError, KeyError, IndexError, TypeError) as err:
-            last = err
-            print("  attempt %d rejected: %s" % (attempt, err))
-    raise ValueError("Gave up on %s after %d attempts: %s" % (date, ATTEMPTS, last))
+    prompts = []
+    for difficulty, count, minimum, maximum in BATCHES:
+        request = INSTRUCTIONS.format(
+            count=count, difficulty=difficulty, minimum=minimum, maximum=maximum,
+            guidance=DIFFICULTY_GUIDANCE[difficulty],
+        )
+        avoid_list = "\n".join("- " + text for text in avoid) or "- (none yet)"
+        request += "\nDate: " + date + "\nAVOID:\n" + avoid_list
+        feedback = ""
+        for attempt in range(1, ATTEMPTS + 1):
+            try:
+                batch = validate_batch(extract_json(request_answers(model, request + feedback)),
+                                       difficulty, count, minimum, maximum, avoid)
+            except (ValueError, KeyError, IndexError, TypeError) as err:
+                print("  %s attempt %d rejected: %s" % (difficulty, attempt, err))
+                feedback = "\nCorrect this validation error in the new response: " + str(err)
+                if attempt == ATTEMPTS:
+                    raise ValueError("Could not generate a complete %s batch for %s" % (difficulty, date)) from err
+            else:
+                prompts.extend(batch)
+                avoid.extend(prompt["text"] for prompt in batch)
+                break
+    edition = {"date": date, "model": model, "schemaVersion": 1, "scoreVersion": 1,
+               "aliasVersion": 1, "prompts": prompts}
+    validate_edition(edition, date)
+    return edition
 
 
 def selftest():
-    sample = {"prompts": [
-        {"text": "Prompt number %d" % i, "difficulty": d,
-         "answers": [{"names": ["answer %d" % k, "alt %d" % k],
-                      "share": 30 if k == 0 else 1,
-                      "grade": "common" if k == 0 else "stellar"}
-                     for k in range(ANSWER_COUNTS[d][0])]}
-        for i, d in enumerate(["hard", "easy", "easy", "medium", "easy", "hard", "medium"])
-    ]}
-    good = validate(extract_json("noise " + json.dumps(sample) + " noise"))
-    assert [p["difficulty"] for p in good] == ["easy"] * 3 + ["medium"] * 2 + ["hard"] * 2
-    assert good[0]["answers"][0]["share"] == 30.0
-    assert [len(p["answers"]) for p in good] == [65] * 3 + [55] * 2 + [45] * 2
-    assert good[-1]["answers"][-1]["grade"] == "stellar"
-    incorrect = dict(sample["prompts"][0], answers=[
-        dict(sample["prompts"][0]["answers"][0], grade="rare"),
-        *sample["prompts"][0]["answers"][1:],
-    ])
-    for broken in (
-        {"prompts": sample["prompts"][:6]},
-        {"prompts": [dict(sample["prompts"][0], text="Bad <b>text</b>")] + sample["prompts"][1:]},
-        {"prompts": [dict(sample["prompts"][0], answers=[])] + sample["prompts"][1:]},
-        {"prompts": [incorrect] + sample["prompts"][1:]},
-        {"prompts": [dict(p, difficulty="easy") for p in sample["prompts"]]},
-    ):
+    def sample(difficulty, count, minimum):
+        return {"prompts": [
+            {"text": "%s prompt %d" % (difficulty, i),
+             "answers": [{"names": ["answer %d" % k, "alt %d" % k],
+                          "share": 30 if k == 0 else 1}
+                         for k in range(minimum)]}
+            for i in range(count)
+        ]}
+
+    calls = []
+
+    def request(_, text):
+        for difficulty, count, minimum, _ in BATCHES:
+            if not text.startswith("Write %d %s " % (count, difficulty)):
+                continue
+            calls.append(difficulty)
+            if difficulty != "easy":
+                assert "- easy prompt 0" in text
+            result = sample(difficulty, count, minimum)
+            if difficulty == "medium" and calls.count(difficulty) == 1:
+                result["prompts"][0]["answers"] = []
+            elif difficulty == "medium":
+                assert "Correct this validation error" in text
+            return "noise " + json.dumps(result) + " noise"
+        raise AssertionError("unexpected generation request")
+
+    edition = generate("2026-01-01", "fixture", request_answers=request)
+    assert calls == ["easy", "medium", "medium", "hard"]
+    prompts = edition["prompts"]
+    assert [p["difficulty"] for p in prompts] == ["easy"] * 3 + ["medium"] * 2 + ["hard"] * 2
+    assert [len(p["answers"]) for p in prompts] == [65] * 3 + [55] * 2 + [45] * 2
+    assert prompts[0]["answers"][0] == {"names": ["answer 0", "alt 0"], "share": 30.0, "grade": "common"}
+    assert prompts[-1]["answers"][-1]["grade"] == "stellar"
+
+    easy = sample("easy", 3, 65)["prompts"]
+    for broken in (easy[:2], [dict(easy[0], text="Bad <b>text</b>")] + easy[1:],
+                   [dict(easy[0], text="easy prompt 1!")] + easy[1:],
+                   [dict(easy[0], answers=None)] + easy[1:]):
         try:
-            validate(broken)
+            validate_batch({"prompts": broken}, "easy", 3, 65, 80, [])
         except ValueError:
             continue
         raise AssertionError("validator accepted a broken sample")
+    def incomplete_request(_, text):
+        if text.startswith("Write 3 easy "):
+            return json.dumps(sample("easy", 3, 65))
+        return json.dumps({"prompts": []})
+
+    try:
+        generate("2026-01-01", "fixture", request_answers=incomplete_request)
+    except ValueError as err:
+        assert "complete medium batch" in str(err)
+    else:
+        raise AssertionError("generator returned an incomplete edition")
     print("selftest passed")
 
 
