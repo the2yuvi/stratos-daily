@@ -40,6 +40,8 @@ jobs:
           fi
         env:
           STRATOS_EDITION_DATE: ${{ inputs.edition_date }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           OPENAI_API_KEY: ${{ secrets.STRATOS }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
 
