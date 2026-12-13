@@ -382,10 +382,16 @@ def validate_batch(obj, difficulty, count, minimum, maximum, avoid):
             answer["names"] = names
         if not minimum <= len(answers) <= maximum:
             raise ValueError("expected %d–%d usable answers for %r" % (minimum, maximum, text))
+        shares = [round(answer["share"] * 10) for answer in answers]
+        if sum(shares) > 1000:
+            # Reserve one tenth for each answer, then scale the remaining shares.
+            budget = 1000 - len(shares)
+            weight = sum(shares) - len(shares)
+            for answer, share in zip(answers, shares):
+                answer["share"] = (1 + (share - 1) * budget // weight) / 10
+                answer["grade"] = grade_for_share(answer["share"])
         if sum(a["grade"] == "stellar" for a in answers) < 10:
             raise ValueError("fewer than ten stellar answers for %r" % text)
-        if sum(round(a["share"] * 10) for a in answers) > 1000:
-            raise ValueError("answer shares exceed 100 percent for %r" % text)
         answers.sort(key=lambda a: -a["share"])
         cleaned.append({"text": text, "difficulty": difficulty, "answers": answers})
     return cleaned
@@ -401,10 +407,13 @@ def recent_prompts(limit=40):
     return texts
 
 
-def generate(date, model, request_answers=ask):
+def generate(date, model, request_answers=ask, batch_limit=3):
     avoid = recent_prompts()
     prompts = []
-    for difficulty, count, minimum, maximum in BATCHES:
+    batches = ((difficulty, min(batch_limit, count - start), minimum, maximum)
+               for difficulty, count, minimum, maximum in BATCHES
+               for start in range(0, count, batch_limit))
+    for difficulty, count, minimum, maximum in batches:
         request = INSTRUCTIONS.format(
             count=count, difficulty=difficulty, minimum=minimum, maximum=maximum,
             guidance=DIFFICULTY_GUIDANCE[difficulty],
@@ -419,6 +428,8 @@ def generate(date, model, request_answers=ask):
             except (ValueError, KeyError, IndexError, TypeError) as err:
                 print("  %s attempt %d rejected: %s" % (difficulty, attempt, err))
                 feedback = "\nCorrect this validation error in the new response: " + str(err)
+                if "usable answers" in str(err):
+                    feedback += "\nChoose a different category with a wider set of valid answers."
                 if attempt == ATTEMPTS:
                     raise ValueError("Could not generate a complete %s batch for %s" % (difficulty, date)) from err
             else:
@@ -514,7 +525,8 @@ def main():
             parser.error("an edition already exists for " + args.date)
         provider, model, request_answers = generation_provider()
         print(args.date, "generating with", provider, model, flush=True)
-        edition = generate(args.date, model, request_answers=request_answers)
+        edition = generate(args.date, model, request_answers=request_answers,
+                           batch_limit=1 if provider == "Gemini" else 3)
         encode_edition(path, edition)
         update_index()
         print(args.date, "saved. Accepted answers per question:",
@@ -533,7 +545,8 @@ def main():
                 service = generation_provider()
             provider, model, request_answers = service
             print(date, "generating with", provider, model, flush=True)
-            edition = generate(date, model, request_answers=request_answers)
+            edition = generate(date, model, request_answers=request_answers,
+                               batch_limit=1 if provider == "Gemini" else 3)
         except (ValueError, OSError, SystemExit) as failure:
             queue = json.loads((ROOT / "editorial-fallback.json").read_text())
             previous = {normalized(t) for t in recent_prompts()}
