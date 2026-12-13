@@ -91,7 +91,7 @@ For each answer, provide:
 - "share": estimated percentage of first answers, from 0.1 to 45, with at
   most one decimal place. All shares for a question must total at most 100.
 
-Return JSON only with this shape:
+Return compact JSON only in this shape. Omit aliases unless they are common:
 {{"prompts":[{{"text":"...","answers":[{{"names":["..."],"share":12.5}}]}}]}}
 """
 
@@ -175,13 +175,20 @@ def ask(model, text):
     try:
         out = http("POST", "/chat/completions",
                    {"model": model, "messages": [{"role": "user", "content": text}],
+                    "response_format": {"type": "json_object"},
                     "max_completion_tokens": MAX_GENERATION_TOKENS})
-        return out["choices"][0]["message"]["content"]
+        choice = out["choices"][0]
+        if choice.get("finish_reason") == "length":
+            raise ValueError("OpenAI truncated the JSON at the output token limit")
+        return choice["message"]["content"] or ""
     except urllib.error.HTTPError as err:
         if err.code not in (400, 404):
             raise
     out = http("POST", "/responses",
-               {"model": model, "input": text, "max_output_tokens": MAX_GENERATION_TOKENS})
+               {"model": model, "input": text, "max_output_tokens": MAX_GENERATION_TOKENS,
+                "text": {"format": {"type": "json_object"}}})
+    if out.get("status") == "incomplete":
+        raise ValueError("OpenAI returned an incomplete JSON response")
     if isinstance(out.get("output_text"), str) and out["output_text"]:
         return out["output_text"]
     parts = []
