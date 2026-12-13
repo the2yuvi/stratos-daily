@@ -31,6 +31,7 @@ jobs:
         run: python scripts/generate.py --selftest
 
       - name: Write missing days
+        id: generate_editions
         run: |
           if [ -n "$STRATOS_EDITION_DATE" ]; then
             python scripts/generate.py --date "$STRATOS_EDITION_DATE"
@@ -42,8 +43,10 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.STRATOS }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
 
-      - name: Publish
+      - name: Publish validated editions
+        if: ${{ !cancelled() && (steps.generate_editions.outcome == 'success' || steps.generate_editions.outcome == 'failure') }}
         run: |
+          python scripts/generate.py --index-only
           git config user.name "stratos-bot"
           git config user.email "stratos-bot@users.noreply.github.com"
           git add daily
