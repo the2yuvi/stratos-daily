@@ -8,7 +8,9 @@ alone, so every player gets the same seven prompts for a given date, and
 players in time zones ahead of UTC always find their date ready.
 
 Environment:
-  OPENAI_API_KEY   required
+  GEMINI_API_KEY   preferred; enables the Gemini API
+  GEMINI_MODEL     optional; defaults to Gemini 3.5 Flash-Lite
+  OPENAI_API_KEY   used when GEMINI_API_KEY is unset
   OPENAI_MODEL     optional; if unset the script picks a small model that the
                    key has access to
 
@@ -33,6 +35,8 @@ import unicodedata
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "daily"
 API = "https://api.openai.com/v1"
+GEMINI_API = "https://generativelanguage.googleapis.com/v1beta"
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 DAYS_AHEAD = 2
 ATTEMPTS = 3
 THROTTLE_DELAYS = (5, 15, 30)
@@ -134,7 +138,10 @@ def http(method, path, body=None):
     req = urllib.request.Request(API + path, data=data, method=method)
     req.add_header("Authorization", "Bearer " + key)
     req.add_header("Content-Type", "application/json")
-    timeout = 240 if method == "POST" else 30
+    return request_json(req, "OpenAI", timeout=240 if method == "POST" else 30)
+
+
+def request_json(req, provider, timeout):
     for backoff in (*THROTTLE_DELAYS, None):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -146,14 +153,55 @@ def http(method, path, body=None):
                 code = rate_limit_error_code(error)
                 wait = retry_after_seconds(error.headers)
             if code in QUOTA_CODES:
-                raise OSError(f"OpenAI API HTTP 429 ({code}). Check the configured project's API credits or limits.") from None
+                raise OSError(f"{provider} API HTTP 429 ({code}). Check the configured project's API credits or limits.") from None
             if backoff is None or wait > MAX_RETRY_AFTER:
                 label = code or "unclassified_rate_limit"
                 retry = f" Retry-After is {wait:.0f}s." if wait else ""
-                raise OSError(f"OpenAI API HTTP 429 ({label}).{retry} No more requests were sent.") from None
+                raise OSError(f"{provider} API HTTP 429 ({label}).{retry} No more requests were sent.") from None
             delay = max(backoff, wait)
-            print(f"OpenAI API returned HTTP 429. Retrying in {delay:.1f}s.", flush=True)
+            print(f"{provider} API returned HTTP 429. Retrying in {delay:.1f}s.", flush=True)
             time.sleep(delay)
+
+
+def generation_provider():
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        return "OpenAI", pick_model(), ask
+
+    model = os.environ.get("GEMINI_MODEL", "").strip() or DEFAULT_GEMINI_MODEL
+    if not re.fullmatch(r"gemini-[a-z0-9][a-z0-9.-]*", model):
+        raise ValueError("GEMINI_MODEL must be a Gemini model ID")
+
+    def request_answers(model, text):
+        return ask_gemini(key, model, text)
+
+    return "Gemini", model, request_answers
+
+
+def ask_gemini(key, model, text):
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": text}]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "maxOutputTokens": MAX_GENERATION_TOKENS,
+        },
+    }
+    req = urllib.request.Request(f"{GEMINI_API}/models/{model}:generateContent",
+                                 data=json.dumps(body).encode(), method="POST")
+    req.add_header("x-goog-api-key", key)
+    req.add_header("Content-Type", "application/json")
+    out = request_json(req, "Gemini", timeout=240)
+    candidates = out.get("candidates") or []
+    if not candidates:
+        raise ValueError("Gemini returned no candidates")
+    candidate = candidates[0]
+    if candidate.get("finishReason") != "STOP":
+        reason = candidate.get("finishReason")
+        if reason == "MAX_TOKENS":
+            raise ValueError("Gemini truncated the JSON at the output token limit")
+        raise ValueError("Gemini did not complete the JSON response")
+    return "".join(part["text"] for part in candidate.get("content", {}).get("parts", [])
+                   if isinstance(part.get("text"), str) and not part.get("thought"))
 
 
 def pick_model():
@@ -464,16 +512,16 @@ def main():
         path = OUT / (args.date + ".json")
         if path.exists():
             parser.error("an edition already exists for " + args.date)
-        model = pick_model()
-        print(args.date, "generating with", model, flush=True)
-        edition = generate(args.date, model)
+        provider, model, request_answers = generation_provider()
+        print(args.date, "generating with", provider, model, flush=True)
+        edition = generate(args.date, model, request_answers=request_answers)
         encode_edition(path, edition)
         update_index()
         print(args.date, "saved. Accepted answers per question:",
               [len(prompt["answers"]) for prompt in edition["prompts"]])
         return
     today = datetime.datetime.now(datetime.timezone.utc).date()
-    model = None
+    service = None
     for offset in range(DAYS_AHEAD + 1):
         date = (today + datetime.timedelta(days=offset)).isoformat()
         path = OUT / (date + ".json")
@@ -481,9 +529,11 @@ def main():
             print(date, "already written")
             continue
         try:
-            model = model or pick_model()
-            print(date, "generating with", model)
-            edition = generate(date, model)
+            if service is None:
+                service = generation_provider()
+            provider, model, request_answers = service
+            print(date, "generating with", provider, model, flush=True)
+            edition = generate(date, model, request_answers=request_answers)
         except (ValueError, OSError, SystemExit) as failure:
             queue = json.loads((ROOT / "editorial-fallback.json").read_text())
             previous = {normalized(t) for t in recent_prompts()}
