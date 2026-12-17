@@ -2,33 +2,58 @@
 
 The daily prompt feed for the Stratos iOS game.
 
-Once a day a scheduled job asks the OpenAI API for seven questions in three
-batches (three easy, two medium, two hard). Every question and its accepted
-answers are generated in the same response. The job retries incomplete batches
-and publishes only complete editions. Each answer includes aliases, an estimated
-popularity share, and a rarity grade calculated from that share.
-The job checks 65–80 answers for each easy prompt, 55–70 for medium, and 45–60
-for hard, then saves the edition as
-`daily/YYYY-MM-DD.json`. The app downloads the file for the player's date, so
+Once a day a scheduled job asks an AI model for seven questions (three easy,
+two medium, two hard), one question per request. Each question comes with
+its ranked list of accepted answers, and each answer has aliases, an
+estimated popularity share and a rarity grade calculated from that share.
+
+How a question is built:
+
+1. **Generate.** The model writes a concrete "Name a ..." category and its
+   answers, with the spellings, abbreviations and short forms players are
+   likely to type listed as aliases.
+2. **Clean.** The script drops unusable lines (bad names, duplicates,
+   impossible shares) instead of rejecting the whole question. It keeps the
+   highest-ranked answers, scales shares to total 100 percent or less, and adds
+   British/American spelling variants (defense/defence, color/colour, ...).
+   A question needs 40–80 answers (easy), 35–70 (medium) or 25–60 (hard),
+   with at least eight rare answers under 2 percent.
+3. **Review.** A second request proofreads the list: it removes answers that
+   don't fit, corrects misspellings and adds missing aliases. If the review
+   reply is unusable, the cleaned draft is kept.
+
+Rejected questions are retried up to three times, with the error sent back to
+the model. If a slot still fails, an unused question from
+`editorial-fallback.json` fills it, so one bad reply doesn't lose the whole
+day. The edition is saved as `daily/YYYY-MM-DD.json` and listed in
+`daily/index.json`. The app downloads the file for the player's date, so
 everyone gets the same seven prompts. If a file is missing the app uses its
 built-in prompts.
 
-The job writes today and the next two days, and never rewrites a day that
-already has a file.
+The job writes today and the next two days and never rewrites a day that
+already has a file. If one day fails it still tries the others. The run is
+marked failed only when today has no edition.
 
 ## One-time setup
 
-1. Settings > Secrets and variables > Actions > New repository secret.
-   Name: `STRATOS`. Value: your OpenAI API key.
-2. Actions tab > "Daily prompts" > Run workflow, to create the first files.
+Settings > Secrets and variables > Actions > New repository secret. Add one:
 
-Optional: under the Variables tab add `OPENAI_MODEL` to choose the model.
-Without it the job picks a small model your key can use.
+- `GEMINI_API_KEY`: a Gemini API key (used first when set), or
+- `STRATOS`: an OpenAI API key.
+
+Optional variables: `GEMINI_MODEL` (default `gemini-3.5-flash-lite`) or
+`OPENAI_MODEL` (default: a small model your key can use).
+
+Then go to Actions > "Daily prompts" > Run workflow to create the first files.
+To fill one missing past or future date, enter it in the `edition_date` box.
 
 ## Files
 
-- `scripts/generate.py`: asks for the prompts, validates them, writes the files.
+- `scripts/generate.py`: asks for the prompts, cleans, reviews and validates
+  them, writes the files. `python scripts/generate.py --selftest` runs the
+  checks without an API key.
 - `.github/workflows/daily.yml`: the schedule (00:05 UTC every day).
-- `daily/`: one JSON file per date.
+- `editorial-fallback.json`: hand-reviewed questions used when generation fails.
+- `daily/`: one JSON file per date, plus `index.json`.
 
 The answer percentages are the model's estimates, not real player data.
