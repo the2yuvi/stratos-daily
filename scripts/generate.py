@@ -2,10 +2,11 @@
 """Write the daily prompt files for the Stratos game.
 
 Run once a day by .github/workflows/daily.yml. For today and the next two
-days (UTC) it asks the OpenAI API for batches of prompts and their ranked
-answers, then saves the complete edition as daily/YYYY-MM-DD.json. Days that already have a file are left
-alone, so every player gets the same seven prompts for a given date, and
-players in time zones ahead of UTC always find their date ready.
+days (UTC) it asks Gemini or OpenAI for each question and its ranked
+answers, proofreads the answer lists, then saves the complete edition as
+daily/YYYY-MM-DD.json. Days that already have a file are left alone, so
+every player gets the same seven prompts for a given date, and players in
+time zones ahead of UTC always find their date ready.
 
 Environment:
   GEMINI_API_KEY   preferred; enables the Gemini API
@@ -41,7 +42,9 @@ DAYS_AHEAD = 2
 ATTEMPTS = 3
 THROTTLE_DELAYS = (5, 15, 30)
 MAX_RETRY_AFTER = 300
-MAX_GENERATION_TOKENS = 7000
+MAX_GENERATION_TOKENS = 16000
+TRANSIENT_STATUS = {500, 502, 503, 504}
+STELLAR_MINIMUM = 8
 QUOTA_CODES = {
     "api_key_spend_limit_exceeded",
     "credit_balance_exhausted",
@@ -56,15 +59,29 @@ PROMPT_OK = re.compile(r"^[A-Za-z0-9 ',.?!-]{4,60}$")
 NAME_OK = re.compile(r"^[A-Za-z0-9 '-]{1,28}$")
 # (difficulty, questions per batch, minimum and maximum answers per question)
 BATCHES = (
-    ("easy", 3, 65, 80),
-    ("medium", 2, 55, 70),
-    ("hard", 2, 45, 60),
+    ("easy", 3, 40, 80),
+    ("medium", 2, 35, 70),
+    ("hard", 2, 25, 60),
 )
 DIFFICULTY_GUIDANCE = {
-    "easy": "Use broad everyday categories most people can answer several ways.",
-    "medium": "Use narrower categories that take a moment to think about.",
-    "hard": "Use specialist categories that still have many verifiable answers.",
+    "easy": "Use a broad everyday category most people can answer several ways.",
+    "medium": "Use a narrower category that takes a moment to think about.",
+    "hard": "Use a specialist category that still has many verifiable answers.",
 }
+# Whole-word spelling pairs added as aliases so either spelling is accepted.
+SPELLING_PAIRS = (
+    ("defense", "defence"), ("color", "colour"), ("center", "centre"),
+    ("theater", "theatre"), ("gray", "grey"), ("donut", "doughnut"),
+    ("mustache", "moustache"), ("pajamas", "pyjamas"), ("plow", "plough"),
+    ("jewelry", "jewellery"), ("catalog", "catalogue"), ("aluminum", "aluminium"),
+    ("harbor", "harbour"), ("flavor", "flavour"), ("armor", "armour"),
+    ("neighbor", "neighbour"), ("odor", "odour"), ("liter", "litre"),
+    ("meter", "metre"), ("fiber", "fibre"), ("cozy", "cosy"),
+    ("yogurt", "yoghurt"), ("omelet", "omelette"), ("racquet", "racket"),
+    ("pediatrician", "paediatrician"), ("hematite", "haematite"),
+    ("sulfur", "sulphur"), ("program", "programme"), ("ax", "axe"),
+    ("whiskey", "whisky"), ("tire", "tyre"),
+)
 
 
 def grade_for_share(share):
@@ -73,30 +90,65 @@ def grade_for_share(share):
             return grade
     return "stellar"
 
-INSTRUCTIONS = """Write {count} {difficulty} category questions for the Stratos word game.
+INSTRUCTIONS = """Write {count} {difficulty} category question for the Stratos word game.
 {guidance}
 
-For each question, generate its full ranked list of accepted answers in the
-same response. Every question must have {minimum} to {maximum} distinct valid
-answers. Choose categories with enough real answers to reach the minimum.
-Don't pad lists with plurals, synonyms treated as separate answers, or
-borderline examples. Include obvious answers and at least ten genuinely
-uncommon ones with estimated shares below 2 percent.
+Players see the question and type one answer, a word or short phrase. Phrase
+the question as "Name a ..." or "A type of ..." about a concrete category with
+clear membership, such as animals, foods, objects, places or named things.
+Avoid abstract categories (properties, concepts, qualities, feelings), lists
+that depend on opinion, and categories whose answers are long descriptions.
 
-Use different subjects. Don't reuse or lightly reword any question in AVOID.
-Keep questions family friendly and avoid brands, living people, politics and
-religion. Limit question text to 45 characters using only letters, digits,
-spaces, apostrophes, commas and hyphens.
+Give the question's ranked list of accepted answers in the same response:
+{minimum} to {maximum} distinct answers that clearly belong to the category.
+Choose a category with enough real answers to reach the minimum. Stop at the
+real answers instead of padding: no near duplicates, no plurals or synonyms
+listed as separate answers, no items that only loosely fit. Spell every
+answer correctly. Include the obvious answers and at least ten genuinely
+uncommon but valid ones with estimated shares below 2 percent.
+
+Don't reuse or lightly reword any question in AVOID. Keep the question family
+friendly and avoid brands, living people, politics and religion. Limit the
+question text to 45 characters using only letters, digits, spaces,
+apostrophes, commas and hyphens.
 
 For each answer, provide:
-- "names": the canonical spelling first, followed by unambiguous alternative
-  spellings, synonyms or abbreviations. Use lower case, letters, digits,
-  spaces, hyphens and apostrophes, up to 28 characters per name.
-- "share": estimated percentage of first answers, from 0.1 to 45, with at
-  most one decimal place. All shares for a question must total at most 100.
+- "names": the canonical spelling first, then every other way a player is
+  likely to type the same answer: British and American spellings, common
+  abbreviations, the short form people actually say (for example "sicilian"
+  for "sicilian defense", "tbsp" for "tablespoon", "t rex" for
+  "tyrannosaurus rex"), and well-known synonyms. Only add a name if it means
+  this answer and no other answer in the list. Use lower case letters,
+  digits, spaces, hyphens and apostrophes, up to 28 characters per name.
+- "share": estimated percentage of players who would give this answer first,
+  from 0.1 to 45, with at most one decimal place. All shares for the question
+  must total at most 100.
 
-Return compact JSON only in this shape. Omit aliases unless they are common:
+Return compact JSON only in this shape:
 {{"prompts":[{{"text":"...","answers":[{{"names":["..."],"share":12.5}}]}}]}}
+"""
+
+REVIEW_INSTRUCTIONS = """You are checking the accepted answers for a Stratos word game question.
+Question: {text}
+
+Below is the draft answer list as JSON. Return a corrected list:
+- Remove answers that do not clearly belong to the category, that are
+  misspelled duplicates of another answer, or that are vague or invented.
+- Correct any misspelled answer instead of removing it when it is valid.
+- For each answer, add the other names a player is likely to type for the
+  same thing: British and American spellings, common abbreviations, the
+  short form people say, and well-known synonyms. Never give two answers
+  the same name.
+- Keep each answer's share unless it is clearly wrong. Keep shares between
+  0.1 and 45 with a total of at most 100.
+- Do not add new answers beyond fixing the list.
+
+Use lower case letters, digits, spaces, hyphens and apostrophes, up to 28
+characters per name. Return compact JSON only in this shape:
+{{"answers":[{{"names":["..."],"share":12.5}}]}}
+
+Draft:
+{draft}
 """
 
 def rate_limit_error_code(error):
@@ -147,6 +199,11 @@ def request_json(req, provider, timeout):
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return json.loads(resp.read().decode())
         except urllib.error.HTTPError as error:
+            if error.code in TRANSIENT_STATUS and backoff is not None:
+                error.close()
+                print(f"{provider} API returned HTTP {error.code}. Retrying in {backoff}s.", flush=True)
+                time.sleep(backoff)
+                continue
             if error.code != 429:
                 raise
             with error:
@@ -161,6 +218,11 @@ def request_json(req, provider, timeout):
             delay = max(backoff, wait)
             print(f"{provider} API returned HTTP 429. Retrying in {delay:.1f}s.", flush=True)
             time.sleep(delay)
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            if backoff is None:
+                raise OSError(f"{provider} API could not be reached: {type(error).__name__}") from None
+            print(f"{provider} API connection failed ({type(error).__name__}). Retrying in {backoff}s.", flush=True)
+            time.sleep(backoff)
 
 
 def generation_provider():
@@ -325,9 +387,87 @@ def update_index():
     staged.replace(OUT / "index.json")
 
 
+def spelling_variants(name):
+    """Return the other regional spellings of a name, by whole word."""
+    words = name.split(" ")
+    variants = []
+    for first, second in SPELLING_PAIRS:
+        for a, b in ((first, second), (second, first)):
+            if a in words:
+                variants.append(" ".join(b if w == a else w for w in words))
+    return variants
+
+
+def clean_answers(raw_answers, minimum, maximum, text):
+    """Turn model answers into a ranked, unambiguous accepted-answer list.
+
+    Unusable entries are dropped instead of failing the whole question, so a
+    single bad line from the model does not cost a retry.
+    """
+    if not isinstance(raw_answers, list):
+        raise ValueError("missing accepted answers for %r" % text)
+    answers, canonicals = [], set()
+    for a in raw_answers:
+        if not isinstance(a, dict):
+            continue
+        try:
+            share = float(a.get("share"))
+        except (TypeError, ValueError):
+            continue
+        if share != share or share <= 0:
+            continue
+        share = round(min(max(share, 0.1), 45.0), 1)
+        raw_names = a.get("names")
+        if isinstance(raw_names, str):
+            raw_names = [raw_names]
+        if not isinstance(raw_names, list):
+            continue
+        names = [" ".join(n.lower().split()) for n in raw_names if isinstance(n, str)]
+        names = [n for n in names if n]
+        if not names:
+            continue
+        key = normalized(names[0])
+        if not key or not NAME_OK.fullmatch(names[0]) or key in canonicals:
+            continue
+        canonicals.add(key)
+        answers.append({"names": names, "share": share})
+    # Highest shares first; the model's order breaks ties.
+    answers.sort(key=lambda a: -a["share"])
+    answers = answers[:maximum]
+    canonicals = {normalized(a["names"][0]) for a in answers}
+    used = set(canonicals)
+    for answer in answers:
+        main, *aliases = answer["names"]
+        names = [main]
+        for alias in aliases + [v for n in answer["names"] for v in spelling_variants(n)]:
+            key = normalized(alias)
+            if len(names) == 12:
+                break
+            if NAME_OK.fullmatch(alias) and key and key not in used:
+                used.add(key)
+                names.append(alias)
+        answer["names"] = names
+    if len(answers) < minimum:
+        raise ValueError("expected %d–%d usable answers for %r, got %d" % (minimum, maximum, text, len(answers)))
+    shares = [round(answer["share"] * 10) for answer in answers]
+    if sum(shares) > 1000:
+        # Reserve one tenth for each answer, then scale the remaining shares.
+        budget = 1000 - len(shares)
+        weight = sum(shares) - len(shares)
+        for answer, share in zip(answers, shares):
+            answer["share"] = (1 + (share - 1) * budget // weight) / 10
+    for answer in answers:
+        answer["grade"] = grade_for_share(answer["share"])
+    if sum(a["grade"] == "stellar" for a in answers) < STELLAR_MINIMUM:
+        raise ValueError("fewer than %d answers under 2 percent for %r" % (STELLAR_MINIMUM, text))
+    return answers
+
+
 def validate_batch(obj, difficulty, count, minimum, maximum, avoid):
     """Return complete questions for one difficulty, or reject the batch."""
     prompts = obj.get("prompts") if isinstance(obj, dict) else None
+    if isinstance(prompts, list) and len(prompts) > count:
+        prompts = prompts[:count]
     if not isinstance(prompts, list) or len(prompts) != count:
         raise ValueError("expected exactly %d %s questions" % (count, difficulty))
     cleaned = []
@@ -336,65 +476,34 @@ def validate_batch(obj, difficulty, count, minimum, maximum, avoid):
         if not isinstance(p, dict) or not isinstance(p.get("text"), str):
             raise ValueError("missing question text")
         text = " ".join(p["text"].split())
+        if text and text[0].islower():
+            text = text[0].upper() + text[1:]
         if len(text) > 45 or not PROMPT_OK.fullmatch(text):
             raise ValueError("bad prompt text: %r" % text)
         title = normalized(text)
         if not title or title in seen_text:
             raise ValueError("duplicate or recent prompt: %r" % text)
         seen_text.add(title)
-        raw_answers = p.get("answers")
-        if not isinstance(raw_answers, list):
-            raise ValueError("missing accepted answers for %r" % text)
-        answers, canonicals = [], set()
-        for a in raw_answers:
-            if not isinstance(a, dict):
-                continue
-            try:
-                share = float(a.get("share"))
-            except (TypeError, ValueError):
-                continue
-            if not 0.1 <= share <= 45:
-                continue
-            share = round(share, 1)
-            grade = grade_for_share(share)
-            raw_names = a.get("names")
-            if not isinstance(raw_names, list) or not raw_names or not all(isinstance(n, str) for n in raw_names):
-                continue
-            names = [" ".join(n.lower().split()) for n in raw_names]
-            key = normalized(names[0])
-            if not key or not NAME_OK.fullmatch(names[0]):
-                continue
-            if key in canonicals:
-                raise ValueError("duplicate canonical answer for %r" % text)
-            canonicals.add(key)
-            answers.append({"names": names, "share": share, "grade": grade})
-        used = canonicals.copy()
-        for answer in answers:
-            main, *aliases = answer["names"]
-            names = [main]
-            for alias in aliases:
-                key = normalized(alias)
-                if NAME_OK.fullmatch(alias) and key and key not in used:
-                    used.add(key)
-                    names.append(alias)
-                    if len(names) == 12:
-                        break
-            answer["names"] = names
-        if not minimum <= len(answers) <= maximum:
-            raise ValueError("expected %d–%d usable answers for %r" % (minimum, maximum, text))
-        shares = [round(answer["share"] * 10) for answer in answers]
-        if sum(shares) > 1000:
-            # Reserve one tenth for each answer, then scale the remaining shares.
-            budget = 1000 - len(shares)
-            weight = sum(shares) - len(shares)
-            for answer, share in zip(answers, shares):
-                answer["share"] = (1 + (share - 1) * budget // weight) / 10
-                answer["grade"] = grade_for_share(answer["share"])
-        if sum(a["grade"] == "stellar" for a in answers) < 10:
-            raise ValueError("fewer than ten stellar answers for %r" % text)
-        answers.sort(key=lambda a: -a["share"])
+        answers = clean_answers(p.get("answers"), minimum, maximum, text)
         cleaned.append({"text": text, "difficulty": difficulty, "answers": answers})
     return cleaned
+
+
+def review_answers(model, request_answers, prompt, minimum, maximum):
+    """Ask the model to proofread one answer list. Keeps the draft if the review is unusable."""
+    draft = json.dumps({"answers": [{"names": a["names"], "share": a["share"]} for a in prompt["answers"]]},
+                       separators=(",", ":"))
+    try:
+        reply = extract_json(request_answers(model, REVIEW_INSTRUCTIONS.format(text=prompt["text"], draft=draft)))
+        answers = clean_answers(reply.get("answers") if isinstance(reply, dict) else None,
+                                minimum, maximum, prompt["text"])
+    except (ValueError, KeyError, IndexError, TypeError, OSError) as err:
+        print("  review kept the draft for %r: %s" % (prompt["text"], err))
+        return prompt
+    removed = len(prompt["answers"]) - len(answers)
+    print("  reviewed %r: %d answers (%+d), %d aliases" % (
+        prompt["text"], len(answers), -removed, sum(len(a["names"]) - 1 for a in answers)))
+    return {**prompt, "answers": answers}
 
 
 def recent_prompts(limit=40):
@@ -407,9 +516,32 @@ def recent_prompts(limit=40):
     return texts
 
 
-def generate(date, model, request_answers=ask, batch_limit=3):
+def fallback_prompts(exclude):
+    """Reviewed editorial prompts that were not used recently, with grades filled in."""
+    try:
+        queue = json.loads((ROOT / "editorial-fallback.json").read_text())
+    except (OSError, ValueError):
+        return []
+    blocked = {normalized(t) for t in exclude}
+    out = []
+    for flight in queue:
+        for prompt in flight:
+            key = normalized(prompt["text"])
+            if key in blocked:
+                continue
+            blocked.add(key)
+            answers = [{**a, "grade": grade_for_share(a["share"])} for a in prompt["answers"]]
+            out.append({**prompt, "answers": answers})
+    return out
+
+
+def generate(date, model, request_answers=ask, batch_limit=1, review=True, allow_fallback=True):
+    """Build one edition. Questions that cannot be generated are filled from the
+    editorial fallback when allowed; the edition fails only if a slot stays empty."""
     avoid = recent_prompts()
     prompts = []
+    filled = 0
+    spare = None
     batches = ((difficulty, min(batch_limit, count - start), minimum, maximum)
                for difficulty, count, minimum, maximum in BATCHES
                for start in range(0, count, batch_limit))
@@ -418,26 +550,50 @@ def generate(date, model, request_answers=ask, batch_limit=3):
             count=count, difficulty=difficulty, minimum=minimum, maximum=maximum,
             guidance=DIFFICULTY_GUIDANCE[difficulty],
         )
+        if count > 1:
+            request = request.replace("category question", "category questions", 1)
         avoid_list = "\n".join("- " + text for text in avoid) or "- (none yet)"
         request += "\nDate: " + date + "\nAVOID:\n" + avoid_list
         feedback = ""
+        batch = None
         for attempt in range(1, ATTEMPTS + 1):
             try:
                 batch = validate_batch(extract_json(request_answers(model, request + feedback)),
                                        difficulty, count, minimum, maximum, avoid)
-            except (ValueError, KeyError, IndexError, TypeError) as err:
+            except (ValueError, KeyError, IndexError, TypeError, OSError) as err:
                 print("  %s attempt %d rejected: %s" % (difficulty, attempt, err))
+                if isinstance(err, OSError) and not isinstance(err, urllib.error.HTTPError):
+                    break  # quota or connection failure: more attempts will not help
                 feedback = "\nCorrect this validation error in the new response: " + str(err)
-                if "usable answers" in str(err):
+                if "usable answers" in str(err) or "under 2 percent" in str(err):
                     feedback += "\nChoose a different category with a wider set of valid answers."
-                if attempt == ATTEMPTS:
-                    raise ValueError("Could not generate a complete %s batch for %s" % (difficulty, date)) from err
             else:
-                prompts.extend(batch)
-                avoid.extend(prompt["text"] for prompt in batch)
                 break
+        if batch is None:
+            if not allow_fallback:
+                raise ValueError("Could not generate a complete %s batch for %s" % (difficulty, date))
+            if spare is None:
+                spare = fallback_prompts(avoid)
+            pick = [p for p in spare if p.get("difficulty") == difficulty][:count]
+            pick += [p for p in spare if p not in pick][:count - len(pick)]
+            if len(pick) < count:
+                raise ValueError("Could not generate a complete %s batch for %s" % (difficulty, date))
+            for p in pick:
+                spare.remove(p)
+            print("  %s: used %d editorial fallback question(s)" % (difficulty, len(pick)))
+            batch = [{**p, "difficulty": difficulty} for p in pick]
+            filled += len(pick)
+        elif review:
+            batch = [review_answers(model, request_answers, p, minimum, maximum) for p in batch]
+        prompts.extend(batch)
+        avoid.extend(prompt["text"] for prompt in batch)
     edition = {"date": date, "model": model, "schemaVersion": 1, "scoreVersion": 1,
                "aliasVersion": 1, "prompts": prompts}
+    if filled == len(prompts):
+        edition = {**edition, "source": "editorial-fallback"}
+        edition.pop("model")
+    elif filled:
+        edition["fallbackPrompts"] = filled
     validate_edition(edition, date)
     return edition
 
@@ -455,48 +611,89 @@ def selftest():
     calls = []
 
     def request(_, text):
+        if text.startswith("You are checking"):
+            calls.append("review")
+            draft = json.loads(text.split("Draft:\n", 1)[1])
+            # The reviewer fixes a spelling and adds an alias to the first answer.
+            draft["answers"][0]["names"].append("defense line")
+            return json.dumps(draft)
         for difficulty, count, minimum, _ in BATCHES:
-            if not text.startswith("Write %d %s " % (count, difficulty)):
+            if not text.startswith("Write 1 %s " % difficulty):
                 continue
             calls.append(difficulty)
             if difficulty != "easy":
-                assert "- easy prompt 0" in text
-            result = sample(difficulty, count, minimum)
-            if difficulty == "medium" and calls.count(difficulty) == 1:
+                assert "- Easy prompt 0" in text
+            index = calls.count(difficulty) - 1
+            result = sample(difficulty, 1, minimum)
+            result["prompts"][0]["text"] = "%s prompt %d" % (difficulty, index)
+            if difficulty == "medium" and index == 0:
                 result["prompts"][0]["answers"] = []
             elif difficulty == "medium":
-                assert "Correct this validation error" in text
+                if index == 1:
+                    assert "Correct this validation error" in text
+                result["prompts"][0]["text"] = "%s prompt %d" % (difficulty, index - 1)
             return "noise " + json.dumps(result) + " noise"
         raise AssertionError("unexpected generation request")
 
-    edition = generate("2026-01-01", "fixture", request_answers=request)
-    assert calls == ["easy", "medium", "medium", "hard"]
+    edition = generate("2026-01-01", "fixture", request_answers=request, allow_fallback=False)
+    assert [c for c in calls if c != "review"] == ["easy"] * 3 + ["medium"] * 3 + ["hard"] * 2, calls
+    assert calls.count("review") == 7
     prompts = edition["prompts"]
     assert [p["difficulty"] for p in prompts] == ["easy"] * 3 + ["medium"] * 2 + ["hard"] * 2
-    assert [len(p["answers"]) for p in prompts] == [65] * 3 + [55] * 2 + [45] * 2
-    assert prompts[0]["answers"][0] == {"names": ["answer 0", "alt 0"], "share": 30.0, "grade": "common"}
+    assert [len(p["answers"]) for p in prompts] == [40] * 3 + [35] * 2 + [25] * 2
+    assert prompts[0]["answers"][0] == {"names": ["answer 0", "alt 0", "defense line", "defence line"],
+                                       "share": 30.0, "grade": "common"}, prompts[0]["answers"][0]
     assert prompts[-1]["answers"][-1]["grade"] == "stellar"
 
-    easy = sample("easy", 3, 65)["prompts"]
+    # Salvage: duplicates, out-of-range shares and extra answers no longer sink a question.
+    messy = [{"names": ["Oak"], "share": 60}, {"names": ["oak"], "share": 3}, {"names": "pine", "share": 0.01},
+             {"names": ["Colour wheel", "colour wheel"], "share": 5}] + \
+            [{"names": ["tree %d" % k], "share": 1} for k in range(100)]
+    cleaned = clean_answers(messy, 40, 80, "fixture")
+    assert len(cleaned) == 80 and cleaned[0]["names"] == ["oak"] and cleaned[0]["share"] > cleaned[1]["share"]
+    assert sum(round(a["share"] * 10) for a in cleaned) <= 1000
+    wheel = next(a for a in cleaned if a["names"][0] == "colour wheel")
+    assert wheel["names"] == ["colour wheel", "color wheel"], wheel
+
+    easy = sample("easy", 3, 40)["prompts"]
     for broken in (easy[:2], [dict(easy[0], text="Bad <b>text</b>")] + easy[1:],
                    [dict(easy[0], text="easy prompt 1!")] + easy[1:],
-                   [dict(easy[0], answers=None)] + easy[1:]):
+                   [dict(easy[0], answers=None)] + easy[1:],
+                   [dict(easy[0], answers=easy[0]["answers"][:30])] + easy[1:]):
         try:
-            validate_batch({"prompts": broken}, "easy", 3, 65, 80, [])
+            validate_batch({"prompts": broken}, "easy", 3, 40, 80, [])
         except ValueError:
             continue
         raise AssertionError("validator accepted a broken sample")
+
     def incomplete_request(_, text):
-        if text.startswith("Write 3 easy "):
-            return json.dumps(sample("easy", 3, 65))
+        if text.startswith("Write 1 easy "):
+            result = sample("easy", 1, 40)
+            result["prompts"][0]["text"] = "easy prompt %d" % incomplete_request.n
+            incomplete_request.n += 1
+            return json.dumps(result)
+        if text.startswith("You are checking"):
+            return "not json"
         return json.dumps({"prompts": []})
+    incomplete_request.n = 0
 
     try:
-        generate("2026-01-01", "fixture", request_answers=incomplete_request)
+        generate("2026-01-01", "fixture", request_answers=incomplete_request, allow_fallback=False)
     except ValueError as err:
         assert "complete medium batch" in str(err)
     else:
         raise AssertionError("generator returned an incomplete edition")
+
+    # With the fallback allowed, failed slots are filled from the editorial queue.
+    incomplete_request.n = 0
+    original = recent_prompts
+    globals()["recent_prompts"] = lambda limit=40: []
+    try:
+        mixed = generate("2026-01-01", "fixture", request_answers=incomplete_request)
+    finally:
+        globals()["recent_prompts"] = original
+    assert mixed["fallbackPrompts"] == 4 and len(mixed["prompts"]) == 7
+    assert [p["difficulty"] for p in mixed["prompts"]] == ["easy"] * 3 + ["medium"] * 2 + ["hard"] * 2
     print("selftest passed")
 
 
@@ -525,8 +722,7 @@ def main():
             parser.error("an edition already exists for " + args.date)
         provider, model, request_answers = generation_provider()
         print(args.date, "generating with", provider, model, flush=True)
-        edition = generate(args.date, model, request_answers=request_answers,
-                           batch_limit=1 if provider == "Gemini" else 3)
+        edition = generate(args.date, model, request_answers=request_answers, allow_fallback=False)
         encode_edition(path, edition)
         update_index()
         print(args.date, "saved. Accepted answers per question:",
@@ -534,6 +730,7 @@ def main():
         return
     today = datetime.datetime.now(datetime.timezone.utc).date()
     service = None
+    missing = []
     for offset in range(DAYS_AHEAD + 1):
         date = (today + datetime.timedelta(days=offset)).isoformat()
         path = OUT / (date + ".json")
@@ -545,23 +742,24 @@ def main():
                 service = generation_provider()
             provider, model, request_answers = service
             print(date, "generating with", provider, model, flush=True)
-            edition = generate(date, model, request_answers=request_answers,
-                               batch_limit=1 if provider == "Gemini" else 3)
+            edition = generate(date, model, request_answers=request_answers)
         except (ValueError, OSError, SystemExit) as failure:
-            queue = json.loads((ROOT / "editorial-fallback.json").read_text())
-            previous = {normalized(t) for t in recent_prompts()}
-            prompts = next((flight for flight in queue if all(normalized(p["text"]) not in previous for p in flight)), None)
-            if prompts is None:
-                if offset == 0:
-                    raise SystemExit(f"No usable edition or unused fallback for {date}: {type(failure).__name__}")
-                print(f"{date}: future edition still missing ({type(failure).__name__})", file=sys.stderr)
+            print(f"  {date}: generation failed ({type(failure).__name__}: {failure})", file=sys.stderr)
+            spare = fallback_prompts(recent_prompts())
+            if len(spare) < 7:
+                missing.append(date)
                 continue
             edition = {"date": date, "schemaVersion": 1, "scoreVersion": 1, "aliasVersion": 1,
-                       "source": "editorial-fallback", "prompts": prompts}
+                       "source": "editorial-fallback", "prompts": spare[:7]}
         encode_edition(path, edition)
-        print(date, "saved")
+        print(date, "saved. Accepted answers per question:",
+              [len(prompt["answers"]) for prompt in edition["prompts"]], flush=True)
         update_index()
     update_index()
+    if today.isoformat() in missing:
+        raise SystemExit("No edition for today (%s). Check the generation errors above." % today.isoformat())
+    if missing:
+        print("Future editions still missing: " + ", ".join(missing), file=sys.stderr)
 
 
 if __name__ == "__main__":
