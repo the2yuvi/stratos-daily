@@ -45,6 +45,7 @@ MAX_RETRY_AFTER = 300
 MAX_GENERATION_TOKENS = 16000
 TRANSIENT_STATUS = {500, 502, 503, 504}
 STELLAR_MINIMUM = 8
+REVIEW_MINIMUM = 15  # never publish a proofread list shorter than this
 QUOTA_CODES = {
     "api_key_spend_limit_exceeded",
     "credit_balance_exhausted",
@@ -489,6 +490,16 @@ def validate_batch(obj, difficulty, count, minimum, maximum, avoid):
     return cleaned
 
 
+def review_floor(minimum):
+    """Smallest proofread list that still beats the unchecked draft.
+
+    The reviewer removes answers that don't belong, so a reviewed list a little
+    under the generation minimum is still the better list to publish. Only a
+    review that guts the list (or breaks) falls back to the draft.
+    """
+    return max(REVIEW_MINIMUM, -(-minimum * 3 // 5))
+
+
 def review_answers(model, request_answers, prompt, minimum, maximum):
     """Ask the model to proofread one answer list. Keeps the draft if the review is unusable."""
     draft = json.dumps({"answers": [{"names": a["names"], "share": a["share"]} for a in prompt["answers"]]},
@@ -496,7 +507,7 @@ def review_answers(model, request_answers, prompt, minimum, maximum):
     try:
         reply = extract_json(request_answers(model, REVIEW_INSTRUCTIONS.format(text=prompt["text"], draft=draft)))
         answers = clean_answers(reply.get("answers") if isinstance(reply, dict) else None,
-                                minimum, maximum, prompt["text"])
+                                review_floor(minimum), maximum, prompt["text"])
     except (ValueError, KeyError, IndexError, TypeError, OSError) as err:
         print("  review kept the draft for %r: %s" % (prompt["text"], err))
         return prompt
@@ -654,6 +665,23 @@ def selftest():
     assert sum(round(a["share"] * 10) for a in cleaned) <= 1000
     wheel = next(a for a in cleaned if a["names"][0] == "colour wheel")
     assert wheel["names"] == ["colour wheel", "color wheel"], wheel
+
+    # A proofread list a little under the minimum replaces the draft; a gutted one does not.
+    assert [review_floor(m) for _, _, m, _ in BATCHES] == [24, 21, 15]
+    draft = {"text": "Fixture", "difficulty": "easy", "answers": clean_answers(
+        [{"names": ["item %d" % k], "share": 1} for k in range(40)], 40, 80, "Fixture")}
+
+    def trimmed(keep):
+        def reviewer(_, text):
+            answers = json.loads(text.split("Draft:\n", 1)[1])["answers"][:keep]
+            answers[0]["names"].append("first item")
+            return json.dumps({"answers": answers})
+        return reviewer
+
+    short = review_answers("fixture", trimmed(30), draft, 40, 80)
+    assert len(short["answers"]) == 30 and "first item" in short["answers"][0]["names"]
+    gutted = review_answers("fixture", trimmed(10), draft, 40, 80)
+    assert gutted is draft
 
     easy = sample("easy", 3, 40)["prompts"]
     for broken in (easy[:2], [dict(easy[0], text="Bad <b>text</b>")] + easy[1:],
