@@ -16,14 +16,16 @@ How a question is built:
    impossible shares) instead of rejecting the whole question. It keeps the
    highest-ranked answers, scales shares to total 100 percent or less, and adds
    British/American spelling variants (defense/defence, color/colour, ...).
-   A question needs 40–80 answers (easy), 35–70 (medium) or 25–60 (hard),
-   with at least eight rare answers under 2 percent.
+   A question needs 35–80 answers (easy), 30–70 (medium) or 25–60 (hard),
+   with at least eight rare answers under 2 percent. Two questions in one
+   day can't share a key word (no "garden bird" next to "bird of prey").
 3. **Review.** A second request proofreads the list: it removes answers that
    don't fit, corrects misspellings and adds missing aliases. If the review
    reply is unusable, the cleaned draft is kept.
 
-Rejected questions are retried up to three times, with the error sent back to
-the model. If a slot still fails, an unused question from
+Rejected questions are retried up to four times. Each retry sends the error
+back, adds the rejected question to the avoid list and suggests a different
+mix of subject areas, so the model doesn't keep making the same pick. If a slot still fails, an unused question from
 `editorial-fallback.json` fills it, so one bad reply doesn't lose the whole
 day. The edition is saved as `daily/YYYY-MM-DD.json` and listed in
 `daily/index.json`. The app downloads the file for the player's date, so
