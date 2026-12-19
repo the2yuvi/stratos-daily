@@ -41,7 +41,7 @@ GEMINI_API = "https://generativelanguage.googleapis.com/v1beta"
 DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 DAYS_AHEAD = 2
 ATTEMPTS = 4
-EXTRA_CANDIDATES = 2  # spare questions per request, so one repeat or thin category doesn't fail the slot
+EXTRA_CANDIDATES = 0  # spare questions per request; flash-lite writes far shorter answer lists when asked for more than one
 THROTTLE_DELAYS = (5, 15, 30)
 MAX_RETRY_AFTER = 300
 MAX_GENERATION_TOKENS = 16000
@@ -62,8 +62,8 @@ PROMPT_OK = re.compile(r"^[A-Za-z0-9 ',.?!-]{4,60}$")
 NAME_OK = re.compile(r"^[A-Za-z0-9 '-]{1,28}$")
 # (difficulty, questions per batch, minimum and maximum answers per question)
 BATCHES = (
-    ("easy", 3, 40, 80),
-    ("medium", 2, 35, 70),
+    ("easy", 3, 35, 80),
+    ("medium", 2, 30, 70),
     ("hard", 2, 25, 60),
 )
 DIFFICULTY_GUIDANCE = {
@@ -104,9 +104,9 @@ def grade_for_share(share):
             return grade
     return "stellar"
 
-INSTRUCTIONS = """Write {count} {difficulty} category questions for the Stratos word game.
+INSTRUCTIONS = """Write {count} {difficulty} category question(s) for the Stratos word game.
 {guidance}
-Each question must be about a different subject. Take them from these areas:
+Take the subject from one of these areas, a different area for each question:
 {areas}.
 
 Players see the question and type one answer, a word or short phrase. Phrase
@@ -481,7 +481,22 @@ def clean_answers(raw_answers, minimum, maximum, text):
     return answers
 
 
-def check_prompt(p, difficulty, minimum, maximum, seen_text):
+GENERIC_WORDS = {"name", "a", "an", "the", "type", "types", "kind", "sort", "of", "some",
+                 "that", "you", "can", "in", "on", "for", "and", "or", "with", "to", "common",
+                 "famous", "popular", "thing", "things", "something", "piece", "item"}
+
+
+def key_words(text):
+    """Content words of a question, singular, for spotting near repeats in one edition."""
+    words = set()
+    for word in normalized(text).split():
+        if word in GENERIC_WORDS:
+            continue
+        words.add(word[:-1] if len(word) > 3 and word.endswith("s") else word)
+    return words
+
+
+def check_prompt(p, difficulty, minimum, maximum, seen_text, same_day=()):
     """Return one cleaned question, or raise ValueError saying why it can't be used."""
     if not isinstance(p, dict) or not isinstance(p.get("text"), str):
         raise ValueError("missing question text")
@@ -493,11 +508,14 @@ def check_prompt(p, difficulty, minimum, maximum, seen_text):
     title = normalized(text)
     if not title or title in seen_text:
         raise ValueError("duplicate or recent prompt: %r" % text)
+    overlap = next((t for t in same_day if key_words(t) & key_words(text)), None)
+    if overlap:
+        raise ValueError("duplicate or recent prompt: %r is too close to %r" % (text, overlap))
     answers = clean_answers(p.get("answers"), minimum, maximum, text)
     return {"text": text, "difficulty": difficulty, "answers": answers}
 
 
-def validate_batch(obj, difficulty, count, minimum, maximum, avoid, rejected=None):
+def validate_batch(obj, difficulty, count, minimum, maximum, avoid, rejected=None, same_day=None):
     """Return the first `count` usable questions from the reply.
 
     The model is asked for spare candidates, so a repeated question or a thin
@@ -509,17 +527,19 @@ def validate_batch(obj, difficulty, count, minimum, maximum, avoid, rejected=Non
         raise ValueError("expected a list of %s questions" % difficulty)
     cleaned, errors = [], []
     seen_text = {normalized(text) for text in avoid}
+    today = list(same_day or [])
     for p in prompts:
         if len(cleaned) == count:
             break
         try:
-            question = check_prompt(p, difficulty, minimum, maximum, seen_text)
+            question = check_prompt(p, difficulty, minimum, maximum, seen_text, today)
         except ValueError as err:
             errors.append(str(err))
             if rejected is not None and isinstance(p, dict) and isinstance(p.get("text"), str):
                 rejected.append(" ".join(p["text"].split()))
             continue
         seen_text.add(normalized(question["text"]))
+        today.append(question["text"])
         cleaned.append(question)
     if len(cleaned) < count:
         detail = "; ".join(errors[:3]) or "too few questions"
@@ -610,7 +630,8 @@ def generate(date, model, request_answers=ask, batch_limit=1, review=True, allow
             request += "\nDate: " + date + "\nAVOID:\n" + ("\n".join("- " + t for t in blocked) or "- (none yet)")
             try:
                 batch = validate_batch(extract_json(request_answers(model, request + feedback)),
-                                       difficulty, count, minimum, maximum, avoid, rejected)
+                                       difficulty, count, minimum, maximum, avoid, rejected,
+                                       [q["text"] for q in prompts])
             except (ValueError, KeyError, IndexError, TypeError, OSError) as err:
                 print("  %s attempt %d rejected: %s" % (difficulty, attempt, err))
                 if isinstance(err, OSError) and not isinstance(err, urllib.error.HTTPError):
@@ -654,7 +675,7 @@ def generate(date, model, request_answers=ask, batch_limit=1, review=True, allow
 def selftest():
     def sample(difficulty, count, minimum):
         return {"prompts": [
-            {"text": "%s prompt %d" % (difficulty, i),
+            {"text": "Name %s%d" % (difficulty, i),
              "answers": [{"names": ["answer %d" % k, "alt %d" % k],
                           "share": 30 if k == 0 else 1}
                          for k in range(minimum)]}
@@ -671,20 +692,20 @@ def selftest():
             draft["answers"][0]["names"].append("defense line")
             return json.dumps(draft)
         for difficulty, count, minimum, _ in BATCHES:
-            if not text.startswith("Write 3 %s " % difficulty):
+            if not text.startswith("Write 1 %s " % difficulty):
                 continue
             calls.append(difficulty)
             if difficulty != "easy":
-                assert "- Easy prompt 0" in text
+                assert "- Name easy0" in text
             index = calls.count(difficulty) - 1
             result = sample(difficulty, 1, minimum)
-            result["prompts"][0]["text"] = "%s prompt %d" % (difficulty, index)
+            result["prompts"][0]["text"] = "Name %s%d" % (difficulty, index)
             if difficulty == "medium" and index == 0:
                 result["prompts"][0]["answers"] = []
             elif difficulty == "medium":
                 if index == 1:
                     assert "Correct this validation error" in text
-                result["prompts"][0]["text"] = "%s prompt %d" % (difficulty, index - 1)
+                result["prompts"][0]["text"] = "Name %s%d" % (difficulty, index - 1)
             return "noise " + json.dumps(result) + " noise"
         raise AssertionError("unexpected generation request")
 
@@ -693,7 +714,7 @@ def selftest():
     assert calls.count("review") == 7
     prompts = edition["prompts"]
     assert [p["difficulty"] for p in prompts] == ["easy"] * 3 + ["medium"] * 2 + ["hard"] * 2
-    assert [len(p["answers"]) for p in prompts] == [40] * 3 + [35] * 2 + [25] * 2
+    assert [len(p["answers"]) for p in prompts] == [35] * 3 + [30] * 2 + [25] * 2
     assert prompts[0]["answers"][0] == {"names": ["answer 0", "alt 0", "defense line", "defence line"],
                                        "share": 30.0, "grade": "common"}, prompts[0]["answers"][0]
     assert prompts[-1]["answers"][-1]["grade"] == "stellar"
@@ -718,6 +739,15 @@ def selftest():
     picked = validate_batch(reply, "easy", 1, 40, 80, ["Name a type of hat"], seen)
     assert [q["text"] for q in picked] == ["Name a kitchen utensil"], picked
     assert seen == ["Name a type of hat", "Name a type of glove"], seen
+    # Two questions in one edition can't share a key word (board game piece / token).
+    try:
+        check_prompt(dict(good, text="A board game token"), "hard", 25, 60, set(), ["Name a board game piece"])
+    except ValueError as err:
+        assert "too close" in str(err)
+    else:
+        raise AssertionError("same-day near repeat accepted")
+    assert key_words("Name a deep-sea fish") & key_words("Name a deep-sea cephalopod")
+    assert not key_words("Name a fruit") & key_words("Name a team sport")
     # Text after the JSON object no longer loses the reply.
     assert extract_json('noise {"prompts": []} {"extra": 1}') == {"prompts": []}
     # Each attempt names a different spread of subject areas.
@@ -729,11 +759,11 @@ def selftest():
         generate("2026-01-01", "fixture", request_answers=asked, allow_fallback=False)
     except ValueError:
         pass
-    areas = [t.split("Take them from these areas:\n", 1)[1].split(".\n", 1)[0] for t in asked.texts]
+    areas = [t.split("a different area for each question:\n", 1)[1].split(".\n", 1)[0] for t in asked.texts]
     assert len(areas) == ATTEMPTS and len(set(areas)) == ATTEMPTS, areas
 
     # A proofread list a little under the minimum replaces the draft; a gutted one does not.
-    assert [review_floor(m) for _, _, m, _ in BATCHES] == [24, 21, 15]
+    assert [review_floor(m) for _, _, m, _ in BATCHES] == [21, 18, 15]
     draft = {"text": "Fixture", "difficulty": "easy", "answers": clean_answers(
         [{"names": ["item %d" % k], "share": 1} for k in range(40)], 40, 80, "Fixture")}
 
@@ -751,7 +781,7 @@ def selftest():
 
     easy = sample("easy", 3, 40)["prompts"]
     for broken in (easy[:2], [dict(easy[0], text="Bad <b>text</b>")] + easy[1:],
-                   [dict(easy[0], text="easy prompt 1!")] + easy[1:],
+                   [dict(easy[0], text="Name easy1!")] + easy[1:],
                    [dict(easy[0], answers=None)] + easy[1:],
                    [dict(easy[0], answers=easy[0]["answers"][:30])] + easy[1:]):
         try:
@@ -761,9 +791,9 @@ def selftest():
         raise AssertionError("validator accepted a broken sample")
 
     def incomplete_request(_, text):
-        if text.startswith("Write 3 easy "):
+        if text.startswith("Write 1 easy "):
             result = sample("easy", 1, 40)
-            result["prompts"][0]["text"] = "easy prompt %d" % incomplete_request.n
+            result["prompts"][0]["text"] = "Name easy%d" % incomplete_request.n
             incomplete_request.n += 1
             return json.dumps(result)
         if text.startswith("You are checking"):
