@@ -25,6 +25,7 @@ import email.utils
 import hashlib
 import json
 import os
+import random
 import pathlib
 import re
 import sys
@@ -39,7 +40,8 @@ API = "https://api.openai.com/v1"
 GEMINI_API = "https://generativelanguage.googleapis.com/v1beta"
 DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 DAYS_AHEAD = 2
-ATTEMPTS = 3
+ATTEMPTS = 4
+EXTRA_CANDIDATES = 2  # spare questions per request, so one repeat or thin category doesn't fail the slot
 THROTTLE_DELAYS = (5, 15, 30)
 MAX_RETRY_AFTER = 300
 MAX_GENERATION_TOKENS = 16000
@@ -69,6 +71,17 @@ DIFFICULTY_GUIDANCE = {
     "medium": "Use a narrower category that takes a moment to think about.",
     "hard": "Use a specialist category that still has many verifiable answers.",
 }
+SUBJECT_AREAS = (
+    "animals", "birds", "sea life", "insects", "plants and trees", "flowers",
+    "fruit", "vegetables", "baked goods", "drinks", "dishes from around the world",
+    "kitchen equipment", "household objects", "furniture", "tools", "clothing",
+    "footwear", "jewellery and accessories", "sports", "games and toys",
+    "musical instruments", "music and dance styles", "vehicles", "transport",
+    "buildings and structures", "places and landforms", "weather and sky",
+    "the human body", "jobs", "school and office supplies", "hobbies and crafts",
+    "materials", "science", "space", "geography", "history", "myths and legends",
+    "art", "fabrics", "colours and patterns", "holidays and celebrations",
+)
 # Whole-word spelling pairs added as aliases so either spelling is accepted.
 SPELLING_PAIRS = (
     ("defense", "defence"), ("color", "colour"), ("center", "centre"),
@@ -91,8 +104,10 @@ def grade_for_share(share):
             return grade
     return "stellar"
 
-INSTRUCTIONS = """Write {count} {difficulty} category question for the Stratos word game.
+INSTRUCTIONS = """Write {count} {difficulty} category questions for the Stratos word game.
 {guidance}
+Each question must be about a different subject. Take them from these areas:
+{areas}.
 
 Players see the question and type one answer, a word or short phrase. Phrase
 the question as "Name a ..." or "A type of ..." about a concrete category with
@@ -100,7 +115,7 @@ clear membership, such as animals, foods, objects, places or named things.
 Avoid abstract categories (properties, concepts, qualities, feelings), lists
 that depend on opinion, and categories whose answers are long descriptions.
 
-Give the question's ranked list of accepted answers in the same response:
+Give each question's ranked list of accepted answers in the same response:
 {minimum} to {maximum} distinct answers that clearly belong to the category.
 Choose a category with enough real answers to reach the minimum. Stop at the
 real answers instead of padding: no near duplicates, no plurals or synonyms
@@ -108,7 +123,8 @@ listed as separate answers, no items that only loosely fit. Spell every
 answer correctly. Include the obvious answers and at least ten genuinely
 uncommon but valid ones with estimated shares below 2 percent.
 
-Don't reuse or lightly reword any question in AVOID. Keep the question family
+Never reuse or lightly reword any question in AVOID, including ones that use
+a different noun for the same idea. Keep every question family
 friendly and avoid brands, living people, politics and religion. Limit the
 question text to 45 characters using only letters, digits, spaces,
 apostrophes, commas and hyphens.
@@ -311,10 +327,11 @@ def ask(model, text):
 
 
 def extract_json(text):
-    start, end = text.find("{"), text.rfind("}")
-    if start < 0 or end <= start:
+    start = text.find("{")
+    if start < 0:
         raise ValueError("no JSON object in the reply")
-    return json.loads(text[start:end + 1])
+    obj, _ = json.JSONDecoder().raw_decode(text[start:])
+    return obj
 
 
 def normalized(value):
@@ -464,29 +481,49 @@ def clean_answers(raw_answers, minimum, maximum, text):
     return answers
 
 
-def validate_batch(obj, difficulty, count, minimum, maximum, avoid):
-    """Return complete questions for one difficulty, or reject the batch."""
+def check_prompt(p, difficulty, minimum, maximum, seen_text):
+    """Return one cleaned question, or raise ValueError saying why it can't be used."""
+    if not isinstance(p, dict) or not isinstance(p.get("text"), str):
+        raise ValueError("missing question text")
+    text = " ".join(p["text"].split())
+    if text and text[0].islower():
+        text = text[0].upper() + text[1:]
+    if len(text) > 45 or not PROMPT_OK.fullmatch(text):
+        raise ValueError("bad prompt text: %r" % text)
+    title = normalized(text)
+    if not title or title in seen_text:
+        raise ValueError("duplicate or recent prompt: %r" % text)
+    answers = clean_answers(p.get("answers"), minimum, maximum, text)
+    return {"text": text, "difficulty": difficulty, "answers": answers}
+
+
+def validate_batch(obj, difficulty, count, minimum, maximum, avoid, rejected=None):
+    """Return the first `count` usable questions from the reply.
+
+    The model is asked for spare candidates, so a repeated question or a thin
+    category is skipped instead of failing the slot. Texts of rejected
+    candidates are appended to `rejected` so the next attempt can avoid them.
+    """
     prompts = obj.get("prompts") if isinstance(obj, dict) else None
-    if isinstance(prompts, list) and len(prompts) > count:
-        prompts = prompts[:count]
-    if not isinstance(prompts, list) or len(prompts) != count:
-        raise ValueError("expected exactly %d %s questions" % (count, difficulty))
-    cleaned = []
+    if not isinstance(prompts, list) or not prompts:
+        raise ValueError("expected a list of %s questions" % difficulty)
+    cleaned, errors = [], []
     seen_text = {normalized(text) for text in avoid}
     for p in prompts:
-        if not isinstance(p, dict) or not isinstance(p.get("text"), str):
-            raise ValueError("missing question text")
-        text = " ".join(p["text"].split())
-        if text and text[0].islower():
-            text = text[0].upper() + text[1:]
-        if len(text) > 45 or not PROMPT_OK.fullmatch(text):
-            raise ValueError("bad prompt text: %r" % text)
-        title = normalized(text)
-        if not title or title in seen_text:
-            raise ValueError("duplicate or recent prompt: %r" % text)
-        seen_text.add(title)
-        answers = clean_answers(p.get("answers"), minimum, maximum, text)
-        cleaned.append({"text": text, "difficulty": difficulty, "answers": answers})
+        if len(cleaned) == count:
+            break
+        try:
+            question = check_prompt(p, difficulty, minimum, maximum, seen_text)
+        except ValueError as err:
+            errors.append(str(err))
+            if rejected is not None and isinstance(p, dict) and isinstance(p.get("text"), str):
+                rejected.append(" ".join(p["text"].split()))
+            continue
+        seen_text.add(normalized(question["text"]))
+        cleaned.append(question)
+    if len(cleaned) < count:
+        detail = "; ".join(errors[:3]) or "too few questions"
+        raise ValueError("only %d of %d %s questions usable: %s" % (len(cleaned), count, difficulty, detail))
     return cleaned
 
 
@@ -556,28 +593,33 @@ def generate(date, model, request_answers=ask, batch_limit=1, review=True, allow
     batches = ((difficulty, min(batch_limit, count - start), minimum, maximum)
                for difficulty, count, minimum, maximum in BATCHES
                for start in range(0, count, batch_limit))
-    for difficulty, count, minimum, maximum in batches:
-        request = INSTRUCTIONS.format(
-            count=count, difficulty=difficulty, minimum=minimum, maximum=maximum,
-            guidance=DIFFICULTY_GUIDANCE[difficulty],
-        )
-        if count > 1:
-            request = request.replace("category question", "category questions", 1)
-        avoid_list = "\n".join("- " + text for text in avoid) or "- (none yet)"
-        request += "\nDate: " + date + "\nAVOID:\n" + avoid_list
+    for slot, (difficulty, count, minimum, maximum) in enumerate(batches):
         feedback = ""
         batch = None
+        rejected = []
         for attempt in range(1, ATTEMPTS + 1):
+            # A different spread of subject areas on every attempt stops the model
+            # making the same pick (and the same repeat) each time.
+            rng = random.Random("%s/%d/%d" % (date, slot, attempt))
+            request = INSTRUCTIONS.format(
+                count=count + EXTRA_CANDIDATES, difficulty=difficulty, minimum=minimum,
+                maximum=maximum, guidance=DIFFICULTY_GUIDANCE[difficulty],
+                areas=", ".join(rng.sample(SUBJECT_AREAS, count + EXTRA_CANDIDATES + 1)),
+            )
+            blocked = avoid + [t for t in rejected if t not in avoid]
+            request += "\nDate: " + date + "\nAVOID:\n" + ("\n".join("- " + t for t in blocked) or "- (none yet)")
             try:
                 batch = validate_batch(extract_json(request_answers(model, request + feedback)),
-                                       difficulty, count, minimum, maximum, avoid)
+                                       difficulty, count, minimum, maximum, avoid, rejected)
             except (ValueError, KeyError, IndexError, TypeError, OSError) as err:
                 print("  %s attempt %d rejected: %s" % (difficulty, attempt, err))
                 if isinstance(err, OSError) and not isinstance(err, urllib.error.HTTPError):
                     break  # quota or connection failure: more attempts will not help
                 feedback = "\nCorrect this validation error in the new response: " + str(err)
                 if "usable answers" in str(err) or "under 2 percent" in str(err):
-                    feedback += "\nChoose a different category with a wider set of valid answers."
+                    feedback += "\nChoose broader categories with more valid answers."
+                if "duplicate or recent" in str(err):
+                    feedback += "\nEvery question must be new: check each one against AVOID."
             else:
                 break
         if batch is None:
@@ -629,7 +671,7 @@ def selftest():
             draft["answers"][0]["names"].append("defense line")
             return json.dumps(draft)
         for difficulty, count, minimum, _ in BATCHES:
-            if not text.startswith("Write 1 %s " % difficulty):
+            if not text.startswith("Write 3 %s " % difficulty):
                 continue
             calls.append(difficulty)
             if difficulty != "easy":
@@ -666,6 +708,30 @@ def selftest():
     wheel = next(a for a in cleaned if a["names"][0] == "colour wheel")
     assert wheel["names"] == ["colour wheel", "color wheel"], wheel
 
+    # This morning's failures: a repeated question and a thin category among the
+    # candidates are skipped when another candidate is usable.
+    good = sample("easy", 1, 40)["prompts"][0]
+    reply = {"prompts": [dict(good, text="Name a type of hat"),
+                         dict(good, text="Name a type of glove", answers=good["answers"][:20]),
+                         dict(good, text="Name a kitchen utensil")]}
+    seen = []
+    picked = validate_batch(reply, "easy", 1, 40, 80, ["Name a type of hat"], seen)
+    assert [q["text"] for q in picked] == ["Name a kitchen utensil"], picked
+    assert seen == ["Name a type of hat", "Name a type of glove"], seen
+    # Text after the JSON object no longer loses the reply.
+    assert extract_json('noise {"prompts": []} {"extra": 1}') == {"prompts": []}
+    # Each attempt names a different spread of subject areas.
+    def asked(_, text):
+        asked.texts.append(text)
+        return "{}"
+    asked.texts = []
+    try:
+        generate("2026-01-01", "fixture", request_answers=asked, allow_fallback=False)
+    except ValueError:
+        pass
+    areas = [t.split("Take them from these areas:\n", 1)[1].split(".\n", 1)[0] for t in asked.texts]
+    assert len(areas) == ATTEMPTS and len(set(areas)) == ATTEMPTS, areas
+
     # A proofread list a little under the minimum replaces the draft; a gutted one does not.
     assert [review_floor(m) for _, _, m, _ in BATCHES] == [24, 21, 15]
     draft = {"text": "Fixture", "difficulty": "easy", "answers": clean_answers(
@@ -695,7 +761,7 @@ def selftest():
         raise AssertionError("validator accepted a broken sample")
 
     def incomplete_request(_, text):
-        if text.startswith("Write 1 easy "):
+        if text.startswith("Write 3 easy "):
             result = sample("easy", 1, 40)
             result["prompts"][0]["text"] = "easy prompt %d" % incomplete_request.n
             incomplete_request.n += 1
