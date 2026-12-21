@@ -29,6 +29,7 @@ import random
 import pathlib
 import re
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -48,6 +49,7 @@ MAX_GENERATION_TOKENS = 16000
 TRANSIENT_STATUS = {500, 502, 503, 504}
 STELLAR_MINIMUM = 8
 REVIEW_MINIMUM = 15  # never publish a proofread list shorter than this
+REPEAT_WINDOW_DAYS = 31  # no question, or one very like it, within this many days
 QUOTA_CODES = {
     "api_key_spend_limit_exceeded",
     "credit_balance_exhausted",
@@ -69,7 +71,9 @@ BATCHES = (
 DIFFICULTY_GUIDANCE = {
     "easy": "Use a broad everyday category most people can answer several ways.",
     "medium": "Use a narrower category that takes a moment to think about.",
-    "hard": "Use a specialist category that still has many verifiable answers.",
+    "hard": ("Use a category that takes real knowledge to answer well, the kind a keen "
+             "quiz player knows (for example a Shakespeare play, a classical composer, a "
+             "breed of cattle), not technical or academic jargon."),
 }
 SUBJECT_AREAS = (
     "animals", "birds", "sea life", "insects", "plants and trees", "flowers",
@@ -109,11 +113,22 @@ INSTRUCTIONS = """Write {count} {difficulty} category question(s) for the Strato
 Take the subject from one of these areas, a different area for each question:
 {areas}.
 
-Players see the question and type one answer, a word or short phrase. Phrase
-the question as "Name a ..." or "A type of ..." about a concrete category with
-clear membership, such as animals, foods, objects, places or named things.
-Avoid abstract categories (properties, concepts, qualities, feelings), lists
-that depend on opinion, and categories whose answers are long descriptions.
+Players see the question and type one answer, a word or short phrase.
+Write every question as plain, natural English starting "Name a" or "Name an"
+followed by a singular noun, the way a quiz host would say it out loud
+("Name a breakfast food", "Name an Olympic sport"), or "Name something ..."
+when that reads better ("Name something in a first aid kit"). It must be a concrete
+category with obvious membership, such as animals, foods, objects, places or
+named things, where any adult instantly knows what counts as an answer.
+
+Do not write:
+- technical, academic or textbook categories (properties, genera, components,
+  bones of a specific skeleton, classification terms)
+- a sub-type of something that is already a type ("a type of orchid flower",
+  "a type of silk fabric"); ask about the wider category instead
+- clumsy grammar ("Name a kitchen equipment", "Name a necklace type")
+- abstract categories (concepts, qualities, feelings), lists that depend on
+  opinion, and categories whose answers are long descriptions
 
 Give each question's ranked list of accepted answers in the same response:
 {minimum} to {maximum} distinct answers that clearly belong to the category.
@@ -124,7 +139,10 @@ answer correctly. Include the obvious answers and at least ten genuinely
 uncommon but valid ones with estimated shares below 2 percent.
 
 Never reuse or lightly reword any question in AVOID, including ones that use
-a different noun for the same idea. Keep every question family
+a different noun or adjective for the same idea ("mythical creature" and
+"legendary creature" are the same question), and never ask a narrower or
+wider version of one ("wild animal" and "type of wild animal", "fruit" and
+"tropical fruit"). Keep every question family
 friendly and avoid brands, living people, politics and religion. Limit the
 question text to 45 characters using only letters, digits, spaces,
 apostrophes, commas and hyphens.
@@ -145,10 +163,18 @@ Return compact JSON only in this shape:
 {{"prompts":[{{"text":"...","answers":[{{"names":["..."],"share":12.5}}]}}]}}
 """
 
-REVIEW_INSTRUCTIONS = """You are checking the accepted answers for a Stratos word game question.
+REVIEW_INSTRUCTIONS = """You are checking a question and its accepted answers for the Stratos word game.
 Question: {text}
 
-Below is the draft answer list as JSON. Return a corrected list:
+First judge the question. Set "sensible" to false if any of these is true:
+- it is not natural English a quiz host would say out loud
+- an ordinary adult would not instantly know what counts as an answer
+- it is a technical, academic or textbook category, or a sub-type of a
+  type ("a type of orchid flower")
+- most of the answers would only be known to specialists
+Give a short "reason" either way.
+
+Then, below is the draft answer list as JSON. Return a corrected list:
 - Remove answers that do not clearly belong to the category, that are
   misspelled duplicates of another answer, or that are vague or invented.
 - Correct any misspelled answer instead of removing it when it is valid.
@@ -162,7 +188,7 @@ Below is the draft answer list as JSON. Return a corrected list:
 
 Use lower case letters, digits, spaces, hyphens and apostrophes, up to 28
 characters per name. Return compact JSON only in this shape:
-{{"answers":[{{"names":["..."],"share":12.5}}]}}
+{{"sensible":true,"reason":"...","answers":[{{"names":["..."],"share":12.5}}]}}
 
 Draft:
 {draft}
@@ -483,31 +509,102 @@ def clean_answers(raw_answers, minimum, maximum, text):
 
 GENERIC_WORDS = {"name", "a", "an", "the", "type", "types", "kind", "sort", "of", "some",
                  "that", "you", "can", "in", "on", "for", "and", "or", "with", "to", "common",
-                 "famous", "popular", "thing", "things", "something", "piece", "item"}
+                 "famous", "popular", "thing", "things", "something", "piece", "item",
+                 "variety", "style", "well", "known", "named", "different", "everyday", "way",
+                 "used", "use", "people", "usually", "often", "found"}
+# Words that ask the same question, folded together before comparing.
+SAME_MEANING = {
+    "mythical": "myth", "mythological": "myth", "legendary": "myth", "fabled": "myth",
+    "mythic": "myth", "myth": "myth", "folklore": "myth",
+    "creature": "creature", "beast": "creature", "monster": "creature",
+    "bug": "insect", "colour": "color", "flavour": "flavor", "jewellery": "jewelry",
+    "footwear": "shoe", "dish": "food", "meal": "food", "cuisine": "food",
+    "film": "movie", "cloth": "fabric", "textile": "fabric",
+}
+# Words that make a question technical rather than a category people talk about.
+JARGON_WORDS = {"property", "properties", "genus", "genera", "equipment", "concept", "concepts",
+                "terminology", "quality", "qualities", "phenomenon", "phenomena", "principle",
+                "classification", "taxonomy", "subspecies"}
 
 
 def key_words(text):
-    """Content words of a question, singular, for spotting near repeats in one edition."""
+    """Content words of a question, singular and with synonyms folded, for spotting repeats."""
     words = set()
     for word in normalized(text).split():
         if word in GENERIC_WORDS:
             continue
-        words.add(word[:-1] if len(word) > 3 and word.endswith("s") else word)
+        if len(word) > 4 and word.endswith("ies"):
+            word = word[:-3] + "y"
+        elif len(word) > 4 and word.endswith(("ches", "shes", "xes", "sses")):
+            word = word[:-2]
+        elif len(word) > 3 and word.endswith("s") and not word.endswith("ss"):
+            word = word[:-1]
+        words.add(SAME_MEANING.get(word, word))
     return words
 
 
-def check_prompt(p, difficulty, minimum, maximum, seen_text, same_day=()):
-    """Return one cleaned question, or raise ValueError saying why it can't be used."""
+def too_similar(text, other):
+    """True when two questions ask the same thing: at least half of their key words
+    (after folding synonyms) are shared, so "fruit" and "tropical fruit" or
+    "mythical creature" and "legendary creature" match, while "bird of prey"
+    and "garden bird" don't."""
+    if normalized(text) == normalized(other):
+        return True
+    a, b = key_words(text), key_words(other)
+    if not a or not b:
+        return False
+    return len(a & b) * 2 >= len(a | b)
+
+
+def tidy_question(text):
+    """Put a question into the "Name a/an ..." form with the right article."""
+    text = " ".join(text.split()).rstrip("?.! ")
+    lowered = text.lower()
+    for prefix in ("a type of ", "a kind of ", "type of ", "kind of "):
+        if lowered.startswith(prefix):
+            text = "Name a type of " + text[len(prefix):]
+            break
+    else:
+        for prefix in ("a ", "an ", "something "):
+            if lowered.startswith(prefix):
+                text = "Name " + text[0].lower() + text[1:]
+                break
+    words = text.split()
+    if len(words) >= 3 and words[0].lower() == "name" and words[1].lower() in ("a", "an"):
+        following = words[2].lower()
+        vowel = following[0] in "aeiou" and not following.startswith(("eu", "uni", "use", "usu", "one", "ewe"))
+        words[1] = words[1].lower()
+        if not following.startswith("h"):
+            words[1] = "an" if vowel else "a"
+        words[0] = "Name"
+        text = " ".join(words)
+    return text
+
+
+def check_prompt(p, difficulty, minimum, maximum, recent, same_day=()):
+    """Return one cleaned question, or raise ValueError saying why it can't be used.
+
+    `recent` holds the questions published within REPEAT_WINDOW_DAYS; anything
+    too similar to one of them is rejected. Questions in the same edition must
+    not share any key word.
+    """
     if not isinstance(p, dict) or not isinstance(p.get("text"), str):
         raise ValueError("missing question text")
-    text = " ".join(p["text"].split())
+    text = tidy_question(p["text"])
     if text and text[0].islower():
         text = text[0].upper() + text[1:]
     if len(text) > 45 or not PROMPT_OK.fullmatch(text):
         raise ValueError("bad prompt text: %r" % text)
+    if not re.match(r"Name (an?|something) \S", text):
+        raise ValueError("question must start with 'Name a', 'Name an' or 'Name something': %r" % text)
+    if set(normalized(text).split()) & JARGON_WORDS:
+        raise ValueError("unclear question: %r is technical jargon, not an everyday category" % text)
     title = normalized(text)
-    if not title or title in seen_text:
-        raise ValueError("duplicate or recent prompt: %r" % text)
+    if not title:
+        raise ValueError("bad prompt text: %r" % text)
+    repeat = next((t for t in recent if too_similar(text, t)), None)
+    if repeat:
+        raise ValueError("duplicate or recent prompt: %r repeats %r from the last month" % (text, repeat))
     overlap = next((t for t in same_day if key_words(t) & key_words(text)), None)
     if overlap:
         raise ValueError("duplicate or recent prompt: %r is too close to %r" % (text, overlap))
@@ -526,19 +623,19 @@ def validate_batch(obj, difficulty, count, minimum, maximum, avoid, rejected=Non
     if not isinstance(prompts, list) or not prompts:
         raise ValueError("expected a list of %s questions" % difficulty)
     cleaned, errors = [], []
-    seen_text = {normalized(text) for text in avoid}
+    recent = list(avoid)
     today = list(same_day or [])
     for p in prompts:
         if len(cleaned) == count:
             break
         try:
-            question = check_prompt(p, difficulty, minimum, maximum, seen_text, today)
+            question = check_prompt(p, difficulty, minimum, maximum, recent, today)
         except ValueError as err:
             errors.append(str(err))
             if rejected is not None and isinstance(p, dict) and isinstance(p.get("text"), str):
                 rejected.append(" ".join(p["text"].split()))
             continue
-        seen_text.add(normalized(question["text"]))
+        recent.append(question["text"])
         today.append(question["text"])
         cleaned.append(question)
     if len(cleaned) < count:
@@ -561,6 +658,10 @@ class ThinReview(ValueError):
     """The proofreader left too few real answers: replace the question."""
 
 
+class UnclearQuestion(ThinReview):
+    """The proofreader judged the question itself confusing or too technical."""
+
+
 def review_answers(model, request_answers, prompt, minimum, maximum):
     """Ask the model to proofread one answer list.
 
@@ -572,6 +673,13 @@ def review_answers(model, request_answers, prompt, minimum, maximum):
                        separators=(",", ":"))
     try:
         reply = extract_json(request_answers(model, REVIEW_INSTRUCTIONS.format(text=prompt["text"], draft=draft)))
+    except (ValueError, KeyError, IndexError, TypeError, OSError) as err:
+        print("  review kept the draft for %r: %s" % (prompt["text"], err))
+        return prompt
+    if isinstance(reply, dict) and reply.get("sensible") is False:
+        reason = " ".join(str(reply.get("reason") or "no reason given").split())[:160]
+        raise UnclearQuestion("proofreader says %r doesn't make sense: %s" % (prompt["text"], reason))
+    try:
         answers = clean_answers(reply.get("answers") if isinstance(reply, dict) else None,
                                 review_floor(minimum), maximum, prompt["text"])
     except ValueError as err:
@@ -588,10 +696,15 @@ def review_answers(model, request_answers, prompt, minimum, maximum):
     return {**prompt, "answers": answers}
 
 
-def recent_prompts(limit=40):
+def recent_prompts(date, days=REPEAT_WINDOW_DAYS):
+    """Questions from every other edition within `days` either side of `date`."""
+    day = datetime.date.fromisoformat(date)
     texts = []
-    for path in sorted(OUT.glob("20??-??-??.json"))[-limit:]:
+    for path in sorted(OUT.glob("20??-??-??.json")):
         try:
+            other = datetime.date.fromisoformat(path.stem)
+            if other == day or abs((other - day).days) > days:
+                continue
             texts += [p["text"] for p in json.loads(path.read_text())["prompts"]]
         except (ValueError, KeyError, OSError):
             continue
@@ -604,14 +717,13 @@ def fallback_prompts(exclude):
         queue = json.loads((ROOT / "editorial-fallback.json").read_text())
     except (OSError, ValueError):
         return []
-    blocked = {normalized(t) for t in exclude}
+    blocked = list(exclude)
     out = []
     for flight in queue:
         for prompt in flight:
-            key = normalized(prompt["text"])
-            if key in blocked:
+            if any(too_similar(prompt["text"], t) for t in blocked):
                 continue
-            blocked.add(key)
+            blocked.append(prompt["text"])
             answers = [{**a, "grade": grade_for_share(a["share"])} for a in prompt["answers"]]
             out.append({**prompt, "answers": answers})
     return out
@@ -620,7 +732,7 @@ def fallback_prompts(exclude):
 def generate(date, model, request_answers=ask, batch_limit=1, review=True, allow_fallback=True):
     """Build one edition. Questions that cannot be generated are filled from the
     editorial fallback when allowed; the edition fails only if a slot stays empty."""
-    avoid = recent_prompts()
+    avoid = recent_prompts(date)
     prompts = []
     filled = 0
     spare = None
@@ -658,20 +770,28 @@ def generate(date, model, request_answers=ask, batch_limit=1, review=True, allow
             else:
                 if not review:
                     break
-                reviewed, thin = [], []
+                reviewed, thin, unclear = [], [], []
                 for question in batch:
                     try:
                         reviewed.append(review_answers(model, request_answers, question, minimum, maximum))
+                    except UnclearQuestion as err:
+                        print("  %s attempt %d: %s" % (difficulty, attempt, err))
+                        unclear.append(str(err))
+                        rejected.append(question["text"])
                     except ThinReview as err:
                         print("  %s attempt %d: %s" % (difficulty, attempt, err))
                         thin.append(question["text"])
                         reviewed.append(question)
-                if not thin or attempt == ATTEMPTS:
+                if not unclear and (not thin or attempt == ATTEMPTS):
                     batch = reviewed  # on the last attempt a thin draft beats an empty slot
                     break
                 rejected.extend(t for t in thin if t not in rejected)
-                feedback = ("\nThe proofreader found too few real answers for: " + "; ".join(thin)
-                            + ". Choose a broader category with many more valid answers.")
+                feedback = ""
+                if thin:
+                    feedback += ("\nThe proofreader found too few real answers for: " + "; ".join(thin)
+                                 + ". Choose a broader category with many more valid answers.")
+                if unclear:
+                    feedback += ("\n" + " ".join(unclear) + ". Ask a plain everyday category instead.")
                 batch = None
         if batch is None:
             if not allow_fallback:
@@ -703,7 +823,7 @@ def generate(date, model, request_answers=ask, batch_limit=1, review=True, allow
 def selftest():
     def sample(difficulty, count, minimum):
         return {"prompts": [
-            {"text": "Name %s%d" % (difficulty, i),
+            {"text": "Name a q%s%d" % (difficulty, i),
              "answers": [{"names": ["answer %d" % k, "alt %d" % k],
                           "share": 30 if k == 0 else 1}
                          for k in range(minimum)]}
@@ -724,16 +844,16 @@ def selftest():
                 continue
             calls.append(difficulty)
             if difficulty != "easy":
-                assert "- Name easy0" in text
+                assert "- Name a qeasy0" in text
             index = calls.count(difficulty) - 1
             result = sample(difficulty, 1, minimum)
-            result["prompts"][0]["text"] = "Name %s%d" % (difficulty, index)
+            result["prompts"][0]["text"] = "Name a q%s%d" % (difficulty, index)
             if difficulty == "medium" and index == 0:
                 result["prompts"][0]["answers"] = []
             elif difficulty == "medium":
                 if index == 1:
                     assert "Correct this validation error" in text
-                result["prompts"][0]["text"] = "Name %s%d" % (difficulty, index - 1)
+                result["prompts"][0]["text"] = "Name a q%s%d" % (difficulty, index - 1)
             return "noise " + json.dumps(result) + " noise"
         raise AssertionError("unexpected generation request")
 
@@ -814,7 +934,7 @@ def selftest():
 
     easy = sample("easy", 3, 40)["prompts"]
     for broken in (easy[:2], [dict(easy[0], text="Bad <b>text</b>")] + easy[1:],
-                   [dict(easy[0], text="Name easy1!")] + easy[1:],
+                   [dict(easy[0], text="Name a qeasy1!")] + easy[1:],
                    [dict(easy[0], answers=None)] + easy[1:],
                    [dict(easy[0], answers=easy[0]["answers"][:30])] + easy[1:]):
         try:
@@ -826,7 +946,7 @@ def selftest():
     def incomplete_request(_, text):
         if text.startswith("Write 1 easy "):
             result = sample("easy", 1, 40)
-            result["prompts"][0]["text"] = "Name easy%d" % incomplete_request.n
+            result["prompts"][0]["text"] = "Name a qeasy%d" % incomplete_request.n
             incomplete_request.n += 1
             return json.dumps(result)
         if text.startswith("You are checking"):
@@ -844,7 +964,7 @@ def selftest():
     # With the fallback allowed, failed slots are filled from the editorial queue.
     incomplete_request.n = 0
     original = recent_prompts
-    globals()["recent_prompts"] = lambda limit=40: []
+    globals()["recent_prompts"] = lambda *_, **__: []
     try:
         mixed = generate("2026-01-01", "fixture", request_answers=incomplete_request)
     finally:
@@ -856,22 +976,90 @@ def selftest():
     def thin_request(_, text):
         if text.startswith("You are checking"):
             answers = json.loads(text.split("Draft:\n", 1)[1])["answers"]
-            return json.dumps({"answers": answers[:5] if "Name thin" in text else answers})
+            return json.dumps({"answers": answers[:5] if "Name a thin" in text else answers})
         for difficulty, _, minimum, _ in BATCHES:
             if text.startswith("Write 1 %s " % difficulty):
                 thin_request.asked.append(text)
                 result = sample(difficulty, 1, minimum)
                 n = len(thin_request.asked)
-                result["prompts"][0]["text"] = "Name thin" if n == 1 else "Name broad%d" % n
+                result["prompts"][0]["text"] = "Name a thin" if n == 1 else "Name a broad%d" % n
                 return json.dumps(result)
         raise AssertionError("unexpected generation request")
 
     thin_request.asked = []
     thick = generate("2026-01-01", "fixture", request_answers=thin_request, allow_fallback=False)
-    assert thick["prompts"][0]["text"] == "Name broad2", thick["prompts"][0]["text"]
+    assert thick["prompts"][0]["text"] == "Name a broad2", thick["prompts"][0]["text"]
     assert len(thin_request.asked) == 8
-    assert "too few real answers for: Name thin" in thin_request.asked[1]
-    assert "- Name thin" in thin_request.asked[1]
+    assert "too few real answers for: Name a thin" in thin_request.asked[1]
+    assert "- Name a thin" in thin_request.asked[1]
+
+    # Wording is tidied into "Name a/an ...".
+    assert tidy_question("A type of origami fold") == "Name a type of origami fold"
+    assert tidy_question("A board game") == "Name a board game"
+    assert tidy_question("Name a insect?") == "Name an insect"
+    assert tidy_question("Name an European capital") == "Name a European capital"
+    assert tidy_question("Name A household pet") == "Name a household pet"
+    assert tidy_question("Something in a bathroom") == "Name something in a bathroom"
+    for bad in ("A type of chemical element property", "Name a kitchen equipment", "Name a cloud genus"):
+        try:
+            check_prompt(dict(good, text=bad), "hard", 25, 60, [])
+        except ValueError as err:
+            assert "jargon" in str(err), err
+        else:
+            raise AssertionError("jargon question accepted: " + bad)
+
+    # Repeats within the month: the same idea in other words, or a narrower version.
+    for a, b in (("Name a wild animal", "Name a type of wild animal"),
+                 ("Name a mythical creature", "Name a legendary creature"),
+                 ("Name a fruit", "Name a tropical fruit"),
+                 ("Name a board game piece", "A board game token"),
+                 ("Name a bug", "Name an insect"),
+                 ("Name a pet", "Name a household pet")):
+        assert too_similar(a, b) and too_similar(b, a), (a, b)
+    for a, b in (("Name a bird of prey", "Name a garden bird"),
+                 ("Name a breed of horse", "Name a breed of cat"),
+                 ("Name a fruit", "Name a team sport")):
+        assert not too_similar(a, b), (a, b)
+    try:
+        check_prompt(dict(good, text="Name a legendary creature"), "medium", 25, 60, ["Name a mythical creature"])
+    except ValueError as err:
+        assert "last month" in str(err), err
+    else:
+        raise AssertionError("month repeat accepted")
+
+    # The window covers 31 days either side of the edition date, and nothing older.
+    with tempfile.TemporaryDirectory() as folder:
+        original_out = OUT
+        globals()["OUT"] = pathlib.Path(folder)
+        try:
+            for day, text in (("2026-11-19", "Name a too old"), ("2026-11-20", "Name a month ago"),
+                              ("2026-12-21", "Name a today"), ("2026-12-23", "Name a soon")):
+                (OUT / (day + ".json")).write_text(json.dumps({"prompts": [{"text": text}]}))
+            assert recent_prompts("2026-12-21") == ["Name a month ago", "Name a soon"]
+        finally:
+            globals()["OUT"] = original_out
+
+    # A proofreader verdict that the question makes no sense replaces it.
+    def judged(_, text):
+        if text.startswith("You are checking"):
+            answers = json.loads(text.split("Draft:\n", 1)[1])["answers"]
+            if "Name a muddle" in text:
+                return json.dumps({"sensible": False, "reason": "not a real category", "answers": answers})
+            return json.dumps({"sensible": True, "reason": "clear", "answers": answers})
+        for difficulty, _, minimum, _ in BATCHES:
+            if text.startswith("Write 1 %s " % difficulty):
+                judged.asked.append(text)
+                result = sample(difficulty, 1, minimum)
+                n = len(judged.asked)
+                result["prompts"][0]["text"] = "Name a muddle" if n == 1 else "Name a clear%d" % n
+                return json.dumps(result)
+        raise AssertionError("unexpected generation request")
+
+    judged.asked = []
+    clear = generate("2026-01-01", "fixture", request_answers=judged, allow_fallback=False)
+    assert clear["prompts"][0]["text"] == "Name a clear2", clear["prompts"][0]["text"]
+    assert "doesn't make sense: not a real category" in judged.asked[1]
+    assert "- Name a muddle" in judged.asked[1]
     print("selftest passed")
 
 
@@ -923,7 +1111,7 @@ def main():
             edition = generate(date, model, request_answers=request_answers)
         except (ValueError, OSError, SystemExit) as failure:
             print(f"  {date}: generation failed ({type(failure).__name__}: {failure})", file=sys.stderr)
-            spare = fallback_prompts(recent_prompts())
+            spare = fallback_prompts(recent_prompts(date))
             if len(spare) < 7:
                 missing.append(date)
                 continue
