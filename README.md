@@ -9,18 +9,29 @@ estimated popularity share and a rarity grade calculated from that share.
 
 How a question is built:
 
-1. **Generate.** The model writes a concrete "Name a ..." category and its
-   answers, with the spellings, abbreviations and short forms players are
-   likely to type listed as aliases.
+1. **Generate.** The model writes a concrete, everyday category in plain
+   quiz-host English ("Name a breakfast food", "Name something in a first
+   aid kit") and its answers, with the spellings, abbreviations and short
+   forms players are likely to type listed as aliases. The wording is tidied
+   into "Name a/an/something ..." with the right article, and questions with
+   technical words (property, genus, equipment, concept, ...) are rejected.
 2. **Clean.** The script drops unusable lines (bad names, duplicates,
    impossible shares) instead of rejecting the whole question. It keeps the
    highest-ranked answers, scales shares to total 100 percent or less, and adds
    British/American spelling variants (defense/defence, color/colour, ...).
    A question needs 35–80 answers (easy), 30–70 (medium) or 25–60 (hard),
-   with at least eight rare answers under 2 percent. Two questions in one
-   day can't share a key word (no "garden bird" next to "bird of prey").
-3. **Review.** A second request proofreads the list: it removes answers that
-   don't fit, corrects misspellings and adds missing aliases. If the review
+   with at least eight rare answers under 2 percent.
+   **No repeats for a month:** a question is rejected if it matches, or
+   mostly shares its key words with, any question published within 31 days
+   either side of its date. Synonyms count as the same word, so "mythical
+   creature" repeats "legendary creature", "bug" repeats "insect" and
+   "tropical fruit" repeats "fruit". Two questions in one day can't share
+   any key word (no "garden bird" next to "bird of prey").
+3. **Review.** A second request first judges whether the question makes
+   sense (natural English, obvious membership, not specialist jargon); if
+   not, the question is rejected and the slot retried with the reason. It
+   then proofreads the list: it removes answers that don't fit, corrects
+   misspellings and adds missing aliases. If the review
    reply is unusable, the cleaned draft is kept. If the review leaves fewer
    than 80 percent of the minimum (28 easy, 24 medium, 20 hard), the category
    is too thin: the question is rejected and the slot retried. On the last
@@ -59,8 +70,8 @@ To fill one missing past or future date, enter it in the `edition_date` box.
   checks without an API key.
 - `.github/workflows/daily.yml`: the schedule (00:05 UTC every day).
 - `editorial-fallback.json`: hand-reviewed sets of seven questions used when
-  generation fails. Questions used in the last 40 editions are skipped, so
-  each set is used once; add new sets when the queue runs low.
+  generation fails. A spare question too like one from the last 31 days is
+  skipped; add new sets when the queue runs low.
 - `daily/`: one JSON file per date, plus `index.json`.
 
 The answer percentages are the model's estimates, not real player data.
