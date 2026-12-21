@@ -1,0 +1,1770 @@
+{
+ "date": "2026-12-23",
+ "model": "gemini-3.5-flash-lite",
+ "schemaVersion": 1,
+ "scoreVersion": 1,
+ "aliasVersion": 1,
+ "prompts": [
+  {
+   "text": "Name a type of public transport",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "bus"
+     ],
+     "share": 35.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "train"
+     ],
+     "share": 25.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "subway",
+      "underground",
+      "metro"
+     ],
+     "share": 15.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "tram",
+      "streetcar"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "ferry"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "taxi",
+      "cab"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "airplane",
+      "plane"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "light rail"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "helicopter"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "trolleybus",
+      "trolley"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cable car"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "commuter rail"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "monorail"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "funicular"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "minibus"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shuttle bus",
+      "shuttle"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "intercity bus",
+      "coach"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "water taxi"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "water bus"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "passenger ship"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cog railway",
+      "rack railway"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pedicab"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rickshaw"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "auto rickshaw",
+      "tuk tuk"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jeepney"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "songthaew"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "carshare",
+      "rideshare"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bullet train",
+      "shinkansen"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "high speed rail"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "regional train"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "intercity train"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "night train",
+      "sleeper train"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "steam train"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "people mover"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gondola lift",
+      "gondola"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "aerial tramway"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chairlift",
+      "ski lift"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003560
+  },
+  {
+   "text": "Name something in a garage",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "car",
+      "automobile"
+     ],
+     "share": 32.1,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "bicycle",
+      "bike"
+     ],
+     "share": 15.4,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "lawnmower",
+      "mower"
+     ],
+     "share": 12.8,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "ladder"
+     ],
+     "share": 7.2,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "toolbox",
+      "tool box"
+     ],
+     "share": 5.5,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "shovel"
+     ],
+     "share": 4.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "rake"
+     ],
+     "share": 3.2,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "workbench",
+      "work bench"
+     ],
+     "share": 2.6,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "tire",
+      "tyre",
+      "spare tire",
+      "spare tyre"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "broom"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hammer"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "screwdriver"
+     ],
+     "share": 1.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hose",
+      "garden hose"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "garbage can",
+      "trash can",
+      "bin"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pliers"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "drill",
+      "power drill"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "saw",
+      "handsaw"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wheelbarrow"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "golf clubs"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "snowblower"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gas can",
+      "fuel can"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "extension cord"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jack",
+      "car jack"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wrench"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pressure washer",
+      "power washer"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "leaf blower"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sawhorse"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tarp",
+      "tarps"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bolt cutter"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "car ramp"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "creeper"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "drain snake"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "funnel"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oil pan"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "stud finder"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "work light"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003561
+  },
+  {
+   "text": "Name a sea creature",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "shark"
+     ],
+     "share": 25.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "whale"
+     ],
+     "share": 18.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "dolphin"
+     ],
+     "share": 15.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "octopus"
+     ],
+     "share": 8.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "jellyfish"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "crab"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "starfish",
+      "sea star"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "turtle",
+      "sea turtle"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "stingray",
+      "ray"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "lobster"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "seahorse"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "squid"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "seal"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "walrus"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "otter",
+      "sea otter"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "clam"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "eel"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "orca",
+      "killer whale"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "manatee"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "urchin",
+      "sea urchin"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oyster"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "barnacle"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "coral"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "anemone",
+      "sea anemone"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sponge",
+      "sea sponge"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "narwhal"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "swordfish"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "flounder"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "manta ray"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sea slug"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sea snail"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hermit crab"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "conch"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "barracuda"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "moray eel"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "blue whale"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sperm whale"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003562
+  },
+  {
+   "text": "Name a herb used in cooking",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "basil"
+     ],
+     "share": 15.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "parsley"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "rosemary"
+     ],
+     "share": 11.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "thyme"
+     ],
+     "share": 10.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "mint"
+     ],
+     "share": 8.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "coriander",
+      "cilantro"
+     ],
+     "share": 7.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "oregano"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "sage"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "dill"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "chives"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "bay leaf",
+      "bay",
+      "bay leaves"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "tarragon"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "marjoram"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lemongrass",
+      "lemon grass"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fennel"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chervil"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "curry leaf",
+      "curry leaves"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lovage"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sorrel"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "savory",
+      "summer savory"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lemon balm"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kaffir lime leaf",
+      "makrut lime leaf",
+      "lime leaf"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "thai basil"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fenugreek",
+      "methi"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "borage"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shiso",
+      "perilla"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "garlic chives"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lemon verbena"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "angelica"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "epazote"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hyssop"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "culantro"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "vietnamese coriander",
+      "rau ram"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003563
+  },
+  {
+   "text": "Name a spice",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "pepper",
+      "black pepper"
+     ],
+     "share": 13.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "cinnamon"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "paprika"
+     ],
+     "share": 7.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "cumin"
+     ],
+     "share": 7.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "turmeric"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "ginger"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "nutmeg"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "chilli",
+      "chili",
+      "chilli powder",
+      "chili powder"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "cloves",
+      "clove"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "saffron"
+     ],
+     "share": 3.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "cardamom"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "coriander seed",
+      "coriander"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "star anise"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "allspice"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mustard seed",
+      "mustard"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cayenne",
+      "cayenne pepper"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fennel seed",
+      "fennel"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "garam masala"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "vanilla"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "caraway"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "curry powder",
+      "curry"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sumac"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fenugreek"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mace"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "juniper",
+      "juniper berries"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "anise",
+      "aniseed"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sichuan pepper",
+      "szechuan pepper"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "white pepper"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "five spice",
+      "chinese five spice"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nigella seed",
+      "nigella",
+      "kalonji"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "asafoetida",
+      "hing"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "poppy seed"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sesame seed",
+      "sesame"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "celery seed"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "annatto",
+      "achiote"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "galangal"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "za'atar",
+      "zaatar"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ras el hanout"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "long pepper"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "amchur",
+      "mango powder"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003564
+  },
+  {
+   "text": "Name a piece of cookware",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "frying pan",
+      "skillet"
+     ],
+     "share": 34.8,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "saucepan"
+     ],
+     "share": 24.8,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "stockpot",
+      "pot",
+      "soup pot"
+     ],
+     "share": 11.9,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "dutch oven"
+     ],
+     "share": 5.9,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "roasting pan",
+      "roaster"
+     ],
+     "share": 3.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "casserole dish",
+      "casserole"
+     ],
+     "share": 2.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "wok"
+     ],
+     "share": 2.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "saute pan"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "baking sheet",
+      "sheet pan"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "griddle"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "saucier"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "braiser"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "paella pan"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tagine"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "crepe pan"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "grill pan"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "double boiler"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pie dish",
+      "pie plate"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "loaf pan"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cake pan"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ramekin"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "muffin tin",
+      "cupcake tin"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "roaster oven"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fondue pot"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "butter warmer"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "poacher"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003565
+  },
+  {
+   "text": "Name a necklace style",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "choker",
+      "choker length"
+     ],
+     "share": 34.5,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "pendant"
+     ],
+     "share": 20.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "locket"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "chain"
+     ],
+     "share": 8.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "collar",
+      "dog collar"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "bib"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "opera",
+      "opera length"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "princess",
+      "princess length"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "matinee",
+      "matinee length"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rope",
+      "rope length"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "torc",
+      "torque"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lavalliere"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sautoir"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "riviere"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "negligee"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "collarine"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "festoon"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chatelaine"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "collier"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "station"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "y drop"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "slide"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lariat"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003566
+  }
+ ],
+ "fallbackPrompts": 2
+}
