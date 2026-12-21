@@ -548,24 +548,38 @@ def validate_batch(obj, difficulty, count, minimum, maximum, avoid, rejected=Non
 
 
 def review_floor(minimum):
-    """Smallest proofread list that still beats the unchecked draft.
+    """Smallest proofread list worth publishing.
 
     The reviewer removes answers that don't belong, so a reviewed list a little
-    under the generation minimum is still the better list to publish. Only a
-    review that guts the list (or breaks) falls back to the draft.
+    under the generation minimum is still the better list to publish. A review
+    that cuts the list below this floor shows the category itself is too thin.
     """
-    return max(REVIEW_MINIMUM, -(-minimum * 3 // 5))
+    return max(REVIEW_MINIMUM, -(-minimum * 4 // 5))
+
+
+class ThinReview(ValueError):
+    """The proofreader left too few real answers: replace the question."""
 
 
 def review_answers(model, request_answers, prompt, minimum, maximum):
-    """Ask the model to proofread one answer list. Keeps the draft if the review is unusable."""
+    """Ask the model to proofread one answer list.
+
+    Keeps the draft if the review is unusable (broken reply, failed request).
+    Raises ThinReview if the review is usable but leaves fewer answers than
+    review_floor(minimum).
+    """
     draft = json.dumps({"answers": [{"names": a["names"], "share": a["share"]} for a in prompt["answers"]]},
                        separators=(",", ":"))
     try:
         reply = extract_json(request_answers(model, REVIEW_INSTRUCTIONS.format(text=prompt["text"], draft=draft)))
         answers = clean_answers(reply.get("answers") if isinstance(reply, dict) else None,
                                 review_floor(minimum), maximum, prompt["text"])
-    except (ValueError, KeyError, IndexError, TypeError, OSError) as err:
+    except ValueError as err:
+        if "usable answers" in str(err):
+            raise ThinReview("proofreading left too few answers for %r: %s" % (prompt["text"], err))
+        print("  review kept the draft for %r: %s" % (prompt["text"], err))
+        return prompt
+    except (KeyError, IndexError, TypeError, OSError) as err:
         print("  review kept the draft for %r: %s" % (prompt["text"], err))
         return prompt
     removed = len(prompt["answers"]) - len(answers)
@@ -642,7 +656,23 @@ def generate(date, model, request_answers=ask, batch_limit=1, review=True, allow
                 if "duplicate or recent" in str(err):
                     feedback += "\nEvery question must be new: check each one against AVOID."
             else:
-                break
+                if not review:
+                    break
+                reviewed, thin = [], []
+                for question in batch:
+                    try:
+                        reviewed.append(review_answers(model, request_answers, question, minimum, maximum))
+                    except ThinReview as err:
+                        print("  %s attempt %d: %s" % (difficulty, attempt, err))
+                        thin.append(question["text"])
+                        reviewed.append(question)
+                if not thin or attempt == ATTEMPTS:
+                    batch = reviewed  # on the last attempt a thin draft beats an empty slot
+                    break
+                rejected.extend(t for t in thin if t not in rejected)
+                feedback = ("\nThe proofreader found too few real answers for: " + "; ".join(thin)
+                            + ". Choose a broader category with many more valid answers.")
+                batch = None
         if batch is None:
             if not allow_fallback:
                 raise ValueError("Could not generate a complete %s batch for %s" % (difficulty, date))
@@ -657,8 +687,6 @@ def generate(date, model, request_answers=ask, batch_limit=1, review=True, allow
             print("  %s: used %d editorial fallback question(s)" % (difficulty, len(pick)))
             batch = [{**p, "difficulty": difficulty} for p in pick]
             filled += len(pick)
-        elif review:
-            batch = [review_answers(model, request_answers, p, minimum, maximum) for p in batch]
         prompts.extend(batch)
         avoid.extend(prompt["text"] for prompt in batch)
     edition = {"date": date, "model": model, "schemaVersion": 1, "scoreVersion": 1,
@@ -762,8 +790,9 @@ def selftest():
     areas = [t.split("a different area for each question:\n", 1)[1].split(".\n", 1)[0] for t in asked.texts]
     assert len(areas) == ATTEMPTS and len(set(areas)) == ATTEMPTS, areas
 
-    # A proofread list a little under the minimum replaces the draft; a gutted one does not.
-    assert [review_floor(m) for _, _, m, _ in BATCHES] == [21, 18, 15]
+    # A proofread list a little under the minimum replaces the draft; a gutted
+    # one marks the category as too thin; a broken review keeps the draft.
+    assert [review_floor(m) for _, _, m, _ in BATCHES] == [28, 24, 20]
     draft = {"text": "Fixture", "difficulty": "easy", "answers": clean_answers(
         [{"names": ["item %d" % k], "share": 1} for k in range(40)], 40, 80, "Fixture")}
 
@@ -774,10 +803,14 @@ def selftest():
             return json.dumps({"answers": answers})
         return reviewer
 
-    short = review_answers("fixture", trimmed(30), draft, 40, 80)
-    assert len(short["answers"]) == 30 and "first item" in short["answers"][0]["names"]
-    gutted = review_answers("fixture", trimmed(10), draft, 40, 80)
-    assert gutted is draft
+    short = review_answers("fixture", trimmed(33), draft, 40, 80)
+    assert len(short["answers"]) == 33 and "first item" in short["answers"][0]["names"]
+    try:
+        review_answers("fixture", trimmed(20), draft, 40, 80)
+        raise AssertionError("a gutted review was accepted")
+    except ThinReview:
+        pass
+    assert review_answers("fixture", lambda *_: "not json", draft, 40, 80) is draft
 
     easy = sample("easy", 3, 40)["prompts"]
     for broken in (easy[:2], [dict(easy[0], text="Bad <b>text</b>")] + easy[1:],
@@ -818,6 +851,27 @@ def selftest():
         globals()["recent_prompts"] = original
     assert mixed["fallbackPrompts"] == 4 and len(mixed["prompts"]) == 7
     assert [p["difficulty"] for p in mixed["prompts"]] == ["easy"] * 3 + ["medium"] * 2 + ["hard"] * 2
+
+    # A proofreader that guts a list sends the slot back for a broader question.
+    def thin_request(_, text):
+        if text.startswith("You are checking"):
+            answers = json.loads(text.split("Draft:\n", 1)[1])["answers"]
+            return json.dumps({"answers": answers[:5] if "Name thin" in text else answers})
+        for difficulty, _, minimum, _ in BATCHES:
+            if text.startswith("Write 1 %s " % difficulty):
+                thin_request.asked.append(text)
+                result = sample(difficulty, 1, minimum)
+                n = len(thin_request.asked)
+                result["prompts"][0]["text"] = "Name thin" if n == 1 else "Name broad%d" % n
+                return json.dumps(result)
+        raise AssertionError("unexpected generation request")
+
+    thin_request.asked = []
+    thick = generate("2026-01-01", "fixture", request_answers=thin_request, allow_fallback=False)
+    assert thick["prompts"][0]["text"] == "Name broad2", thick["prompts"][0]["text"]
+    assert len(thin_request.asked) == 8
+    assert "too few real answers for: Name thin" in thin_request.asked[1]
+    assert "- Name thin" in thin_request.asked[1]
     print("selftest passed")
 
 
