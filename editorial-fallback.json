@@ -1,690 +1,6449 @@
 [
-  [
+ [
+  {
+   "text": "Name something used to measure time",
+   "difficulty": "easy",
+   "answers": [
     {
-      "text": "Name something used to measure time",
-      "difficulty": "easy",
-      "answers": [
-        {
-          "names": ["clock"],
-          "share": 28
-        },
-        {
-          "names": ["watch"],
-          "share": 22
-        },
-        {
-          "names": ["timer"],
-          "share": 16
-        },
-        {
-          "names": ["hourglass", "sand timer"],
-          "share": 9
-        },
-        {
-          "names": ["sundial"],
-          "share": 4
-        },
-        {
-          "names": ["metronome"],
-          "share": 2
-        },
-        {
-          "names": ["stopwatch"],
-          "share": 1.0
-        },
-        {
-          "names": ["chronometer"],
-          "share": 1.0
-        },
-        {
-          "names": ["alarm clock"],
-          "share": 1.0
-        },
-        {
-          "names": ["wall clock"],
-          "share": 1.0
-        },
-        {
-          "names": ["water clock", "clepsydra"],
-          "share": 1.0
-        },
-        {
-          "names": ["kitchen timer"],
-          "share": 0.5
-        },
-        {
-          "names": ["chess clock"],
-          "share": 0.5
-        },
-        {
-          "names": ["pocket watch"],
-          "share": 0.5
-        },
-        {
-          "names": ["pendulum clock"],
-          "share": 0.5
-        },
-        {
-          "names": ["grandfather clock"],
-          "share": 0.5
-        },
-        {
-          "names": ["digital clock"],
-          "share": 0.5
-        },
-        {
-          "names": ["atomic clock"],
-          "share": 0.5
-        },
-        {
-          "names": ["wristwatch"],
-          "share": 0.5
-        },
-        {
-          "names": ["candle clock"],
-          "share": 0.5
-        },
-        {
-          "names": ["incense clock"],
-          "share": 0.5
-        },
-        {
-          "names": ["chronograph"],
-          "share": 0.5
-        },
-        {
-          "names": ["egg timer"],
-          "share": 0.5
-        }
-      ]
+     "names": [
+      "clock"
+     ],
+     "share": 28
     },
     {
-      "text": "Name a bowed string instrument",
-      "difficulty": "medium",
-      "answers": [
-        {
-          "names": ["violin"],
-          "share": 32
-        },
-        {
-          "names": ["cello"],
-          "share": 24
-        },
-        {
-          "names": ["double bass"],
-          "share": 16
-        },
-        {
-          "names": ["viola"],
-          "share": 12
-        },
-        {
-          "names": ["rebab"],
-          "share": 3
-        },
-        {
-          "names": ["nyckelharpa"],
-          "share": 1
-        },
-        {
-          "names": ["erhu"],
-          "share": 0.5
-        },
-        {
-          "names": ["kamancheh"],
-          "share": 0.5
-        },
-        {
-          "names": ["sarangi"],
-          "share": 0.5
-        },
-        {
-          "names": ["morin khuur", "horsehead fiddle"],
-          "share": 0.5
-        },
-        {
-          "names": ["gadulka"],
-          "share": 0.5
-        },
-        {
-          "names": ["hardanger fiddle"],
-          "share": 0.5
-        },
-        {
-          "names": ["rebec"],
-          "share": 0.2
-        },
-        {
-          "names": ["viola da gamba", "viol"],
-          "share": 0.2
-        },
-        {
-          "names": ["kokyu"],
-          "share": 0.2
-        },
-        {
-          "names": ["jinghu"],
-          "share": 0.2
-        },
-        {
-          "names": ["zhonghu"],
-          "share": 0.2
-        },
-        {
-          "names": ["gaohu"],
-          "share": 0.2
-        },
-        {
-          "names": ["banhu"],
-          "share": 0.2
-        },
-        {
-          "names": ["sihu"],
-          "share": 0.2
-        },
-        {
-          "names": ["esraj"],
-          "share": 0.2
-        },
-        {
-          "names": ["dilruba"],
-          "share": 0.2
-        },
-        {
-          "names": ["masenqo"],
-          "share": 0.2
-        },
-        {
-          "names": ["endingidi"],
-          "share": 0.2
-        },
-        {
-          "names": ["crwth"],
-          "share": 0.2
-        },
-        {
-          "names": ["tagelharpa"],
-          "share": 0.2
-        },
-        {
-          "names": ["gudok"],
-          "share": 0.2
-        }
-      ]
+     "names": [
+      "watch"
+     ],
+     "share": 22
     },
     {
-      "text": "Name an item used in a hand sewing kit",
-      "difficulty": "easy",
-      "answers": [
-        {
-          "names": ["needle"],
-          "share": 29
-        },
-        {
-          "names": ["thread"],
-          "share": 25
-        },
-        {
-          "names": ["scissors"],
-          "share": 19
-        },
-        {
-          "names": ["thimble"],
-          "share": 9
-        },
-        {
-          "names": ["seam ripper"],
-          "share": 4
-        },
-        {
-          "names": ["needle threader"],
-          "share": 2
-        },
-        {
-          "names": ["sewing pins", "straight pins"],
-          "share": 0.6
-        },
-        {
-          "names": ["pincushion", "pin cushion"],
-          "share": 0.6
-        },
-        {
-          "names": ["measuring tape", "tape measure"],
-          "share": 0.6
-        },
-        {
-          "names": ["tailor's chalk", "tailors chalk"],
-          "share": 0.6
-        },
-        {
-          "names": ["fabric marker"],
-          "share": 0.6
-        },
-        {
-          "names": ["embroidery hoop"],
-          "share": 0.6
-        },
-        {
-          "names": ["safety pins"],
-          "share": 0.3
-        },
-        {
-          "names": ["tracing wheel"],
-          "share": 0.3
-        },
-        {
-          "names": ["darning needle"],
-          "share": 0.3
-        },
-        {
-          "names": ["darning egg"],
-          "share": 0.3
-        },
-        {
-          "names": ["embroidery floss"],
-          "share": 0.3
-        },
-        {
-          "names": ["thread spool"],
-          "share": 0.3
-        },
-        {
-          "names": ["wax"],
-          "share": 0.3
-        },
-        {
-          "names": ["stitch gauge"],
-          "share": 0.3
-        },
-        {
-          "names": ["pinking shears"],
-          "share": 0.3
-        },
-        {
-          "names": ["fabric shears"],
-          "share": 0.3
-        },
-        {
-          "names": ["snaps"],
-          "share": 0.3
-        },
-        {
-          "names": ["hooks and eyes"],
-          "share": 0.3
-        },
-        {
-          "names": ["spare buttons"],
-          "share": 0.3
-        },
-        {
-          "names": ["sewing clips"],
-          "share": 0.3
-        }
-      ]
+     "names": [
+      "timer"
+     ],
+     "share": 16
     },
     {
-      "text": "Name an animal with a striped coat",
-      "difficulty": "easy",
-      "answers": [
-        {
-          "names": ["zebra"],
-          "share": 34
-        },
-        {
-          "names": ["tiger"],
-          "share": 30
-        },
-        {
-          "names": ["chipmunk"],
-          "share": 8
-        },
-        {
-          "names": ["okapi"],
-          "share": 4
-        },
-        {
-          "names": ["banded mongoose"],
-          "share": 2
-        },
-        {
-          "names": ["striped hyena"],
-          "share": 1
-        },
-        {
-          "names": ["striped skunk"],
-          "share": 1.1
-        },
-        {
-          "names": ["raccoon"],
-          "share": 1.1
-        },
-        {
-          "names": ["ring-tailed lemur"],
-          "share": 1.1
-        },
-        {
-          "names": ["striped polecat"],
-          "share": 1.1
-        },
-        {
-          "names": ["zebra duiker"],
-          "share": 1.1
-        },
-        {
-          "names": ["bongo"],
-          "share": 1.1
-        },
-        {
-          "names": ["greater kudu"],
-          "share": 0.6
-        },
-        {
-          "names": ["lesser kudu"],
-          "share": 0.6
-        },
-        {
-          "names": ["nyala"],
-          "share": 0.6
-        },
-        {
-          "names": ["sitatunga"],
-          "share": 0.6
-        },
-        {
-          "names": ["numbat"],
-          "share": 0.6
-        },
-        {
-          "names": ["tasmanian tiger", "thylacine"],
-          "share": 0.6
-        },
-        {
-          "names": ["striped possum"],
-          "share": 0.6
-        },
-        {
-          "names": ["tiger quoll"],
-          "share": 0.6
-        },
-        {
-          "names": ["banded palm civet"],
-          "share": 0.6
-        },
-        {
-          "names": ["three-striped palm squirrel"],
-          "share": 0.6
-        },
-        {
-          "names": ["ground squirrel"],
-          "share": 0.6
-        },
-        {
-          "names": ["zebra mouse", "striped grass mouse"],
-          "share": 0.6
-        }
-      ]
+     "names": [
+      "hourglass",
+      "sand timer"
+     ],
+     "share": 9
     },
     {
-      "text": "Name a tool for drawing a straight line",
-      "difficulty": "medium",
-      "answers": [
-        {
-          "names": ["ruler"],
-          "share": 32
-        },
-        {
-          "names": ["straightedge"],
-          "share": 24
-        },
-        {
-          "names": ["chalk line", "snap line"],
-          "share": 12
-        },
-        {
-          "names": ["T-square"],
-          "share": 8
-        },
-        {
-          "names": ["set square"],
-          "share": 5
-        },
-        {
-          "names": ["marking gauge"],
-          "share": 2
-        },
-        {
-          "names": ["drafting triangle"],
-          "share": 1.0
-        },
-        {
-          "names": ["yardstick"],
-          "share": 1.0
-        },
-        {
-          "names": ["metre stick", "meter stick"],
-          "share": 1.0
-        },
-        {
-          "names": ["laser level"],
-          "share": 1.0
-        },
-        {
-          "names": ["spirit level"],
-          "share": 1.0
-        },
-        {
-          "names": ["drawing board guide"],
-          "share": 1.0
-        },
-        {
-          "names": ["parallel rule"],
-          "share": 0.5
-        },
-        {
-          "names": ["steel rule"],
-          "share": 0.5
-        },
-        {
-          "names": ["carpenter square"],
-          "share": 0.5
-        },
-        {
-          "names": ["framing square"],
-          "share": 0.5
-        },
-        {
-          "names": ["combination square"],
-          "share": 0.5
-        },
-        {
-          "names": ["speed square"],
-          "share": 0.5
-        },
-        {
-          "names": ["try square"],
-          "share": 0.5
-        },
-        {
-          "names": ["drywall square"],
-          "share": 0.5
-        },
-        {
-          "names": ["painter's tape", "painter tape"],
-          "share": 0.5
-        },
-        {
-          "names": ["stencil edge"],
-          "share": 0.5
-        }
-      ]
+     "names": [
+      "sundial"
+     ],
+     "share": 4
     },
     {
-      "text": "Name a cloud genus",
-      "difficulty": "hard",
-      "answers": [
-        {
-          "names": ["cumulus"],
-          "share": 28
-        },
-        {
-          "names": ["stratus"],
-          "share": 23
-        },
-        {
-          "names": ["cirrus"],
-          "share": 19
-        },
-        {
-          "names": ["cumulonimbus"],
-          "share": 10
-        },
-        {
-          "names": ["altostratus"],
-          "share": 5
-        },
-        {
-          "names": ["cirrocumulus"],
-          "share": 2
-        },
-        {
-          "names": ["altocumulus"],
-          "share": 1.9
-        },
-        {
-          "names": ["cirrostratus"],
-          "share": 1.9
-        },
-        {
-          "names": ["nimbostratus"],
-          "share": 1.9
-        },
-        {
-          "names": ["stratocumulus"],
-          "share": 1.9
-        }
-      ]
+     "names": [
+      "metronome"
+     ],
+     "share": 2
     },
     {
-      "text": "Name a drawing medium",
-      "difficulty": "hard",
-      "answers": [
-        {
-          "names": ["graphite"],
-          "share": 27
-        },
-        {
-          "names": ["charcoal"],
-          "share": 23
-        },
-        {
-          "names": ["ink"],
-          "share": 20
-        },
-        {
-          "names": ["pastel"],
-          "share": 14
-        },
-        {
-          "names": ["silverpoint"],
-          "share": 3
-        },
-        {
-          "names": ["sanguine chalk"],
-          "share": 2
-        },
-        {
-          "names": ["colored pencil", "coloured pencil"],
-          "share": 0.4
-        },
-        {
-          "names": ["wax crayon"],
-          "share": 0.4
-        },
-        {
-          "names": ["oil pastel"],
-          "share": 0.4
-        },
-        {
-          "names": ["soft pastel"],
-          "share": 0.4
-        },
-        {
-          "names": ["chalk"],
-          "share": 0.4
-        },
-        {
-          "names": ["white charcoal"],
-          "share": 0.4
-        },
-        {
-          "names": ["carbon pencil"],
-          "share": 0.2
-        },
-        {
-          "names": ["conté crayon", "conte crayon"],
-          "share": 0.2
-        },
-        {
-          "names": ["watercolor", "watercolour"],
-          "share": 0.2
-        },
-        {
-          "names": ["gouache"],
-          "share": 0.2
-        },
-        {
-          "names": ["marker"],
-          "share": 0.2
-        },
-        {
-          "names": ["felt-tip pen", "felt tip pen"],
-          "share": 0.2
-        },
-        {
-          "names": ["ballpoint pen"],
-          "share": 0.2
-        },
-        {
-          "names": ["india ink"],
-          "share": 0.2
-        },
-        {
-          "names": ["sepia ink"],
-          "share": 0.2
-        },
-        {
-          "names": ["sumi ink"],
-          "share": 0.2
-        },
-        {
-          "names": ["metalpoint"],
-          "share": 0.2
-        },
-        {
-          "names": ["copperpoint"],
-          "share": 0.2
-        },
-        {
-          "names": ["paint pen"],
-          "share": 0.2
-        },
-        {
-          "names": ["graphite powder"],
-          "share": 0.2
-        },
-        {
-          "names": ["charcoal powder"],
-          "share": 0.2
-        },
-        {
-          "names": ["water-soluble graphite"],
-          "share": 0.2
-        },
-        {
-          "names": ["watercolor pencil", "watercolour pencil"],
-          "share": 0.2
-        }
-      ]
+     "names": [
+      "stopwatch"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "chronometer"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "alarm clock"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "wall clock"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "water clock",
+      "clepsydra"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "kitchen timer"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "chess clock"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "pocket watch"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "pendulum clock"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "grandfather clock"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "digital clock"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "atomic clock"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "wristwatch"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "candle clock"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "incense clock"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "chronograph"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "egg timer"
+     ],
+     "share": 0.5
     }
-  ]
+   ]
+  },
+  {
+   "text": "Name a bowed string instrument",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "violin"
+     ],
+     "share": 32
+    },
+    {
+     "names": [
+      "cello"
+     ],
+     "share": 24
+    },
+    {
+     "names": [
+      "double bass"
+     ],
+     "share": 16
+    },
+    {
+     "names": [
+      "viola"
+     ],
+     "share": 12
+    },
+    {
+     "names": [
+      "rebab"
+     ],
+     "share": 3
+    },
+    {
+     "names": [
+      "nyckelharpa"
+     ],
+     "share": 1
+    },
+    {
+     "names": [
+      "erhu"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "kamancheh"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "sarangi"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "morin khuur",
+      "horsehead fiddle"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "gadulka"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "hardanger fiddle"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "rebec"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "viola da gamba",
+      "viol"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "kokyu"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "jinghu"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "zhonghu"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "gaohu"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "banhu"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "sihu"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "esraj"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "dilruba"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "masenqo"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "endingidi"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "crwth"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "tagelharpa"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "gudok"
+     ],
+     "share": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Name an item used in a hand sewing kit",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "needle"
+     ],
+     "share": 29
+    },
+    {
+     "names": [
+      "thread"
+     ],
+     "share": 25
+    },
+    {
+     "names": [
+      "scissors"
+     ],
+     "share": 19
+    },
+    {
+     "names": [
+      "thimble"
+     ],
+     "share": 9
+    },
+    {
+     "names": [
+      "seam ripper"
+     ],
+     "share": 4
+    },
+    {
+     "names": [
+      "needle threader"
+     ],
+     "share": 2
+    },
+    {
+     "names": [
+      "sewing pins",
+      "straight pins"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "pincushion",
+      "pin cushion"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "measuring tape",
+      "tape measure"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "tailor's chalk",
+      "tailors chalk"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "fabric marker"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "embroidery hoop"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "safety pins"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "tracing wheel"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "darning needle"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "darning egg"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "embroidery floss"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "thread spool"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "wax"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "stitch gauge"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "pinking shears"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "fabric shears"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "snaps"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "hooks and eyes"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "spare buttons"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "sewing clips"
+     ],
+     "share": 0.3
+    }
+   ]
+  },
+  {
+   "text": "Name an animal with a striped coat",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "zebra"
+     ],
+     "share": 34
+    },
+    {
+     "names": [
+      "tiger"
+     ],
+     "share": 30
+    },
+    {
+     "names": [
+      "chipmunk"
+     ],
+     "share": 8
+    },
+    {
+     "names": [
+      "okapi"
+     ],
+     "share": 4
+    },
+    {
+     "names": [
+      "banded mongoose"
+     ],
+     "share": 2
+    },
+    {
+     "names": [
+      "striped hyena"
+     ],
+     "share": 1
+    },
+    {
+     "names": [
+      "striped skunk"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "raccoon"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "ring-tailed lemur"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "striped polecat"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "zebra duiker"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "bongo"
+     ],
+     "share": 1.1
+    },
+    {
+     "names": [
+      "greater kudu"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "lesser kudu"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "nyala"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "sitatunga"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "numbat"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "tasmanian tiger",
+      "thylacine"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "striped possum"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "tiger quoll"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "banded palm civet"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "three-striped palm squirrel"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "ground squirrel"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "zebra mouse",
+      "striped grass mouse"
+     ],
+     "share": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Name a tool for drawing a straight line",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "ruler"
+     ],
+     "share": 32
+    },
+    {
+     "names": [
+      "straightedge"
+     ],
+     "share": 24
+    },
+    {
+     "names": [
+      "chalk line",
+      "snap line"
+     ],
+     "share": 12
+    },
+    {
+     "names": [
+      "T-square"
+     ],
+     "share": 8
+    },
+    {
+     "names": [
+      "set square"
+     ],
+     "share": 5
+    },
+    {
+     "names": [
+      "marking gauge"
+     ],
+     "share": 2
+    },
+    {
+     "names": [
+      "drafting triangle"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "yardstick"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "metre stick",
+      "meter stick"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "laser level"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "spirit level"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "drawing board guide"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "parallel rule"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "steel rule"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "carpenter square"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "framing square"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "combination square"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "speed square"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "try square"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "drywall square"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "painter's tape",
+      "painter tape"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "stencil edge"
+     ],
+     "share": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Name a cloud genus",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "cumulus"
+     ],
+     "share": 28
+    },
+    {
+     "names": [
+      "stratus"
+     ],
+     "share": 23
+    },
+    {
+     "names": [
+      "cirrus"
+     ],
+     "share": 19
+    },
+    {
+     "names": [
+      "cumulonimbus"
+     ],
+     "share": 10
+    },
+    {
+     "names": [
+      "altostratus"
+     ],
+     "share": 5
+    },
+    {
+     "names": [
+      "cirrocumulus"
+     ],
+     "share": 2
+    },
+    {
+     "names": [
+      "altocumulus"
+     ],
+     "share": 1.9
+    },
+    {
+     "names": [
+      "cirrostratus"
+     ],
+     "share": 1.9
+    },
+    {
+     "names": [
+      "nimbostratus"
+     ],
+     "share": 1.9
+    },
+    {
+     "names": [
+      "stratocumulus"
+     ],
+     "share": 1.9
+    }
+   ]
+  },
+  {
+   "text": "Name a drawing medium",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "graphite"
+     ],
+     "share": 27
+    },
+    {
+     "names": [
+      "charcoal"
+     ],
+     "share": 23
+    },
+    {
+     "names": [
+      "ink"
+     ],
+     "share": 20
+    },
+    {
+     "names": [
+      "pastel"
+     ],
+     "share": 14
+    },
+    {
+     "names": [
+      "silverpoint"
+     ],
+     "share": 3
+    },
+    {
+     "names": [
+      "sanguine chalk"
+     ],
+     "share": 2
+    },
+    {
+     "names": [
+      "colored pencil",
+      "coloured pencil"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "wax crayon"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "oil pastel"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "soft pastel"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "chalk"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "white charcoal"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "carbon pencil"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "conté crayon",
+      "conte crayon"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "watercolor",
+      "watercolour"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "gouache"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "marker"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "felt-tip pen",
+      "felt tip pen"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "ballpoint pen"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "india ink"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "sepia ink"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "sumi ink"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "metalpoint"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "copperpoint"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "paint pen"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "graphite powder"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "charcoal powder"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "water-soluble graphite"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "watercolor pencil",
+      "watercolour pencil"
+     ],
+     "share": 0.2
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "text": "Name a toy",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "ball"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "doll"
+     ],
+     "share": 11.0
+    },
+    {
+     "names": [
+      "teddy bear",
+      "teddy"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "lego",
+      "lego bricks",
+      "legos"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "yo-yo",
+      "yoyo"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "kite"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "jigsaw puzzle",
+      "jigsaw",
+      "puzzle"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "toy car"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "train set",
+      "toy train"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "action figure"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "spinning top",
+      "top"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "rubik's cube",
+      "rubiks cube"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "skipping rope",
+      "jump rope"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "frisbee"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "slinky"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "stuffed animal",
+      "soft toy",
+      "plush",
+      "plushie"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "rocking horse"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "marbles",
+      "marble"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "play-doh",
+      "playdough",
+      "play dough"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "building blocks",
+      "blocks"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "doll's house",
+      "dollhouse",
+      "dolls house"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "barbie"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "bubbles",
+      "bubble wand"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "water pistol",
+      "water gun",
+      "squirt gun"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "hula hoop"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "jack-in-the-box",
+      "jack in the box"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "rattle"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "kaleidoscope"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "pogo stick"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "nerf gun",
+      "nerf"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "toy soldier",
+      "toy soldiers"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "puppet"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "etch a sketch"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "remote control car",
+      "rc car"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "fidget spinner"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "toy drum"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "tamagotchi"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "jacks"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "hobby horse"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "spirograph"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "magic 8 ball"
+     ],
+     "share": 0.3
+    }
+   ]
+  },
+  {
+   "text": "Name a breakfast food",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "toast"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "cereal"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "eggs",
+      "egg",
+      "scrambled eggs",
+      "fried egg",
+      "boiled egg",
+      "poached egg"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "bacon"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "porridge",
+      "oatmeal",
+      "oats"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "pancakes",
+      "pancake"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "croissant"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "sausage",
+      "sausages"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "waffles",
+      "waffle"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "yoghurt",
+      "yogurt"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "fruit"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "muesli"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "granola"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "bagel"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "baked beans",
+      "beans"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "hash browns",
+      "hash brown"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "french toast"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "omelette",
+      "omelet"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "cornflakes"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "muffin"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "crumpet",
+      "crumpets"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "smoothie"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "avocado toast",
+      "avocado on toast"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "black pudding"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "eggs benedict"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "pain au chocolat"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "crepes",
+      "crepe"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "weetabix"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "banana"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "kippers",
+      "kipper"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "grapefruit"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "english muffin"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "breakfast burrito"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "marmalade"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "shakshuka"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "danish pastry",
+      "danish"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "mushrooms"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "jam"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "kedgeree"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "congee"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "grits"
+     ],
+     "share": 0.3
+    }
+   ]
+  },
+  {
+   "text": "Name a farm animal",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "cow",
+      "cows",
+      "cattle"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "pig",
+      "pigs"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "sheep",
+      "lamb"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "chicken",
+      "hen",
+      "chickens"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "horse"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "goat"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "duck"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "donkey"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "turkey"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "goose",
+      "geese"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "rooster",
+      "cockerel"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "llama"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "alpaca"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "bull"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "rabbit"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "sheepdog",
+      "dog"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "pony"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "cat"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "ox",
+      "oxen"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "mule"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "calf"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "piglet"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "buffalo",
+      "water buffalo"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "guinea fowl"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "bees",
+      "bee"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "ram"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "quail"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "yak"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "emu"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "ostrich"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "camel"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "peacock"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "pheasant"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "deer"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "heifer"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "boar"
+     ],
+     "share": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Name a nut",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "peanut",
+      "groundnut",
+      "monkey nut"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "almond"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "walnut"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "cashew"
+     ],
+     "share": 11.0
+    },
+    {
+     "names": [
+      "hazelnut",
+      "filbert",
+      "cobnut"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "pistachio"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "brazil nut",
+      "brazil"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "pecan"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "macadamia"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "chestnut",
+      "sweet chestnut"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "pine nut",
+      "pine nuts",
+      "pignoli"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "coconut"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "acorn"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "conker",
+      "horse chestnut"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "hickory nut",
+      "hickory"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "beech nut",
+      "beechnut"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "kola nut",
+      "cola nut"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "betel nut",
+      "areca nut"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "tiger nut",
+      "chufa"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "nutmeg"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "candlenut"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "butternut"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "black walnut"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "water chestnut"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "pili nut"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "ginkgo nut"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "shea nut"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "sacha inchi"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "baru nut"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "bunya nut"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "breadnut"
+     ],
+     "share": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Name a herb used in cooking",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "basil"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "parsley"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "rosemary"
+     ],
+     "share": 11.0
+    },
+    {
+     "names": [
+      "thyme"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "mint"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "coriander",
+      "cilantro"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "oregano"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "sage"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "dill"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "chives"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "bay leaf",
+      "bay",
+      "bay leaves"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "tarragon"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "marjoram"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "lemongrass",
+      "lemon grass"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "fennel"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "chervil"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "curry leaf",
+      "curry leaves"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "lovage"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "sorrel"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "savory",
+      "summer savory"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "lemon balm"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "kaffir lime leaf",
+      "makrut lime leaf",
+      "lime leaf"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "thai basil"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "fenugreek",
+      "methi"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "borage"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "shiso",
+      "perilla"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "garlic chives"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "lemon verbena"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "angelica"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "epazote"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "hyssop"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "culantro"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "vietnamese coriander",
+      "rau ram"
+     ],
+     "share": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Name a Shakespeare play",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "hamlet"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "romeo and juliet",
+      "romeo & juliet"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "macbeth"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "othello"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "king lear",
+      "lear"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "a midsummer night's dream",
+      "midsummer night's dream",
+      "a midsummer nights dream"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "the tempest",
+      "tempest"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "twelfth night"
+     ],
+     "share": 3.5
+    },
+    {
+     "names": [
+      "the merchant of venice",
+      "merchant of venice"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "julius caesar"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "much ado about nothing",
+      "much ado"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "the taming of the shrew",
+      "taming of the shrew"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "as you like it"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "richard iii",
+      "richard the third",
+      "richard 3"
+     ],
+     "share": 1.8
+    },
+    {
+     "names": [
+      "henry v",
+      "henry the fifth",
+      "henry 5"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "antony and cleopatra"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "the winter's tale",
+      "winter's tale",
+      "the winters tale"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "coriolanus"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "titus andronicus"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "measure for measure"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "the comedy of errors",
+      "comedy of errors"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "all's well that ends well",
+      "alls well that ends well"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "henry iv",
+      "henry the fourth",
+      "henry 4"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "cymbeline"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "love's labour's lost",
+      "loves labours lost"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "the merry wives of windsor",
+      "merry wives of windsor"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "richard ii",
+      "richard the second",
+      "richard 2"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "timon of athens"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "troilus and cressida"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "pericles",
+      "pericles prince of tyre"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "two gentlemen of verona",
+      "the two gentlemen of verona"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "henry vi",
+      "henry the sixth",
+      "henry 6"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "henry viii",
+      "henry the eighth",
+      "henry 8"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "king john"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "the two noble kinsmen",
+      "two noble kinsmen"
+     ],
+     "share": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Name a breed of horse",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "arabian",
+      "arab"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "thoroughbred"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "shetland pony",
+      "shetland"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "clydesdale"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "shire",
+      "shire horse"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "mustang"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "appaloosa"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "quarter horse",
+      "american quarter horse"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "friesian"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "andalusian"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "lipizzaner",
+      "lipizzan"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "welsh pony",
+      "welsh cob",
+      "welsh"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "percheron"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "morgan"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "haflinger"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "connemara",
+      "connemara pony"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "exmoor pony",
+      "exmoor"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "dartmoor pony",
+      "dartmoor"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "suffolk punch",
+      "suffolk"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "hanoverian"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "akhal-teke",
+      "akhal teke"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "paint horse",
+      "american paint horse"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "icelandic horse",
+      "icelandic"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "highland pony"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "new forest pony",
+      "new forest"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "fjord",
+      "norwegian fjord",
+      "fjord horse"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "gypsy cob",
+      "irish cob",
+      "gypsy vanner",
+      "vanner"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "fell pony"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "trakehner"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "tennessee walking horse",
+      "tennessee walker"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "standardbred"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "belgian",
+      "belgian draft",
+      "brabant"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "lusitano"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "dales pony"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "cleveland bay"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "falabella"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "holsteiner"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "knabstrupper"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "marwari"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "oldenburg"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "criollo"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "camargue"
+     ],
+     "share": 0.2
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "text": "Name a zoo animal",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "lion"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "elephant"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "giraffe"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "monkey"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "tiger"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "zebra"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "penguin"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "gorilla"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "bear"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "hippo",
+      "hippopotamus"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "rhino",
+      "rhinoceros"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "kangaroo"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "chimpanzee",
+      "chimp"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "panda",
+      "giant panda"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "meerkat"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "flamingo"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "crocodile"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "snake"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "polar bear"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "leopard"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "cheetah"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "camel"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "orangutan"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "sea lion",
+      "seal"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "lemur"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "koala"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "parrot"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "ostrich"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "wolf"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "red panda"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "otter"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "tortoise"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "baboon"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "alligator"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "sloth"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "jaguar"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "peacock"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "okapi"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "tapir"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "komodo dragon"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "hyena"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "capybara"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "gazelle"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "warthog"
+     ],
+     "share": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Name a sandwich filling",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "ham"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "cheese"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "chicken"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "tuna",
+      "tuna mayo",
+      "tuna mayonnaise"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "egg mayo",
+      "egg mayonnaise",
+      "egg",
+      "egg salad"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "peanut butter"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "jam",
+      "jelly"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "blt",
+      "bacon lettuce and tomato"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "turkey"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "bacon"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "cheese and pickle"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "salad"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "prawn mayo",
+      "prawn cocktail",
+      "prawns"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "beef",
+      "roast beef"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "cucumber"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "avocado"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "salmon",
+      "smoked salmon"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "hummus",
+      "houmous"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "pastrami"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "salami"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "sausage"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "tomato"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "coronation chicken"
+     ],
+     "share": 0.7
+    },
+    {
+     "names": [
+      "lettuce"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "falafel"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "marmite"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "nutella"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "fish fingers",
+      "fish finger"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "banana"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "pulled pork"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "chicken tikka"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "meatballs",
+      "meatball"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "mozzarella"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "corned beef"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "cream cheese"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "crisps"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "brie"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "sardines"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "pesto"
+     ],
+     "share": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Name something with wheels",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "car"
+     ],
+     "share": 22.0
+    },
+    {
+     "names": [
+      "bike",
+      "bicycle"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "bus"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "truck",
+      "lorry"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "train"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "skateboard"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "motorbike",
+      "motorcycle"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "scooter"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "wheelchair"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "pram",
+      "stroller",
+      "pushchair",
+      "buggy"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "van"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "tractor"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "shopping trolley",
+      "shopping cart",
+      "trolley"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "roller skates",
+      "roller skate",
+      "rollerblades"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "wheelbarrow"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "suitcase"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "tricycle",
+      "trike"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "taxi",
+      "cab"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "tram"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "office chair",
+      "chair"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "plane",
+      "aeroplane",
+      "airplane"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "ambulance"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "fire engine",
+      "fire truck"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "unicycle"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "go-kart",
+      "go kart",
+      "kart"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "caravan",
+      "trailer"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "wagon"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "cart"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "chariot"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "carriage"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "quad bike",
+      "atv"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "segway"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "forklift"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "lawn mower",
+      "lawnmower"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "wheelie bin",
+      "bin"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "toy car"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "hoverboard"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "rickshaw"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "steamroller"
+     ],
+     "share": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Name a spice",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "pepper",
+      "black pepper"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "cinnamon"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "paprika"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "cumin"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "turmeric"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "ginger"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "nutmeg"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "chilli",
+      "chili",
+      "chilli powder",
+      "chili powder"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "cloves",
+      "clove"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "saffron"
+     ],
+     "share": 3.5
+    },
+    {
+     "names": [
+      "cardamom"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "coriander seed",
+      "coriander"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "star anise"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "allspice"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "mustard seed",
+      "mustard"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "cayenne",
+      "cayenne pepper"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "fennel seed",
+      "fennel"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "garam masala"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "vanilla"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "caraway"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "curry powder",
+      "curry"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "sumac"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "fenugreek"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "mace"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "juniper",
+      "juniper berries"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "anise",
+      "aniseed"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "sichuan pepper",
+      "szechuan pepper"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "white pepper"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "five spice",
+      "chinese five spice"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "nigella seed",
+      "nigella",
+      "kalonji"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "asafoetida",
+      "hing"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "poppy seed"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "sesame seed",
+      "sesame"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "celery seed"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "annatto",
+      "achiote"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "galangal"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "za'atar",
+      "zaatar"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "ras el hanout"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "long pepper"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "amchur",
+      "mango powder"
+     ],
+     "share": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Name a breed of cat",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "siamese"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "persian"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "maine coon"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "bengal"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "sphynx",
+      "sphinx"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "ragdoll"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "british shorthair"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "russian blue"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "scottish fold"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "burmese"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "abyssinian"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "norwegian forest cat",
+      "norwegian forest"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "birman"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "savannah"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "himalayan"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "exotic shorthair"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "devon rex"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "manx"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "cornish rex"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "oriental shorthair",
+      "oriental"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "american shorthair"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "siberian"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "egyptian mau"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "turkish van"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "turkish angora",
+      "angora"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "tonkinese"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "munchkin"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "ocicat"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "bombay"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "balinese"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "chartreux"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "burmilla"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "korat"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "selkirk rex"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "havana brown"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "japanese bobtail"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "singapura"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "somali"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "ragamuffin"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "lykoi"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "peterbald"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "laperm"
+     ],
+     "share": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Name a classical composer",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "mozart"
+     ],
+     "share": 18.0
+    },
+    {
+     "names": [
+      "beethoven"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "bach"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "chopin"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "tchaikovsky"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "vivaldi"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "handel"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "brahms"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "haydn"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "debussy"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "schubert"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "wagner"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "verdi"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "liszt"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "puccini"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "elgar"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "mahler"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "rachmaninoff",
+      "rachmaninov"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "stravinsky"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "dvorak",
+      "dvořák"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "holst"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "mendelssohn"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "grieg"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "strauss"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "schumann"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "ravel"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "satie"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "prokofiev"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "rossini"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "purcell"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "saint-saens",
+      "saint saens",
+      "saint-saëns"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "sibelius"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "shostakovich"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "vaughan williams"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "bizet"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "pachelbel"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "mussorgsky"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "berlioz"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "britten"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "gershwin"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "monteverdi"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "telemann"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "faure",
+      "fauré"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "bruckner"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "copland"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "philip glass"
+     ],
+     "share": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Name a world currency",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "dollar",
+      "us dollar"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "euro"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "pound",
+      "pound sterling",
+      "sterling"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "yen"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "rupee"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "yuan",
+      "renminbi"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "franc",
+      "swiss franc"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "peso"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "rouble",
+      "ruble"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "won"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "krona"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "krone"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "real"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "rand"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "dinar"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "lira"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "shekel"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "baht"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "dirham"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "riyal",
+      "rial"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "ringgit"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "rupiah"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "zloty"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "forint"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "shilling"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "naira"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "dong"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "koruna"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "taka"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "lev"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "leu"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "kwacha"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "birr"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "cedi"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "lari"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "tenge"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "hryvnia"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "kyat"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "sol"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "bolivar",
+      "bolívar"
+     ],
+     "share": 0.1
+    }
+   ]
+  }
+ ],
+ [
+  {
+   "text": "Name a sweet or candy",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "chocolate"
+     ],
+     "share": 15.0
+    },
+    {
+     "names": [
+      "lollipop",
+      "lolly"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "gummy bears",
+      "gummy bear",
+      "gummies"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "toffee"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "candy floss",
+      "cotton candy",
+      "fairy floss"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "fudge"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "marshmallow",
+      "marshmallows"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "jelly beans",
+      "jelly bean"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "liquorice",
+      "licorice"
+     ],
+     "share": 3.5
+    },
+    {
+     "names": [
+      "candy cane"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "mints",
+      "mint",
+      "peppermint"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "bubble gum",
+      "chewing gum",
+      "gum"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "caramel"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "jelly babies",
+      "jelly baby"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "gobstopper",
+      "jawbreaker"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "sherbet"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "boiled sweets",
+      "hard candy"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "stick of rock",
+      "rock",
+      "seaside rock"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "nougat"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "turkish delight"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "m&ms",
+      "m&m's",
+      "m and ms"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "skittles"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "haribo"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "marzipan"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "wine gums"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "smarties"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "fruit pastilles",
+      "pastilles"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "gummy worms",
+      "sour worms"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "peanut brittle",
+      "brittle"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "nerds"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "starburst"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "praline"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "cola bottles",
+      "fizzy cola bottles"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "popping candy",
+      "pop rocks"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "truffle",
+      "truffles"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "butterscotch"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "humbug"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "pick and mix"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "rhubarb and custard"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "dolly mixture",
+      "dolly mixtures"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "love hearts"
+     ],
+     "share": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Name something in a first aid kit",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "plaster",
+      "plasters",
+      "band-aid",
+      "band aid",
+      "bandaid"
+     ],
+     "share": 16.0
+    },
+    {
+     "names": [
+      "bandage"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "gauze"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "scissors"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "antiseptic wipes",
+      "antiseptic",
+      "wipes"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "tweezers"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "gloves",
+      "disposable gloves"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "painkillers",
+      "paracetamol",
+      "ibuprofen",
+      "aspirin"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "safety pins",
+      "safety pin"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "tape",
+      "medical tape"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "cotton wool",
+      "cotton balls"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "thermometer"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "antiseptic cream",
+      "ointment",
+      "savlon"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "sling",
+      "triangular bandage"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "ice pack",
+      "cold pack"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "dressing",
+      "dressings",
+      "wound dressing"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "splint"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "eye wash",
+      "eyewash"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "hand sanitiser",
+      "hand sanitizer",
+      "sanitiser"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "burn gel",
+      "burn cream"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "face mask",
+      "cpr mask"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "foil blanket",
+      "space blanket",
+      "emergency blanket"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "antihistamine",
+      "antihistamines"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "saline"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "eye pad"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "first aid manual",
+      "instructions",
+      "leaflet"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "torch",
+      "flashlight"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "steri-strips",
+      "butterfly stitches"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "cotton buds",
+      "q-tips"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "blister plasters"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "tourniquet"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "whistle"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "hydrocortisone cream"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "epipen"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "rehydration sachets"
+     ],
+     "share": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Name something at a birthday party",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "cake",
+      "birthday cake"
+     ],
+     "share": 20.0
+    },
+    {
+     "names": [
+      "balloons",
+      "balloon"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "presents",
+      "gifts",
+      "present",
+      "gift"
+     ],
+     "share": 11.0
+    },
+    {
+     "names": [
+      "candles",
+      "candle"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "party hats",
+      "party hat",
+      "hats"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "cards",
+      "birthday card",
+      "card"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "sweets",
+      "candy"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "games",
+      "party games"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "music"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "friends",
+      "guests"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "decorations"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "banner",
+      "bunting"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "party bags",
+      "goody bags",
+      "party bag"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "ice cream"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "streamers"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "pinata",
+      "piñata"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "confetti"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "bouncy castle"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "crisps",
+      "chips"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "party poppers",
+      "party popper"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "cupcakes",
+      "cupcake",
+      "fairy cakes"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "jelly"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "sandwiches"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "pass the parcel"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "musical chairs"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "pizza"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "drinks",
+      "juice",
+      "lemonade"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "happy birthday",
+      "singing"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "clown"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "magician"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "face painting"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "party blowers",
+      "blowers",
+      "party horns"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "wrapping paper"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "dancing"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "karaoke"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "sparklers"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "photos",
+      "camera"
+     ],
+     "share": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Name a potato dish",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "chips",
+      "fries",
+      "french fries"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "mashed potato",
+      "mash",
+      "mashed potatoes"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "roast potatoes",
+      "roasties"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "jacket potato",
+      "baked potato"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "crisps",
+      "potato chips"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "hash browns",
+      "hash brown"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "potato salad"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "wedges",
+      "potato wedges"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "gratin",
+      "dauphinoise",
+      "gratin dauphinois"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "rosti",
+      "rösti"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "latkes",
+      "latke"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "croquettes"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "gnocchi"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "bubble and squeak"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "shepherd's pie",
+      "cottage pie"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "potato skins"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "poutine"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "spanish omelette",
+      "tortilla"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "patatas bravas"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "hasselback potatoes",
+      "hasselback"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "aloo gobi"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "scalloped potatoes"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "tater tots"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "colcannon"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "boulangere potatoes"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "duchess potatoes"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "potato soup"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "pierogi"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "samosa"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "curly fries"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "potato cakes",
+      "tattie scones"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "champ"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "vichyssoise"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "home fries"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "fondant potatoes"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "aloo paratha"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "pommes anna"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "lyonnaise potatoes"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "stovies"
+     ],
+     "share": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Name a type of bean",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "baked beans",
+      "baked bean"
+     ],
+     "share": 10.0
+    },
+    {
+     "names": [
+      "kidney bean",
+      "red kidney bean"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "green bean",
+      "french bean",
+      "string bean"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "broad bean",
+      "fava bean"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "black bean"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "chickpea",
+      "garbanzo"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "butter bean",
+      "lima bean"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "runner bean"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "soya bean",
+      "soybean",
+      "soy bean",
+      "edamame"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "pinto bean"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "cannellini bean",
+      "cannellini"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "haricot bean",
+      "navy bean"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "coffee bean"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "cocoa bean",
+      "cacao bean"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "mung bean"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "black-eyed bean",
+      "black-eyed pea",
+      "black eyed pea"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "borlotti bean",
+      "cranberry bean"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "adzuki bean",
+      "aduki bean",
+      "azuki"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "vanilla bean"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "refried beans"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "jelly bean"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "flageolet bean",
+      "flageolet"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "great northern bean"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "lupin bean",
+      "lupini"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "wax bean",
+      "yellow bean"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "urad bean",
+      "black gram"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "yardlong bean",
+      "long bean"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "winged bean"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "castor bean"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "jack bean"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "moth bean"
+     ],
+     "share": 0.1
+    }
+   ]
+  },
+  {
+   "text": "Name a famous painter",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "picasso",
+      "pablo picasso"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "van gogh",
+      "vincent van gogh"
+     ],
+     "share": 14.0
+    },
+    {
+     "names": [
+      "da vinci",
+      "leonardo",
+      "leonardo da vinci"
+     ],
+     "share": 13.0
+    },
+    {
+     "names": [
+      "monet",
+      "claude monet"
+     ],
+     "share": 8.0
+    },
+    {
+     "names": [
+      "michelangelo"
+     ],
+     "share": 6.0
+    },
+    {
+     "names": [
+      "rembrandt"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "dali",
+      "salvador dali"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "warhol",
+      "andy warhol"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "frida kahlo",
+      "kahlo"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "turner",
+      "jmw turner"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "matisse"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "raphael"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "vermeer"
+     ],
+     "share": 2.0
+    },
+    {
+     "names": [
+      "cezanne",
+      "cézanne"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "renoir"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "klimt"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "degas"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "constable"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "hockney",
+      "david hockney"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "munch",
+      "edvard munch"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "botticelli"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "caravaggio"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "pollock",
+      "jackson pollock"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "magritte"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "kandinsky"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "gauguin"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "goya"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "banksy"
+     ],
+     "share": 0.6
+    },
+    {
+     "names": [
+      "rothko"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "titian"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "seurat"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "manet"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "el greco"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "hokusai"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "lowry",
+      "ls lowry"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "hopper",
+      "edward hopper"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "o'keeffe",
+      "georgia o'keeffe",
+      "okeeffe"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "bosch",
+      "hieronymus bosch"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "bruegel",
+      "brueghel"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "durer",
+      "dürer"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "mondrian"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "velazquez",
+      "velázquez"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "rubens"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "basquiat"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "whistler"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "gainsborough"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "chagall"
+     ],
+     "share": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Name a breed of cattle",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "angus",
+      "aberdeen angus",
+      "black angus"
+     ],
+     "share": 12.0
+    },
+    {
+     "names": [
+      "hereford"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "holstein",
+      "friesian",
+      "holstein friesian"
+     ],
+     "share": 9.0
+    },
+    {
+     "names": [
+      "jersey"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "highland",
+      "highland cow",
+      "highland cattle"
+     ],
+     "share": 7.0
+    },
+    {
+     "names": [
+      "longhorn",
+      "texas longhorn"
+     ],
+     "share": 5.0
+    },
+    {
+     "names": [
+      "guernsey"
+     ],
+     "share": 4.0
+    },
+    {
+     "names": [
+      "wagyu",
+      "kobe"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "charolais"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "limousin"
+     ],
+     "share": 3.0
+    },
+    {
+     "names": [
+      "brahman",
+      "brahma"
+     ],
+     "share": 2.5
+    },
+    {
+     "names": [
+      "simmental"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "belted galloway",
+      "galloway"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "shorthorn"
+     ],
+     "share": 1.5
+    },
+    {
+     "names": [
+      "ayrshire"
+     ],
+     "share": 1.2
+    },
+    {
+     "names": [
+      "dexter"
+     ],
+     "share": 1.0
+    },
+    {
+     "names": [
+      "brown swiss"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "zebu"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "belgian blue"
+     ],
+     "share": 0.8
+    },
+    {
+     "names": [
+      "welsh black"
+     ],
+     "share": 0.5
+    },
+    {
+     "names": [
+      "red poll"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "red devon",
+      "devon"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "watusi",
+      "ankole-watusi"
+     ],
+     "share": 0.4
+    },
+    {
+     "names": [
+      "south devon"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "sussex"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "piedmontese"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "chianina"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "blonde d'aquitaine"
+     ],
+     "share": 0.3
+    },
+    {
+     "names": [
+      "gelbvieh"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "white park"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "kerry"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "gir",
+      "gyr"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "sahiwal"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "normande"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "montbeliarde",
+      "montbéliarde"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "beefmaster"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "santa gertrudis"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "lincoln red"
+     ],
+     "share": 0.2
+    },
+    {
+     "names": [
+      "pinzgauer"
+     ],
+     "share": 0.1
+    },
+    {
+     "names": [
+      "british white"
+     ],
+     "share": 0.1
+    }
+   ]
+  }
+ ]
 ]
