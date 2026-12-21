@@ -1,0 +1,2039 @@
+{
+ "date": "2026-12-10",
+ "model": "gemini-3.5-flash-lite",
+ "schemaVersion": 1,
+ "scoreVersion": 1,
+ "aliasVersion": 1,
+ "prompts": [
+  {
+   "text": "Name an art movement",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "impressionism"
+     ],
+     "share": 28.5,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "cubism"
+     ],
+     "share": 14.2,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "surrealism"
+     ],
+     "share": 12.1,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "renaissance"
+     ],
+     "share": 8.4,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "baroque"
+     ],
+     "share": 6.5,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "abstract expressionism",
+      "abstract expressionist"
+     ],
+     "share": 4.2,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "romanticism"
+     ],
+     "share": 3.8,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "pop art"
+     ],
+     "share": 3.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "futurism"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "art nouveau"
+     ],
+     "share": 2.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "dada",
+      "dadaism"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "realism"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "minimalism"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "expressionism"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "neoclassicism"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gothic"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fauvism"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "constructivism"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "art deco"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "post impressionism"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rococo"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "de stijl"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "symbolism"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "precisionism"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "op art"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mannerism"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "harlem renaissance"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ashcan school"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "regionalism"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hudson river school"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fluxus"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "orpheism"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "vorticism"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tonalism"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "social realism"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003430
+  },
+  {
+   "text": "Name a type of wild animal",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "lion"
+     ],
+     "share": 15.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "elephant"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "tiger"
+     ],
+     "share": 10.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "giraffe"
+     ],
+     "share": 8.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "zebra"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "monkey"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "bear"
+     ],
+     "share": 4.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "wolf"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "kangaroo"
+     ],
+     "share": 3.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "cheetah"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "hippopotamus",
+      "hippo"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "rhinoceros",
+      "rhino"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "gorilla"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "leopard"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "deer"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fox"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "crocodile"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "alligator"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hyena"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chimpanzee",
+      "chimp"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "koala"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "panda"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "camel"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bison"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "buffalo"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "moose"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "elk"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jaguar"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cougar",
+      "mountain lion",
+      "puma"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "panther"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sloth"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "baboon"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lemur"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "meerkat"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mongoose"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "porcupine"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hedgehog"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "badger"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "raccoon"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "skunk"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "otter"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "beaver"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "platypus"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "echidna"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wombat"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tasmanian devil"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dingo"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "caribou"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "reindeer"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "antelope"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gazelle"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wildebeest",
+      "gnu"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jackal"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lynx"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wolverine"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "armadillo"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "anteater"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pangolin"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "capybara"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tapir"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hyrax"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "serval"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "caracal"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ocelot"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gibbon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "orangutan"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mandrill"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "marmot"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gopher"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chipmunk"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "weasel"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ferret"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mink"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "marten"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sable"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003431
+  },
+  {
+   "text": "Name a hot drink",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "coffee",
+      "joe",
+      "java"
+     ],
+     "share": 39.1,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "tea"
+     ],
+     "share": 34.2,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "hot chocolate",
+      "hot cocoa",
+      "cocoa"
+     ],
+     "share": 11.7,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "cider",
+      "hot cider",
+      "apple cider"
+     ],
+     "share": 3.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "espresso"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "matcha"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chai",
+      "chai tea"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "latte",
+      "cafe latte"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cappuccino"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mochaccino",
+      "mocha",
+      "cafe mocha"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "americano",
+      "cafe americano"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "macchiato"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cortado"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "flat white"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "herbal tea",
+      "tisane"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "green tea"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "black tea"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oolong tea",
+      "oolong"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "white tea"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "barley tea",
+      "boricha"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hot water"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hot lemon water",
+      "lemon water"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hot milk"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "golden milk",
+      "turmeric milk"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mulled wine"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hot toddy"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bouillon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bone broth"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "beef broth"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chicken broth"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "vegetable broth"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ipton tea",
+      "ipton"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "earl grey",
+      "earl gray"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chamomile tea",
+      "chamomile"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "peppermint tea"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rooibos tea",
+      "rooibos"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hibiscus tea",
+      "hibiscus"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chicory coffee",
+      "chicory"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hot buttered rum",
+      "buttered rum"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hot vimto",
+      "vimto"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003432
+  },
+  {
+   "text": "Name a type of silk fabric",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "charmeuse"
+     ],
+     "share": 14.5,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "chiffon"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "habutai",
+      "habutae"
+     ],
+     "share": 10.2,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "organza"
+     ],
+     "share": 8.8,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "georgette"
+     ],
+     "share": 7.5,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "dupioni",
+      "dupion"
+     ],
+     "share": 6.4,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "taffeta"
+     ],
+     "share": 5.5,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "satin"
+     ],
+     "share": 4.8,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "tussah",
+      "tusa"
+     ],
+     "share": 3.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "crepe de chine",
+      "crepe"
+     ],
+     "share": 3.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "brocade"
+     ],
+     "share": 2.7,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "velvet"
+     ],
+     "share": 2.2,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "faille"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "damask"
+     ],
+     "share": 1.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "noil"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pongee"
+     ],
+     "share": 1.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gauze"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shantung"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mousseline"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "twill"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bourette"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jacquard"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tissue lame"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "coteline"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "peau de soie"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "radzimir"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bengaline"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "matte satin"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "glace"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003433
+  },
+  {
+   "text": "Name a legendary creature",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "dragon",
+      "dragons"
+     ],
+     "share": 32.3,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "unicorn",
+      "unicorns"
+     ],
+     "share": 13.8,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "phoenix"
+     ],
+     "share": 7.3,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "griffin",
+      "griffon"
+     ],
+     "share": 4.6,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "mermaid",
+      "mermaids"
+     ],
+     "share": 4.1,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "goblin",
+      "goblins"
+     ],
+     "share": 3.2,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "centaur",
+      "centaurs"
+     ],
+     "share": 2.7,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "minotaur"
+     ],
+     "share": 2.3,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "hydra"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kraken"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pegasus"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sphinx"
+     ],
+     "share": 1.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fairy",
+      "fairies"
+     ],
+     "share": 1.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "troll",
+      "trolls"
+     ],
+     "share": 1.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cyclops"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "banshee"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "basilisk"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chimera"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "djinn",
+      "genie",
+      "genies"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gargoyle"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gnome",
+      "gnomes"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "harpy"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hippogriff"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "leprechaun"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "manticore"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ogre",
+      "ogres"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pixie",
+      "pixies"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "siren",
+      "sirens"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wyvern"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "yeti"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cerberus"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chupacabra"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dryad"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "golem"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kitsune"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "loch ness monster",
+      "nessie"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "medusa"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "naiad"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nymph",
+      "nymphs"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "orc",
+      "orcs"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "roc"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "satyr",
+      "satyrs"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sea serpent"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wendigo"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wyrm"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003434
+  },
+  {
+   "text": "Name a type of leather",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "full grain",
+      "full-grain leather"
+     ],
+     "share": 35.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "top grain",
+      "top-grain leather"
+     ],
+     "share": 25.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "patent",
+      "patent leather"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "suede"
+     ],
+     "share": 10.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "nubuck"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "bonded leather",
+      "bonded"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "nappa"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "veg tan",
+      "vegetable tanned"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "corrected grain",
+      "correct grain"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "peccary"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cordovan",
+      "shell cordovan"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "buckskin"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kidskin",
+      "kid leather"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "muttonhide"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "calfskin"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kipskin"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "carpincho"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bison leather",
+      "bison"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oiled leather"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pull up leather",
+      "pull-up"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shagreen"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "vaqueta"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003435
+  },
+  {
+   "text": "Name a marsupial",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "kangaroo",
+      "roo"
+     ],
+     "share": 40.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "koala"
+     ],
+     "share": 25.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "wombat"
+     ],
+     "share": 10.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "tasmanian devil",
+      "devil"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "opossum",
+      "possum"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "sugar glider",
+      "glider"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "wallaby"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "bandicoot"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "quokka"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bilby"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "numbat"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "quoll"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pademelon"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cuscus"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "potoroo"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bettong"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "honey possum"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tree kangaroo"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "phascogale"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dunnart"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "marsupial mole",
+      "mole"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "marsupial mouse"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "monito del monte"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "striped possum"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ringtail possum"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "brush-tailed possum",
+      "brushtail possum"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "greater glider"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003436
+  }
+ ]
+}
