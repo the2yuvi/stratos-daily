@@ -21,7 +21,10 @@ How a question is built:
    day can't share a key word (no "garden bird" next to "bird of prey").
 3. **Review.** A second request proofreads the list: it removes answers that
    don't fit, corrects misspellings and adds missing aliases. If the review
-   reply is unusable, the cleaned draft is kept.
+   reply is unusable, the cleaned draft is kept. If the review leaves fewer
+   than 80 percent of the minimum (28 easy, 24 medium, 20 hard), the category
+   is too thin: the question is rejected and the slot retried. On the last
+   retry the draft is kept rather than leaving the slot empty.
 
 Rejected questions are retried up to four times. Each retry sends the error
 back, adds the rejected question to the avoid list and suggests a different
@@ -55,7 +58,9 @@ To fill one missing past or future date, enter it in the `edition_date` box.
   them, writes the files. `python scripts/generate.py --selftest` runs the
   checks without an API key.
 - `.github/workflows/daily.yml`: the schedule (00:05 UTC every day).
-- `editorial-fallback.json`: hand-reviewed questions used when generation fails.
+- `editorial-fallback.json`: hand-reviewed sets of seven questions used when
+  generation fails. Questions used in the last 40 editions are skipped, so
+  each set is used once; add new sets when the queue runs low.
 - `daily/`: one JSON file per date, plus `index.json`.
 
 The answer percentages are the model's estimates, not real player data.
