@@ -1,0 +1,1843 @@
+{
+ "date": "2026-12-24",
+ "model": "gemini-3.5-flash-lite",
+ "schemaVersion": 1,
+ "scoreVersion": 1,
+ "aliasVersion": 1,
+ "prompts": [
+  {
+   "text": "Name an art supply",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "paintbrush",
+      "brush"
+     ],
+     "share": 35.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "pencil",
+      "pencils"
+     ],
+     "share": 25.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "paint"
+     ],
+     "share": 15.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "eraser"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "marker",
+      "markers"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "sketchbook"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "canvas"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "palette"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "charcoal"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "crayon",
+      "crayons"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pastel",
+      "pastels"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "easel"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "clay"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ink"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ruler"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "scissors"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "glue"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sponge"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "palette knife"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fixative"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "blending stump",
+      "stump"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kneaded eraser"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "masking fluid"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "watercolor pan",
+      "pan watercolor"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gesso"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lightbox"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mahl stick"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "stylus"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cutting mat"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "craft knife",
+      "exacto knife"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "transfer paper"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "portfolio",
+      "portfolios"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003570
+  },
+  {
+   "text": "Name a zoo animal",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "lion"
+     ],
+     "share": 14.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "elephant"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "giraffe"
+     ],
+     "share": 10.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "monkey"
+     ],
+     "share": 8.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "tiger"
+     ],
+     "share": 8.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "zebra"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "penguin"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "gorilla"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "bear"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "hippo",
+      "hippopotamus"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "rhino",
+      "rhinoceros"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "kangaroo"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "chimpanzee",
+      "chimp"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "panda",
+      "giant panda"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "meerkat"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "flamingo"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "crocodile"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "snake"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "polar bear"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "leopard"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cheetah"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "camel"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "orangutan"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sea lion",
+      "seal"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lemur"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "koala"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "parrot"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ostrich"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wolf"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "red panda"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "otter"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tortoise"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "baboon"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "alligator"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sloth"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jaguar"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "peacock"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "okapi"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tapir"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "komodo dragon"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hyena"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "capybara"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gazelle"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "warthog"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003571
+  },
+  {
+   "text": "Name a sandwich filling",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "ham"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "cheese"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "chicken"
+     ],
+     "share": 7.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "tuna",
+      "tuna mayo",
+      "tuna mayonnaise"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "egg mayo",
+      "egg mayonnaise",
+      "egg",
+      "egg salad"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "peanut butter"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "jam",
+      "jelly"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "blt",
+      "bacon lettuce and tomato"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "turkey"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "bacon"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "cheese and pickle"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "salad"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "prawn mayo",
+      "prawn cocktail",
+      "prawns"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "beef",
+      "roast beef"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "cucumber"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "avocado"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "salmon",
+      "smoked salmon"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hummus",
+      "houmous"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pastrami"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "salami"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sausage"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tomato"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "coronation chicken"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lettuce"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "falafel"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "marmite"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nutella"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fish fingers",
+      "fish finger"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "banana"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pulled pork"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chicken tikka"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "meatballs",
+      "meatball"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mozzarella"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "corned beef"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cream cheese"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "crisps"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "brie"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sardines"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pesto"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003572
+  },
+  {
+   "text": "Name a famous skyscraper",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "empire state building",
+      "empire state"
+     ],
+     "share": 26.5,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "burj khalifa"
+     ],
+     "share": 20.1,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "willis tower",
+      "sears tower"
+     ],
+     "share": 12.2,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "one world trade center",
+      "freedom tower",
+      "one wtc",
+      "one world trade centre"
+     ],
+     "share": 8.5,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "shard"
+     ],
+     "share": 6.1,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "chrysler building",
+      "chrysler"
+     ],
+     "share": 5.3,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "taipei 101"
+     ],
+     "share": 3.8,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "petronas towers",
+      "petronas twin towers"
+     ],
+     "share": 2.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "cn tower"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "shanghai tower"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bank of china tower"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lotte world tower"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "woolworth building"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "transamerica pyramid"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "john hancock center",
+      "hancock center",
+      "john hancock centre",
+      "hancock centre"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jin mao tower"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cayan tower"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "turning torso"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "the gherkin"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "q1 building",
+      "q1"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kingdom centre",
+      "kingdom center"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sydney tower",
+      "centrepoint tower"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "citic plaza"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shun hing square"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "central plaza"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "the torch",
+      "torch tower"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "princess tower"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "al hamra tower"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "merdeka 118"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lakhta center",
+      "lakhta centre"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "federation tower"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "commerzbank tower"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "one canada square"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "one liberty place"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "columbia center",
+      "columbia centre"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "us bank tower",
+      "library tower"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "salesforce tower"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003573
+  },
+  {
+   "text": "Name a melon",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "watermelon"
+     ],
+     "share": 44.4,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "cantaloupe",
+      "cantaloup"
+     ],
+     "share": 24.7,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "honeydew",
+      "honeydew melon"
+     ],
+     "share": 14.8,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "galia",
+      "galia melon"
+     ],
+     "share": 2.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "casaba",
+      "casaba melon"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "muskmelon"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "crenshaw",
+      "crenshaw melon"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "charentais"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "winter melon"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "horned melon",
+      "kiwano"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "prince melon"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "caramel melon"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "golden prize"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tiger melon"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sprite melon"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "amish melon"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "banana melon"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sugar cube melon"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "escoba melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "haon melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ivory king melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jalalabad melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kajari melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ogrenix melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "punch melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "savor melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "yubari king",
+      "yubari melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sharlyn melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sweet passion"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "valencia melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "acorn melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ananas melon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003574
+  },
+  {
+   "text": "Name a public holiday",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "christmas",
+      "christmas day"
+     ],
+     "share": 32.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "new years day",
+      "new year s day"
+     ],
+     "share": 22.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "thanksgiving"
+     ],
+     "share": 15.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "easter"
+     ],
+     "share": 10.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "halloween"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "valentines day"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "labor day"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "memorial day"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "independence day",
+      "fourth of july"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "veterans day"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "martin luther king jr day",
+      "mlk day"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "presidents day"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "columbus day"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "juneteenth"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cinco de mayo"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "groundhog day"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "st patricks day"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "boxing day"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "good friday"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ash wednesday"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "armistice day"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "earth day"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "labour day"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "canada day"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bastille day"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "anzac day"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "diwali"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hanukkah"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kwanzaa"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "eid al fitr"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003575
+  },
+  {
+   "text": "Name a woodworking tool",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "chisel"
+     ],
+     "share": 22.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "plane",
+      "wood plane",
+      "hand plane"
+     ],
+     "share": 15.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "handsaw",
+      "hand saw",
+      "panel saw"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "mallet",
+      "wooden mallet"
+     ],
+     "share": 9.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "rasp",
+      "wood rasp"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "scraper",
+      "cabinet scraper"
+     ],
+     "share": 4.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "drawknife",
+      "draw knife"
+     ],
+     "share": 3.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "marking gauge",
+      "gauge"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "spokeshave"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "coping saw"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "card scraper"
+     ],
+     "share": 1.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "block plane"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tenon saw",
+      "back saw",
+      "backsaw"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gouge",
+      "wood gouge"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "smoothing plane"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jack plane"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dovetail saw"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shoulder plane"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "router plane"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cabinet saw"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bit brace",
+      "brace"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bench hook"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gimlet",
+      "boring gimlet"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "auger",
+      "hand auger"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "push stick"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "square",
+      "framing square",
+      "try square"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "marking knife"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hand screw clamp",
+      "wooden clamp"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bench vise",
+      "wooden vise"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "caliper",
+      "wood caliper"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003576
+  }
+ ],
+ "fallbackPrompts": 2
+}
