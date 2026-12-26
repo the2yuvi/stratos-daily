@@ -1,0 +1,2088 @@
+{
+ "date": "2026-12-28",
+ "model": "gemini-3.5-flash-lite",
+ "schemaVersion": 1,
+ "scoreVersion": 1,
+ "aliasVersion": 1,
+ "prompts": [
+  {
+   "text": "Name an ancient wonder",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "great pyramid of giza",
+      "giza pyramid",
+      "great pyramid"
+     ],
+     "share": 31.3,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "hanging gardens of babylon"
+     ],
+     "share": 23.9,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "colossus of rhodes"
+     ],
+     "share": 11.7,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "statue of zeus at olympia",
+      "statue of zeus"
+     ],
+     "share": 9.9,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "lighthouse of alexandria",
+      "alexandria lighthouse"
+     ],
+     "share": 7.3,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "mausoleum at halicarnassus",
+      "mausoleum"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "temple of artemis at ephesus"
+     ],
+     "share": 3.7,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "pyramid of menkaure",
+      "menkaure"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pyramid of khafre",
+      "khafre"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "walls of babylon",
+      "babylon walls"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "palace of knossos",
+      "knossos"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hanging gardens of semiramis"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rhodes colossus"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "olympian zeus"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pharos of alexandria",
+      "pharos"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "temple of artemis"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mausolos tomb"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pyramid of djoser",
+      "djoser"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ziggurat of ur",
+      "ur ziggurat"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "babylonian towers"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "temple of bel",
+      "bel temple"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hanging gardens"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ephesus artemis temple"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "alexandria pharos"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "giza sphinx",
+      "sphinx"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "royal library of alexandria"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "circus maximus"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "colosseum"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pantheon rome",
+      "pantheon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hadrians wall"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "stonehenge"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "parthenon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "acropolis of athens",
+      "acropolis"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "petra"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "machu picchu"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "chichen itza"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "great wall of china"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "taj mahal"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "eiffel tower"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "colossus"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003610
+  },
+  {
+   "text": "Name a sweet or candy",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "chocolate"
+     ],
+     "share": 15.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "lollipop",
+      "lolly"
+     ],
+     "share": 10.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "gummy bears",
+      "gummy bear",
+      "gummies"
+     ],
+     "share": 7.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "toffee"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "candy floss",
+      "cotton candy",
+      "fairy floss"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "fudge"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "marshmallow",
+      "marshmallows"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "jelly beans",
+      "jelly bean"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "liquorice",
+      "licorice"
+     ],
+     "share": 3.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "candy cane"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "mints",
+      "mint",
+      "peppermint"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "bubble gum",
+      "chewing gum",
+      "gum"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "caramel"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "jelly babies",
+      "jelly baby"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "gobstopper",
+      "jawbreaker"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sherbet"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "boiled sweets",
+      "hard candy"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "stick of rock",
+      "rock",
+      "seaside rock"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nougat"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "turkish delight"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "m&ms",
+      "m&m's",
+      "m and ms"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "skittles"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "haribo"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "marzipan"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "wine gums"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "smarties"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fruit pastilles",
+      "pastilles"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gummy worms",
+      "sour worms"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "peanut brittle",
+      "brittle"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nerds"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "starburst"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "praline"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cola bottles",
+      "fizzy cola bottles"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "popping candy",
+      "pop rocks"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "truffle",
+      "truffles"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "butterscotch"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "humbug"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pick and mix"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rhubarb and custard"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dolly mixture",
+      "dolly mixtures"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "love hearts"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003611
+  },
+  {
+   "text": "Name a country in Asia",
+   "difficulty": "easy",
+   "answers": [
+    {
+     "names": [
+      "japan"
+     ],
+     "share": 28.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "china"
+     ],
+     "share": 26.0,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "india"
+     ],
+     "share": 15.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "thailand"
+     ],
+     "share": 4.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "south korea",
+      "korea"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "vietnam"
+     ],
+     "share": 3.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "philippines"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "indonesia"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "pakistan"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "malaysia"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "iran"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bangladesh"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mongolia"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "iraq"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "syria"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "nepal"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "jordan"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "afghanistan"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cambodia"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "laos"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "myanmar",
+      "burma"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bhutan"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "brunei"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "maldives"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oman"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "qatar"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kuwait"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bahrain"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "yemen"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "kyrgyzstan"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tajikistan"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "turkmenistan"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "uzbekistan"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "georgia"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "armenia"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003612
+  },
+  {
+   "text": "Name a breed of horse",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "arabian",
+      "arab"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "thoroughbred"
+     ],
+     "share": 10.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "shetland pony",
+      "shetland"
+     ],
+     "share": 7.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "clydesdale"
+     ],
+     "share": 6.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "shire",
+      "shire horse"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "mustang"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "appaloosa"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "quarter horse",
+      "american quarter horse"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "friesian"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "andalusian"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "lipizzaner",
+      "lipizzan"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "welsh pony",
+      "welsh cob",
+      "welsh"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "percheron"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "morgan"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "haflinger"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "connemara",
+      "connemara pony"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "exmoor pony",
+      "exmoor"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dartmoor pony",
+      "dartmoor"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "suffolk punch",
+      "suffolk"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hanoverian"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "akhal-teke",
+      "akhal teke"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "paint horse",
+      "american paint horse"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "icelandic horse",
+      "icelandic"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "highland pony"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "new forest pony",
+      "new forest"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fjord",
+      "norwegian fjord",
+      "fjord horse"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gypsy cob",
+      "irish cob",
+      "gypsy vanner",
+      "vanner"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fell pony"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "trakehner"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tennessee walking horse",
+      "tennessee walker"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "standardbred"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "belgian",
+      "belgian draft",
+      "brabant"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lusitano"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dales pony"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cleveland bay"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "falabella"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "holsteiner"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "knabstrupper"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "marwari"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "oldenburg"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "criollo"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "camargue"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003613
+  },
+  {
+   "text": "Name a classical composer",
+   "difficulty": "medium",
+   "answers": [
+    {
+     "names": [
+      "mozart"
+     ],
+     "share": 18.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "beethoven"
+     ],
+     "share": 16.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "bach"
+     ],
+     "share": 12.0,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "chopin"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "tchaikovsky"
+     ],
+     "share": 5.0,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "vivaldi"
+     ],
+     "share": 4.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "handel"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "brahms"
+     ],
+     "share": 3.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "haydn"
+     ],
+     "share": 2.5,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "debussy"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "schubert"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "wagner"
+     ],
+     "share": 2.0,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "verdi"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "liszt"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "puccini"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "elgar"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mahler"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rachmaninoff",
+      "rachmaninov"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "stravinsky"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dvorak",
+      "dvořák"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "holst"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mendelssohn"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "grieg"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "strauss"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "schumann"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ravel"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "satie"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "prokofiev"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "rossini"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "purcell"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "saint-saens",
+      "saint saens",
+      "saint-saëns"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "sibelius"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "shostakovich"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "vaughan williams"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bizet"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pachelbel"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mussorgsky"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "berlioz"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "britten"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "gershwin"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "monteverdi"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "telemann"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "faure",
+      "fauré"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bruckner"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "copland"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "philip glass"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003614
+  },
+  {
+   "text": "Name a classic sailing ship",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "galleon"
+     ],
+     "share": 34.8,
+     "grade": "common"
+    },
+    {
+     "names": [
+      "frigate"
+     ],
+     "share": 19.9,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "schooner"
+     ],
+     "share": 11.9,
+     "grade": "familiar"
+    },
+    {
+     "names": [
+      "brigantine"
+     ],
+     "share": 5.9,
+     "grade": "unusual"
+    },
+    {
+     "names": [
+      "clipper"
+     ],
+     "share": 4.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "brig"
+     ],
+     "share": 3.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "caravel"
+     ],
+     "share": 3.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "galley"
+     ],
+     "share": 2.9,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "ketch"
+     ],
+     "share": 2.4,
+     "grade": "rare"
+    },
+    {
+     "names": [
+      "yawl"
+     ],
+     "share": 1.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bark",
+      "barque"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "barkentine",
+      "barquentine"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "corvette"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "cog"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "carrack",
+      "carack"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "pink"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "fluyt"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hoy"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "lugger"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "polacre"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "xebec",
+      "chebek"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "tartane"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "snow"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dromon"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003615
+  },
+  {
+   "text": "Name a tram stop name",
+   "difficulty": "hard",
+   "answers": [
+    {
+     "names": [
+      "commercial street",
+      "commercial st"
+     ],
+     "share": 1.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "st georges terrace",
+      "st georges tce"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "king william street",
+      "king william st"
+     ],
+     "share": 1.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "elizabeth street",
+      "elizabeth st"
+     ],
+     "share": 1.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "victoria square"
+     ],
+     "share": 1.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "city west"
+     ],
+     "share": 1.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "the entertainment centre",
+      "the entertainment center"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "south terrace"
+     ],
+     "share": 1.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "hutt street"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "botanic gardens"
+     ],
+     "share": 1.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "festival plaza"
+     ],
+     "share": 1.0,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "brunswick street",
+      "brunswick st"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "flinders street",
+      "flinders st"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "park street",
+      "park st"
+     ],
+     "share": 0.9,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "macquarie street",
+      "macquarie st"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "princes bridge"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "bourke street",
+      "bourke st"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "collins street",
+      "collins st"
+     ],
+     "share": 0.8,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "spring street",
+      "spring st"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "flinders street station"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "melbourne central"
+     ],
+     "share": 0.7,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "flagstaff"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "parliament"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "southern cross"
+     ],
+     "share": 0.6,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "aquarium"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "harbour esplanade",
+      "harbor esplanade"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "docklands"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "etihad stadium"
+     ],
+     "share": 0.5,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "southern cross station"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "world trade centre",
+      "world trade center"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "clarendon street"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "casino"
+     ],
+     "share": 0.4,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "mcg gates"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "botanic gardens interchange"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "park and ride"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "the esplanade"
+     ],
+     "share": 0.3,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "swanson street"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "market square"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "central station"
+     ],
+     "share": 0.2,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "alfred square"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "ripponlea"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "glenferrie road"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "camberwell junction"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "toorak road"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "high street"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "dandenong road"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "glenhuntly road"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "north road"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    },
+    {
+     "names": [
+      "beaconsfield parade"
+     ],
+     "share": 0.1,
+     "grade": "stellar"
+    }
+   ],
+   "id": 1003616
+  }
+ ],
+ "fallbackPrompts": 3
+}
